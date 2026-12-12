@@ -1,0 +1,108 @@
+{
+  "matched_months": [
+    1,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "state_paired_demand": {
+    "n_states": 36,
+    "mean_15_mu": 2645.83,
+    "median_15_mu": 1491.3,
+    "mean_23_mu": 3757.55,
+    "median_23_mu": 1945.21,
+    "shapiro_p": 1.874e-05,
+    "ttest_t": 4.859,
+    "ttest_p": 2.455e-05,
+    "cohens_dz": 0.81,
+    "wilcoxon_W": 0.0,
+    "wilcoxon_p": 2.91e-11,
+    "states_increased": 36
+  },
+  "state_paired_deficit_pct": {
+    "mean_15_pct": 2.052,
+    "median_15_pct": 0.422,
+    "mean_23_pct": 0.669,
+    "median_23_pct": 0.126,
+    "shapiro_p": 1.041e-09,
+    "ttest_t": -1.8,
+    "ttest_p": 0.0806,
+    "cohens_dz": -0.3,
+    "wilcoxon_W": 139.0,
+    "wilcoxon_p": 0.0115,
+    "states_improved": 22,
+    "states_worsened": 11,
+    "states_unchanged": 3
+  },
+  "national_paired_months": {
+    "n_months": 10,
+    "req_15_mean_mu": 95226.0,
+    "req_23_mean_mu": 136117.3,
+    "req_growth_pct": 42.94,
+    "req_ttest_t": 17.213,
+    "req_ttest_p": 3.397e-08,
+    "def_15_mean_pct": 0.99,
+    "def_23_mean_pct": 0.261,
+    "def_ttest_t": -4.158,
+    "def_ttest_p": 0.0025,
+    "def_wilcoxon_p": 0.0039
+  },
+  "seasonal_tests": {
+    "2015-17": {
+      "anova_F": 10.825,
+      "anova_p": 0.0013,
+      "kruskal_H": 10.677,
+      "kruskal_p": 0.0136
+    },
+    "2023-24": {
+      "anova_F": 3.149,
+      "anova_p": 0.0957,
+      "kruskal_H": 7.076,
+      "kruskal_p": 0.0695
+    }
+  },
+  "regional_tests": {
+    "Growth_Pct": {
+      "anova_F": 1.854,
+      "anova_p": 0.1438,
+      "kruskal_H": 5.816,
+      "kruskal_p": 0.2133
+    },
+    "Def_15_Pct": {
+      "anova_F": 0.788,
+      "anova_p": 0.542,
+      "kruskal_H": 14.759,
+      "kruskal_p": 0.0052
+    },
+    "Def_23_Pct": {
+      "anova_F": 1.772,
+      "anova_p": 0.1596,
+      "kruskal_H": 9.796,
+      "kruskal_p": 0.044
+    }
+  },
+  "correlations": {
+    "growth_vs_deficit23_pearson_r": 0.195,
+    "growth_vs_deficit23_pearson_p": 0.2539,
+    "growth_vs_deficit23_spearman_rho": 0.301,
+    "growth_vs_deficit23_spearman_p": 0.0747,
+    "size_vs_deficit23_spearman_rho": -0.004,
+    "size_vs_deficit23_spearman_p": 0.981
+  },
+  "quadrant_thresholds": {
+    "median_growth_pct": 37.15,
+    "deficit_cutoff_pct": 0.5,
+    "counts": {
+      "High Growth + Resilient": 13,
+      "Stable & Balanced": 12,
+      "Moderate Growth + Chronic Deficit": 6,
+      "High Growth + Grid Stress": 5
+    }
+  }
+}
