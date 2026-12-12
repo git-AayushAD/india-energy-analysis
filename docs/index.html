@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>India Power Grid &amp; Energy Analysis Dashboard (CEA)</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="badge">CEA Official Data · 2015–17 vs. 2023–24</span>
+        <h1>India Electricity Consumption &amp; Grid Reliability</h1>
+        <p>Interactive analytics across 36 States/UTs &amp; 5 Regional Grids — seasonally matched across 10 calendar months (1,092 verified records).</p>
+      </div>
+      <div class="hero-links">
+        <a href="#state-explorer" class="btn-outline">Explore States</a>
+        <a href="#quadrants" class="btn-primary">Grid-Stress Map</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="load-error" class="alert hidden"></div>
+
+    <!-- KPI Strip -->
+    <section class="kpi-grid">
+      <div class="kpi-card">
+        <span class="kpi-label">All-India Demand Growth (Matched)</span>
+        <strong id="kpi-growth" class="kpi-val accent-green">—</strong>
+        <small id="kpi-demand-sub">Loading...</small>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">National Deficit Reduction</span>
+        <strong id="kpi-deficit" class="kpi-val accent-blue">—</strong>
+        <small id="kpi-deficit-sub">Weighted All-India deficit</small>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Peak Monthly Demand</span>
+        <strong id="kpi-peak" class="kpi-val">—</strong>
+        <small id="kpi-peak-sub">—</small>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">States With Positive Growth</span>
+        <strong id="kpi-states" class="kpi-val accent-green">—</strong>
+        <small id="kpi-states-sub">Wilcoxon p &lt; 0.001</small>
+      </div>
+    </section>
+
+    <!-- Section 1: National & Regional Overview -->
+    <section class="card">
+      <div class="section-head">
+        <div>
+          <h2>1. All-India Chronological Trend</h2>
+          <p>Monthly electricity requirement, availability (in Billion Units / TWh), and energy deficit (%) across both CEA periods.</p>
+        </div>
+      </div>
+      <div class="two-col">
+        <div id="chart-nat-demand" class="chart-box"></div>
+        <div id="chart-nat-deficit" class="chart-box"></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="section-head">
+        <div>
+          <h2>2. Regional Grid Evolution</h2>
+          <p>Matched 10-month demand growth and weighted deficit shift across India's 5 regional grids.</p>
+        </div>
+      </div>
+      <div class="two-col">
+        <div id="chart-reg-load" class="chart-box"></div>
+        <div id="chart-reg-deficit" class="chart-box"></div>
+      </div>
+    </section>
+
+    <!-- Section 2: Interactive State Explorer -->
+    <section id="state-explorer" class="card">
+      <div class="section-head controls-head">
+        <div>
+          <h2>3. Interactive State &amp; UT Explorer</h2>
+          <p>Inspect chronological monthly requirement, availability, and energy deficit for any of India's 36 States/UTs.</p>
+        </div>
+        <div class="control-group">
+          <label for="state-select">Select State / UT</label>
+          <select id="state-select"></select>
+        </div>
+      </div>
+
+      <div class="mini-kpi-grid">
+        <div class="mini-kpi"><span>Regional Grid</span><strong id="st-region">—</strong></div>
+        <div class="mini-kpi"><span>2015–17 Avg (Matched)</span><strong id="st-req15">—</strong></div>
+        <div class="mini-kpi"><span>2023–24 Avg (Matched)</span><strong id="st-req23">—</strong></div>
+        <div class="mini-kpi"><span>Matched Growth</span><strong id="st-growth">—</strong></div>
+        <div class="mini-kpi"><span>Deficit % (15–17 → 23–24)</span><strong id="st-def">—</strong></div>
+      </div>
+
+      <div class="two-col">
+        <div id="chart-state-demand" class="chart-box"></div>
+        <div id="chart-state-deficit" class="chart-box"></div>
+      </div>
+    </section>
+
+    <!-- Section 3: Grid-Stress Quadrants & Deficit Movers -->
+    <section id="quadrants" class="card">
+      <div class="section-head controls-head">
+        <div>
+          <h2>4. Grid-Stress Quadrant Map &amp; Top Deficit Movers</h2>
+          <p>States classified by Median Growth (37.15%) and Grid-Stress Cutoff (0.50% deficit). Bubble size reflects 2023–24 avg demand.</p>
+        </div>
+        <div class="control-group">
+          <label for="region-filter">Filter Quadrant by Region</label>
+          <select id="region-filter">
+            <option value="ALL" selected>All 5 Regions (36 States/UTs)</option>
+          </select>
+        </div>
+      </div>
+      <div id="chart-quadrant" class="chart-box tall"></div>
+      <div id="chart-movers" class="chart-box" style="margin-top: 18px;"></div>
+    </section>
+
+    <!-- Section 4: Statistical Inference & Full State Table -->
+    <section class="card">
+      <div class="section-head">
+        <div>
+          <h2>5. Statistical Hypothesis Testing Summary</h2>
+          <p>Automated inference from <code>stats_summary.json</code> using equal-weighted matched calendar months (Shapiro-Wilk verified).</p>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Hypothesis Test</th>
+              <th>2015–17</th>
+              <th>2023–24</th>
+              <th>Statistic</th>
+              <th>p-value</th>
+              <th>Decision (&alpha; = 0.05)</th>
+            </tr>
+          </thead>
+          <tbody id="stats-table-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="section-head controls-head">
+        <div>
+          <h2>6. All 36 States &amp; UTs Comparison Table</h2>
+          <p>Search or sort states by matched-month demand, growth rate, or energy deficit.</p>
+        </div>
+        <div class="table-controls">
+          <input type="text" id="state-search" placeholder="Search state or region..." />
+          <select id="state-sort">
+            <option value="Req_Mean_Matched_23" selected>Sort: 2023–24 Demand (High → Low)</option>
+            <option value="Growth_Pct_Matched">Sort: Growth % (High → Low)</option>
+            <option value="Def_Pct_Matched_23">Sort: 2023–24 Deficit % (High → Low)</option>
+            <option value="Entity">Sort: Alphabetical (A → Z)</option>
+          </select>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>State / UT</th>
+              <th>Region</th>
+              <th>2015–17 Avg (MU)</th>
+              <th>2023–24 Avg (MU)</th>
+              <th>Growth (%)</th>
+              <th>Deficit '15–17 (%)</th>
+              <th>Deficit '23–24 (%)</th>
+              <th>Δ Deficit (pp)</th>
+              <th>Quadrant</th>
+            </tr>
+          </thead>
+          <tbody id="states-table-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      Data Source: Central Electricity Authority (CEA), Ministry of Power, India · Built with Python, SciPy &amp; Plotly.js
+    </div>
+  </footer>
+</body>
+</html>
