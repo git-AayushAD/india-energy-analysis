@@ -1,0 +1,37 @@
+Entity,Region,Req_15_MU,Req_23_MU,Growth_Pct,Def_15_Pct,Def_23_Pct,Def_Change_pp,Quadrant
+Andaman & Nicobar,Eastern Region,20.0,31.727,58.635,25.0,3.363,-21.637,High Growth + Grid Stress
+Andhra Pradesh,Southern Region,4379.319,6662.795,52.142,0.057,0.082,0.025,High Growth + Resilient
+Arunachal Pradesh,North-Eastern Region,59.422,85.003,43.051,2.254,0.437,-1.817,High Growth + Resilient
+Assam,North-Eastern Region,774.741,1066.662,37.68,3.476,0.839,-2.637,High Growth + Grid Stress
+Bihar,Eastern Region,2177.79,3551.527,63.079,1.413,1.582,0.169,High Growth + Grid Stress
+Chandigarh,Northern Region,142.354,154.422,8.478,0.0,0.0,0.0,Stable & Balanced
+Chhattisgarh,Western Region,2025.133,3308.639,63.379,0.59,0.156,-0.434,High Growth + Resilient
+DVC,Eastern Region,1546.004,2224.954,43.916,0.844,0.022,-0.822,High Growth + Resilient
+Dadra & Nagar Haveli and Daman & Diu,Western Region,706.807,821.087,16.169,0.0,0.0,0.0,Stable & Balanced
+Delhi,Northern Region,2655.404,3065.83,15.456,0.136,0.012,-0.124,Stable & Balanced
+Goa,Western Region,392.092,407.816,4.01,0.063,0.0,-0.063,Stable & Balanced
+Gujarat,Western Region,8641.795,12250.901,41.763,0.001,0.022,0.021,High Growth + Resilient
+Haryana,Northern Region,4208.212,5509.067,30.912,0.008,0.543,0.535,Moderate Growth + Chronic Deficit
+Himachal Pradesh,Northern Region,743.399,1082.107,45.562,0.549,0.283,-0.266,High Growth + Resilient
+Jammu & Kashmir (incl. Ladakh),Northern Region,1436.605,1665.468,15.931,17.599,1.378,-16.221,Moderate Growth + Chronic Deficit
+Jharkhand,Eastern Region,663.699,1238.25,86.568,1.391,3.9,2.509,High Growth + Grid Stress
+Karnataka,Southern Region,5362.64,7551.474,40.816,1.784,0.2,-1.584,High Growth + Resilient
+Kerala,Southern Region,1987.016,2530.744,27.364,0.161,0.018,-0.142,Stable & Balanced
+Lakshadweep,Southern Region,4.0,5.278,31.96,0.0,0.0,0.0,Stable & Balanced
+Madhya Pradesh,Western Region,5494.619,8630.33,57.069,0.0,0.124,0.124,High Growth + Resilient
+Maharashtra,Western Region,11593.039,17043.156,47.012,0.091,0.104,0.013,High Growth + Resilient
+Manipur,North-Eastern Region,65.899,84.152,27.7,3.413,1.236,-2.177,Moderate Growth + Chronic Deficit
+Meghalaya,North-Eastern Region,149.761,187.058,24.904,1.739,6.92,5.181,Moderate Growth + Chronic Deficit
+Mizoram,North-Eastern Region,41.493,55.604,34.009,2.671,0.001,-2.67,Stable & Balanced
+Nagaland,North-Eastern Region,63.932,78.955,23.499,2.037,0.635,-1.402,Moderate Growth + Chronic Deficit
+Odisha,Eastern Region,2234.101,3452.786,54.549,0.154,0.062,-0.092,High Growth + Resilient
+Puducherry,Southern Region,210.694,287.858,36.624,0.16,0.008,-0.152,Stable & Balanced
+Punjab,Northern Region,4608.291,6061.52,31.535,0.0,0.026,0.026,Stable & Balanced
+Rajasthan,Northern Region,5761.398,8948.529,55.319,0.585,0.673,0.089,High Growth + Grid Stress
+Sikkim,Eastern Region,38.292,43.547,13.723,0.009,0.236,0.227,Stable & Balanced
+Tamil Nadu,Southern Region,8546.251,10323.013,20.79,0.096,0.007,-0.089,Stable & Balanced
+Telangana,Southern Region,4239.024,6971.088,64.45,0.034,0.01,-0.024,High Growth + Resilient
+Tripura,North-Eastern Region,113.161,143.367,26.693,1.937,0.001,-1.937,Stable & Balanced
+Uttar Pradesh,Northern Region,8978.332,12733.144,41.821,4.305,0.309,-3.996,High Growth + Resilient
+Uttarakhand,Northern Region,1103.051,1317.137,19.408,1.008,0.781,-0.227,Moderate Growth + Chronic Deficit
+West Bengal,Eastern Region,4082.233,5696.67,39.548,0.295,0.127,-0.167,High Growth + Resilient

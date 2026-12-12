@@ -1,0 +1,1093 @@
+Entity,Date,Period,Source_File,Requirement_MU,Availability_MU,Entity_Type,Region,Year,Month,Month_Name,Year_Month,Season,Deficit_MU,Deficit_Pct
+All India,2015-09-01,2015-17,2016/1.csv,97740.0,94613.0,National,All India,2015,9,Sep,2015-09,Monsoon,3127.0,3.1993
+Eastern Region,2015-09-01,2015-17,2016/1.csv,11089.0,10894.0,Region,Eastern Region,2015,9,Sep,2015-09,Monsoon,195.0,1.7585
+North-Eastern Region,2015-09-01,2015-17,2016/1.csv,1279.0,1224.0,Region,North-Eastern Region,2015,9,Sep,2015-09,Monsoon,55.0,4.3002
+Northern Region,2015-09-01,2015-17,2016/1.csv,33179.0,31202.0,Region,Northern Region,2015,9,Sep,2015-09,Monsoon,1977.0,5.9586
+Southern Region,2015-09-01,2015-17,2016/1.csv,23656.0,22832.0,Region,Southern Region,2015,9,Sep,2015-09,Monsoon,824.0,3.4833
+Western Region,2015-09-01,2015-17,2016/1.csv,28537.0,28461.0,Region,Western Region,2015,9,Sep,2015-09,Monsoon,76.0,0.2663
+Andaman & Nicobar,2015-09-01,2015-17,2016/1.csv,20.0,15.0,State/UT,Eastern Region,2015,9,Sep,2015-09,Monsoon,5.0,25.0
+Bihar,2015-09-01,2015-17,2016/1.csv,2104.0,2035.0,State/UT,Eastern Region,2015,9,Sep,2015-09,Monsoon,69.0,3.2795
+DVC,2015-09-01,2015-17,2016/1.csv,1596.0,1580.0,State/UT,Eastern Region,2015,9,Sep,2015-09,Monsoon,16.0,1.0025
+Jharkhand,2015-09-01,2015-17,2016/1.csv,680.0,654.0,State/UT,Eastern Region,2015,9,Sep,2015-09,Monsoon,26.0,3.8235
+Odisha,2015-09-01,2015-17,2016/1.csv,2247.0,2187.0,State/UT,Eastern Region,2015,9,Sep,2015-09,Monsoon,60.0,2.6702
+Sikkim,2015-09-01,2015-17,2016/1.csv,26.0,26.0,State/UT,Eastern Region,2015,9,Sep,2015-09,Monsoon,0.0,0.0
+West Bengal,2015-09-01,2015-17,2016/1.csv,4436.0,4412.0,State/UT,Eastern Region,2015,9,Sep,2015-09,Monsoon,24.0,0.541
+Arunachal Pradesh,2015-09-01,2015-17,2016/1.csv,53.0,52.0,State/UT,North-Eastern Region,2015,9,Sep,2015-09,Monsoon,1.0,1.8868
+Assam,2015-09-01,2015-17,2016/1.csv,806.0,760.0,State/UT,North-Eastern Region,2015,9,Sep,2015-09,Monsoon,46.0,5.7072
+Manipur,2015-09-01,2015-17,2016/1.csv,65.0,64.0,State/UT,North-Eastern Region,2015,9,Sep,2015-09,Monsoon,1.0,1.5385
+Meghalaya,2015-09-01,2015-17,2016/1.csv,153.0,152.0,State/UT,North-Eastern Region,2015,9,Sep,2015-09,Monsoon,1.0,0.6536
+Mizoram,2015-09-01,2015-17,2016/1.csv,35.0,34.0,State/UT,North-Eastern Region,2015,9,Sep,2015-09,Monsoon,1.0,2.8571
+Nagaland,2015-09-01,2015-17,2016/1.csv,61.0,60.0,State/UT,North-Eastern Region,2015,9,Sep,2015-09,Monsoon,1.0,1.6393
+Tripura,2015-09-01,2015-17,2016/1.csv,106.0,102.0,State/UT,North-Eastern Region,2015,9,Sep,2015-09,Monsoon,4.0,3.7736
+Chandigarh,2015-09-01,2015-17,2016/1.csv,158.0,158.0,State/UT,Northern Region,2015,9,Sep,2015-09,Monsoon,0.0,0.0
+Delhi,2015-09-01,2015-17,2016/1.csv,3047.0,3042.0,State/UT,Northern Region,2015,9,Sep,2015-09,Monsoon,5.0,0.1641
+Haryana,2015-09-01,2015-17,2016/1.csv,4921.0,4914.0,State/UT,Northern Region,2015,9,Sep,2015-09,Monsoon,7.0,0.1422
+Himachal Pradesh,2015-09-01,2015-17,2016/1.csv,735.0,727.0,State/UT,Northern Region,2015,9,Sep,2015-09,Monsoon,8.0,1.0884
+Jammu & Kashmir (incl. Ladakh),2015-09-01,2015-17,2016/1.csv,1279.0,1088.0,State/UT,Northern Region,2015,9,Sep,2015-09,Monsoon,191.0,14.9335
+Punjab,2015-09-01,2015-17,2016/1.csv,5478.0,5478.0,State/UT,Northern Region,2015,9,Sep,2015-09,Monsoon,0.0,0.0
+Rajasthan,2015-09-01,2015-17,2016/1.csv,6197.0,6154.0,State/UT,Northern Region,2015,9,Sep,2015-09,Monsoon,43.0,0.6939
+Uttar Pradesh,2015-09-01,2015-17,2016/1.csv,10234.0,8554.0,State/UT,Northern Region,2015,9,Sep,2015-09,Monsoon,1680.0,16.4159
+Uttarakhand,2015-09-01,2015-17,2016/1.csv,1130.0,1087.0,State/UT,Northern Region,2015,9,Sep,2015-09,Monsoon,43.0,3.8053
+Andhra Pradesh,2015-09-01,2015-17,2016/1.csv,3949.0,3918.0,State/UT,Southern Region,2015,9,Sep,2015-09,Monsoon,31.0,0.785
+Karnataka,2015-09-01,2015-17,2016/1.csv,4979.0,4345.0,State/UT,Southern Region,2015,9,Sep,2015-09,Monsoon,634.0,12.7335
+Kerala,2015-09-01,2015-17,2016/1.csv,1889.0,1871.0,State/UT,Southern Region,2015,9,Sep,2015-09,Monsoon,18.0,0.9529
+Lakshadweep,2015-09-01,2015-17,2016/1.csv,4.0,4.0,State/UT,Southern Region,2015,9,Sep,2015-09,Monsoon,0.0,0.0
+Puducherry,2015-09-01,2015-17,2016/1.csv,212.0,208.0,State/UT,Southern Region,2015,9,Sep,2015-09,Monsoon,4.0,1.8868
+Tamil Nadu,2015-09-01,2015-17,2016/1.csv,8341.0,8214.0,State/UT,Southern Region,2015,9,Sep,2015-09,Monsoon,127.0,1.5226
+Telangana,2015-09-01,2015-17,2016/1.csv,4286.0,4276.0,State/UT,Southern Region,2015,9,Sep,2015-09,Monsoon,10.0,0.2333
+Chhattisgarh,2015-09-01,2015-17,2016/1.csv,2211.0,2159.0,State/UT,Western Region,2015,9,Sep,2015-09,Monsoon,52.0,2.3519
+Dadra & Nagar Haveli and Daman & Diu,2015-09-01,2015-17,2016/1.csv,700.0,700.0,State/UT,Western Region,2015,9,Sep,2015-09,Monsoon,0.0,0.0
+Goa,2015-09-01,2015-17,2016/1.csv,421.0,421.0,State/UT,Western Region,2015,9,Sep,2015-09,Monsoon,0.0,0.0
+Gujarat,2015-09-01,2015-17,2016/1.csv,8824.0,8822.0,State/UT,Western Region,2015,9,Sep,2015-09,Monsoon,2.0,0.0227
+Madhya Pradesh,2015-09-01,2015-17,2016/1.csv,5136.0,5136.0,State/UT,Western Region,2015,9,Sep,2015-09,Monsoon,0.0,0.0
+Maharashtra,2015-09-01,2015-17,2016/1.csv,11245.0,11223.0,State/UT,Western Region,2015,9,Sep,2015-09,Monsoon,22.0,0.1956
+All India,2015-11-01,2015-17,2016/2.csv,85458.0,84204.0,National,All India,2015,11,Nov,2015-11,Post-Monsoon,1254.0,1.4674
+Eastern Region,2015-11-01,2015-17,2016/2.csv,9996.0,9946.0,Region,Eastern Region,2015,11,Nov,2015-11,Post-Monsoon,50.0,0.5002
+North-Eastern Region,2015-11-01,2015-17,2016/2.csv,1164.0,1141.0,Region,North-Eastern Region,2015,11,Nov,2015-11,Post-Monsoon,23.0,1.9759
+Northern Region,2015-11-01,2015-17,2016/2.csv,24363.0,23358.0,Region,Northern Region,2015,11,Nov,2015-11,Post-Monsoon,1005.0,4.1251
+Southern Region,2015-11-01,2015-17,2016/2.csv,20494.0,20336.0,Region,Southern Region,2015,11,Nov,2015-11,Post-Monsoon,158.0,0.771
+Western Region,2015-11-01,2015-17,2016/2.csv,29441.0,29423.0,Region,Western Region,2015,11,Nov,2015-11,Post-Monsoon,18.0,0.0611
+Andaman & Nicobar,2015-11-01,2015-17,2016/2.csv,20.0,15.0,State/UT,Eastern Region,2015,11,Nov,2015-11,Post-Monsoon,5.0,25.0
+Bihar,2015-11-01,2015-17,2016/2.csv,2092.0,2078.0,State/UT,Eastern Region,2015,11,Nov,2015-11,Post-Monsoon,14.0,0.6692
+DVC,2015-11-01,2015-17,2016/2.csv,1530.0,1505.0,State/UT,Eastern Region,2015,11,Nov,2015-11,Post-Monsoon,25.0,1.634
+Jharkhand,2015-11-01,2015-17,2016/2.csv,653.0,649.0,State/UT,Eastern Region,2015,11,Nov,2015-11,Post-Monsoon,4.0,0.6126
+Odisha,2015-11-01,2015-17,2016/2.csv,2075.0,2073.0,State/UT,Eastern Region,2015,11,Nov,2015-11,Post-Monsoon,2.0,0.0964
+Sikkim,2015-11-01,2015-17,2016/2.csv,47.0,47.0,State/UT,Eastern Region,2015,11,Nov,2015-11,Post-Monsoon,0.0,0.0
+West Bengal,2015-11-01,2015-17,2016/2.csv,3599.0,3594.0,State/UT,Eastern Region,2015,11,Nov,2015-11,Post-Monsoon,5.0,0.1389
+Arunachal Pradesh,2015-11-01,2015-17,2016/2.csv,59.0,58.0,State/UT,North-Eastern Region,2015,11,Nov,2015-11,Post-Monsoon,1.0,1.6949
+Assam,2015-11-01,2015-17,2016/2.csv,672.0,661.0,State/UT,North-Eastern Region,2015,11,Nov,2015-11,Post-Monsoon,11.0,1.6369
+Manipur,2015-11-01,2015-17,2016/2.csv,72.0,71.0,State/UT,North-Eastern Region,2015,11,Nov,2015-11,Post-Monsoon,1.0,1.3889
+Meghalaya,2015-11-01,2015-17,2016/2.csv,152.0,146.0,State/UT,North-Eastern Region,2015,11,Nov,2015-11,Post-Monsoon,6.0,3.9474
+Mizoram,2015-11-01,2015-17,2016/2.csv,40.0,39.0,State/UT,North-Eastern Region,2015,11,Nov,2015-11,Post-Monsoon,1.0,2.5
+Nagaland,2015-11-01,2015-17,2016/2.csv,60.0,59.0,State/UT,North-Eastern Region,2015,11,Nov,2015-11,Post-Monsoon,1.0,1.6667
+Tripura,2015-11-01,2015-17,2016/2.csv,109.0,107.0,State/UT,North-Eastern Region,2015,11,Nov,2015-11,Post-Monsoon,2.0,1.8349
+Chandigarh,2015-11-01,2015-17,2016/2.csv,99.0,99.0,State/UT,Northern Region,2015,11,Nov,2015-11,Post-Monsoon,0.0,0.0
+Delhi,2015-11-01,2015-17,2016/2.csv,1804.0,1800.0,State/UT,Northern Region,2015,11,Nov,2015-11,Post-Monsoon,4.0,0.2217
+Haryana,2015-11-01,2015-17,2016/2.csv,3159.0,3159.0,State/UT,Northern Region,2015,11,Nov,2015-11,Post-Monsoon,0.0,0.0
+Himachal Pradesh,2015-11-01,2015-17,2016/2.csv,675.0,671.0,State/UT,Northern Region,2015,11,Nov,2015-11,Post-Monsoon,4.0,0.5926
+Jammu & Kashmir (incl. Ladakh),2015-11-01,2015-17,2016/2.csv,1410.0,1202.0,State/UT,Northern Region,2015,11,Nov,2015-11,Post-Monsoon,208.0,14.7518
+Punjab,2015-11-01,2015-17,2016/2.csv,2670.0,2670.0,State/UT,Northern Region,2015,11,Nov,2015-11,Post-Monsoon,0.0,0.0
+Rajasthan,2015-11-01,2015-17,2016/2.csv,5802.0,5789.0,State/UT,Northern Region,2015,11,Nov,2015-11,Post-Monsoon,13.0,0.2241
+Uttar Pradesh,2015-11-01,2015-17,2016/2.csv,7785.0,7020.0,State/UT,Northern Region,2015,11,Nov,2015-11,Post-Monsoon,765.0,9.8266
+Uttarakhand,2015-11-01,2015-17,2016/2.csv,959.0,948.0,State/UT,Northern Region,2015,11,Nov,2015-11,Post-Monsoon,11.0,1.147
+Andhra Pradesh,2015-11-01,2015-17,2016/2.csv,3664.0,3662.0,State/UT,Southern Region,2015,11,Nov,2015-11,Post-Monsoon,2.0,0.0546
+Karnataka,2015-11-01,2015-17,2016/2.csv,4704.0,4558.0,State/UT,Southern Region,2015,11,Nov,2015-11,Post-Monsoon,146.0,3.1037
+Kerala,2015-11-01,2015-17,2016/2.csv,1830.0,1825.0,State/UT,Southern Region,2015,11,Nov,2015-11,Post-Monsoon,5.0,0.2732
+Lakshadweep,2015-11-01,2015-17,2016/2.csv,4.0,4.0,State/UT,Southern Region,2015,11,Nov,2015-11,Post-Monsoon,0.0,0.0
+Puducherry,2015-11-01,2015-17,2016/2.csv,161.0,161.0,State/UT,Southern Region,2015,11,Nov,2015-11,Post-Monsoon,0.0,0.0
+Tamil Nadu,2015-11-01,2015-17,2016/2.csv,6249.0,6246.0,State/UT,Southern Region,2015,11,Nov,2015-11,Post-Monsoon,3.0,0.048
+Telangana,2015-11-01,2015-17,2016/2.csv,3886.0,3884.0,State/UT,Southern Region,2015,11,Nov,2015-11,Post-Monsoon,2.0,0.0515
+Chhattisgarh,2015-11-01,2015-17,2016/2.csv,2268.0,2250.0,State/UT,Western Region,2015,11,Nov,2015-11,Post-Monsoon,18.0,0.7937
+Dadra & Nagar Haveli and Daman & Diu,2015-11-01,2015-17,2016/2.csv,658.0,658.0,State/UT,Western Region,2015,11,Nov,2015-11,Post-Monsoon,0.0,0.0
+Goa,2015-11-01,2015-17,2016/2.csv,422.0,422.0,State/UT,Western Region,2015,11,Nov,2015-11,Post-Monsoon,0.0,0.0
+Gujarat,2015-11-01,2015-17,2016/2.csv,8452.0,8452.0,State/UT,Western Region,2015,11,Nov,2015-11,Post-Monsoon,0.0,0.0
+Madhya Pradesh,2015-11-01,2015-17,2016/2.csv,5832.0,5832.0,State/UT,Western Region,2015,11,Nov,2015-11,Post-Monsoon,0.0,0.0
+Maharashtra,2015-11-01,2015-17,2016/2.csv,11809.0,11809.0,State/UT,Western Region,2015,11,Nov,2015-11,Post-Monsoon,0.0,0.0
+All India,2015-12-01,2015-17,2016/3.csv,89380.0,87885.0,National,All India,2015,12,Dec,2015-12,Winter,1495.0,1.6726
+Eastern Region,2015-12-01,2015-17,2016/3.csv,9509.0,9457.0,Region,Eastern Region,2015,12,Dec,2015-12,Winter,52.0,0.5469
+North-Eastern Region,2015-12-01,2015-17,2016/3.csv,1141.0,1110.0,Region,North-Eastern Region,2015,12,Dec,2015-12,Winter,31.0,2.7169
+Northern Region,2015-12-01,2015-17,2016/3.csv,26438.0,25305.0,Region,Northern Region,2015,12,Dec,2015-12,Winter,1133.0,4.2855
+Southern Region,2015-12-01,2015-17,2016/3.csv,22321.0,22093.0,Region,Southern Region,2015,12,Dec,2015-12,Winter,228.0,1.0215
+Western Region,2015-12-01,2015-17,2016/3.csv,29971.0,29920.0,Region,Western Region,2015,12,Dec,2015-12,Winter,51.0,0.1702
+Andaman & Nicobar,2015-12-01,2015-17,2016/3.csv,20.0,15.0,State/UT,Eastern Region,2015,12,Dec,2015-12,Winter,5.0,25.0
+Bihar,2015-12-01,2015-17,2016/3.csv,2028.0,2010.0,State/UT,Eastern Region,2015,12,Dec,2015-12,Winter,18.0,0.8876
+DVC,2015-12-01,2015-17,2016/3.csv,1525.0,1522.0,State/UT,Eastern Region,2015,12,Dec,2015-12,Winter,3.0,0.1967
+Jharkhand,2015-12-01,2015-17,2016/3.csv,669.0,642.0,State/UT,Eastern Region,2015,12,Dec,2015-12,Winter,27.0,4.0359
+Odisha,2015-12-01,2015-17,2016/3.csv,1955.0,1953.0,State/UT,Eastern Region,2015,12,Dec,2015-12,Winter,2.0,0.1023
+Sikkim,2015-12-01,2015-17,2016/3.csv,34.0,34.0,State/UT,Eastern Region,2015,12,Dec,2015-12,Winter,0.0,0.0
+West Bengal,2015-12-01,2015-17,2016/3.csv,3298.0,3296.0,State/UT,Eastern Region,2015,12,Dec,2015-12,Winter,2.0,0.0606
+Arunachal Pradesh,2015-12-01,2015-17,2016/3.csv,56.0,54.0,State/UT,North-Eastern Region,2015,12,Dec,2015-12,Winter,2.0,3.5714
+Assam,2015-12-01,2015-17,2016/3.csv,656.0,643.0,State/UT,North-Eastern Region,2015,12,Dec,2015-12,Winter,13.0,1.9817
+Manipur,2015-12-01,2015-17,2016/3.csv,76.0,74.0,State/UT,North-Eastern Region,2015,12,Dec,2015-12,Winter,2.0,2.6316
+Meghalaya,2015-12-01,2015-17,2016/3.csv,167.0,158.0,State/UT,North-Eastern Region,2015,12,Dec,2015-12,Winter,9.0,5.3892
+Mizoram,2015-12-01,2015-17,2016/3.csv,43.0,42.0,State/UT,North-Eastern Region,2015,12,Dec,2015-12,Winter,1.0,2.3256
+Nagaland,2015-12-01,2015-17,2016/3.csv,64.0,62.0,State/UT,North-Eastern Region,2015,12,Dec,2015-12,Winter,2.0,3.125
+Tripura,2015-12-01,2015-17,2016/3.csv,79.0,77.0,State/UT,North-Eastern Region,2015,12,Dec,2015-12,Winter,2.0,2.5316
+Chandigarh,2015-12-01,2015-17,2016/3.csv,108.0,108.0,State/UT,Northern Region,2015,12,Dec,2015-12,Winter,0.0,0.0
+Delhi,2015-12-01,2015-17,2016/3.csv,1904.0,1901.0,State/UT,Northern Region,2015,12,Dec,2015-12,Winter,3.0,0.1576
+Haryana,2015-12-01,2015-17,2016/3.csv,3490.0,3490.0,State/UT,Northern Region,2015,12,Dec,2015-12,Winter,0.0,0.0
+Himachal Pradesh,2015-12-01,2015-17,2016/3.csv,777.0,773.0,State/UT,Northern Region,2015,12,Dec,2015-12,Winter,4.0,0.5148
+Jammu & Kashmir (incl. Ladakh),2015-12-01,2015-17,2016/3.csv,1538.0,1309.0,State/UT,Northern Region,2015,12,Dec,2015-12,Winter,229.0,14.8895
+Punjab,2015-12-01,2015-17,2016/3.csv,3212.0,3212.0,State/UT,Northern Region,2015,12,Dec,2015-12,Winter,0.0,0.0
+Rajasthan,2015-12-01,2015-17,2016/3.csv,6348.0,6336.0,State/UT,Northern Region,2015,12,Dec,2015-12,Winter,12.0,0.189
+Uttar Pradesh,2015-12-01,2015-17,2016/3.csv,7976.0,7115.0,State/UT,Northern Region,2015,12,Dec,2015-12,Winter,861.0,10.7949
+Uttarakhand,2015-12-01,2015-17,2016/3.csv,1085.0,1061.0,State/UT,Northern Region,2015,12,Dec,2015-12,Winter,24.0,2.212
+Andhra Pradesh,2015-12-01,2015-17,2016/3.csv,3925.0,3921.0,State/UT,Southern Region,2015,12,Dec,2015-12,Winter,4.0,0.1019
+Karnataka,2015-12-01,2015-17,2016/3.csv,5215.0,5008.0,State/UT,Southern Region,2015,12,Dec,2015-12,Winter,207.0,3.9693
+Kerala,2015-12-01,2015-17,2016/3.csv,1947.0,1943.0,State/UT,Southern Region,2015,12,Dec,2015-12,Winter,4.0,0.2054
+Lakshadweep,2015-12-01,2015-17,2016/3.csv,4.0,4.0,State/UT,Southern Region,2015,12,Dec,2015-12,Winter,0.0,0.0
+Puducherry,2015-12-01,2015-17,2016/3.csv,182.0,181.0,State/UT,Southern Region,2015,12,Dec,2015-12,Winter,1.0,0.5495
+Tamil Nadu,2015-12-01,2015-17,2016/3.csv,6948.0,6940.0,State/UT,Southern Region,2015,12,Dec,2015-12,Winter,8.0,0.1151
+Telangana,2015-12-01,2015-17,2016/3.csv,4104.0,4100.0,State/UT,Southern Region,2015,12,Dec,2015-12,Winter,4.0,0.0975
+Chhattisgarh,2015-12-01,2015-17,2016/3.csv,2150.0,2117.0,State/UT,Western Region,2015,12,Dec,2015-12,Winter,33.0,1.5349
+Dadra & Nagar Haveli and Daman & Diu,2015-12-01,2015-17,2016/3.csv,697.0,697.0,State/UT,Western Region,2015,12,Dec,2015-12,Winter,0.0,0.0
+Goa,2015-12-01,2015-17,2016/3.csv,441.0,441.0,State/UT,Western Region,2015,12,Dec,2015-12,Winter,0.0,0.0
+Gujarat,2015-12-01,2015-17,2016/3.csv,8236.0,8236.0,State/UT,Western Region,2015,12,Dec,2015-12,Winter,0.0,0.0
+Madhya Pradesh,2015-12-01,2015-17,2016/3.csv,6757.0,6757.0,State/UT,Western Region,2015,12,Dec,2015-12,Winter,0.0,0.0
+Maharashtra,2015-12-01,2015-17,2016/3.csv,11690.0,11672.0,State/UT,Western Region,2015,12,Dec,2015-12,Winter,18.0,0.154
+All India,2016-01-01,2015-17,2016/4.csv,91476.34081,89731.09773,National,All India,2016,1,Jan,2016-01,Winter,1745.2431,1.9079
+Eastern Region,2016-01-01,2015-17,2016/4.csv,9946.648452,9857.220378,Region,Eastern Region,2016,1,Jan,2016-01,Winter,89.4281,0.8991
+North-Eastern Region,2016-01-01,2015-17,2016/4.csv,1175.0,1135.8,Region,North-Eastern Region,2016,1,Jan,2016-01,Winter,39.2,3.3362
+Northern Region,2016-01-01,2015-17,2016/4.csv,27207.826,25880.435,Region,Northern Region,2016,1,Jan,2016-01,Winter,1327.391,4.8787
+Southern Region,2016-01-01,2015-17,2016/4.csv,23877.86635,23651.64235,Region,Southern Region,2016,1,Jan,2016-01,Winter,226.224,0.9474
+Western Region,2016-01-01,2015-17,2016/4.csv,29269.0,29206.0,Region,Western Region,2016,1,Jan,2016-01,Winter,63.0,0.2152
+Andaman & Nicobar,2016-01-01,2015-17,2016/4.csv,20.0,15.0,State/UT,Eastern Region,2016,1,Jan,2016-01,Winter,5.0,25.0
+Bihar,2016-01-01,2015-17,2016/4.csv,2140.536689,2132.901658,State/UT,Eastern Region,2016,1,Jan,2016-01,Winter,7.635,0.3567
+DVC,2016-01-01,2015-17,2016/4.csv,1510.187024,1476.484376,State/UT,Eastern Region,2016,1,Jan,2016-01,Winter,33.7026,2.2317
+Jharkhand,2016-01-01,2015-17,2016/4.csv,705.5195747,660.9250357,State/UT,Eastern Region,2016,1,Jan,2016-01,Winter,44.5945,6.3208
+Odisha,2016-01-01,2015-17,2016/4.csv,2074.311692,2072.86069,State/UT,Eastern Region,2016,1,Jan,2016-01,Winter,1.451,0.07
+Sikkim,2016-01-01,2015-17,2016/4.csv,39.17046516,39.14306501,State/UT,Eastern Region,2016,1,Jan,2016-01,Winter,0.0274,0.07
+West Bengal,2016-01-01,2015-17,2016/4.csv,3476.923006,3474.905554,State/UT,Eastern Region,2016,1,Jan,2016-01,Winter,2.0175,0.058
+Arunachal Pradesh,2016-01-01,2015-17,2016/4.csv,61.0,60.0,State/UT,North-Eastern Region,2016,1,Jan,2016-01,Winter,1.0,1.6393
+Assam,2016-01-01,2015-17,2016/4.csv,683.0,669.0,State/UT,North-Eastern Region,2016,1,Jan,2016-01,Winter,14.0,2.0498
+Manipur,2016-01-01,2015-17,2016/4.csv,80.0,77.8,State/UT,North-Eastern Region,2016,1,Jan,2016-01,Winter,2.2,2.75
+Meghalaya,2016-01-01,2015-17,2016/4.csv,185.0,167.0,State/UT,North-Eastern Region,2016,1,Jan,2016-01,Winter,18.0,9.7297
+Mizoram,2016-01-01,2015-17,2016/4.csv,46.0,45.0,State/UT,North-Eastern Region,2016,1,Jan,2016-01,Winter,1.0,2.1739
+Nagaland,2016-01-01,2015-17,2016/4.csv,67.0,65.0,State/UT,North-Eastern Region,2016,1,Jan,2016-01,Winter,2.0,2.9851
+Tripura,2016-01-01,2015-17,2016/4.csv,53.0,52.0,State/UT,North-Eastern Region,2016,1,Jan,2016-01,Winter,1.0,1.8868
+Chandigarh,2016-01-01,2015-17,2016/4.csv,116.408,116.408,State/UT,Northern Region,2016,1,Jan,2016-01,Winter,0.0,0.0
+Delhi,2016-01-01,2015-17,2016/4.csv,1969.525,1965.108,State/UT,Northern Region,2016,1,Jan,2016-01,Winter,4.417,0.2243
+Haryana,2016-01-01,2015-17,2016/4.csv,3644.24,3644.24,State/UT,Northern Region,2016,1,Jan,2016-01,Winter,0.0,0.0
+Himachal Pradesh,2016-01-01,2015-17,2016/4.csv,774.906,767.868,State/UT,Northern Region,2016,1,Jan,2016-01,Winter,7.038,0.9082
+Jammu & Kashmir (incl. Ladakh),2016-01-01,2015-17,2016/4.csv,1587.3,1349.645,State/UT,Northern Region,2016,1,Jan,2016-01,Winter,237.655,14.9723
+Punjab,2016-01-01,2015-17,2016/4.csv,3072.69,3072.69,State/UT,Northern Region,2016,1,Jan,2016-01,Winter,0.0,0.0
+Rajasthan,2016-01-01,2015-17,2016/4.csv,6567.954,6475.702,State/UT,Northern Region,2016,1,Jan,2016-01,Winter,92.252,1.4046
+Uttar Pradesh,2016-01-01,2015-17,2016/4.csv,8339.677,7384.197,State/UT,Northern Region,2016,1,Jan,2016-01,Winter,955.48,11.457
+Uttarakhand,2016-01-01,2015-17,2016/4.csv,1135.126,1104.577,State/UT,Northern Region,2016,1,Jan,2016-01,Winter,30.549,2.6912
+Andhra Pradesh,2016-01-01,2015-17,2016/4.csv,4122.21578,4121.6909,State/UT,Southern Region,2016,1,Jan,2016-01,Winter,0.5249,0.0127
+Karnataka,2016-01-01,2015-17,2016/4.csv,5718.917683,5495.026483,State/UT,Southern Region,2016,1,Jan,2016-01,Winter,223.8912,3.9149
+Kerala,2016-01-01,2015-17,2016/4.csv,1930.933999,1930.685599,State/UT,Southern Region,2016,1,Jan,2016-01,Winter,0.2484,0.0129
+Lakshadweep,2016-01-01,2015-17,2016/4.csv,4.0,4.0,State/UT,Southern Region,2016,1,Jan,2016-01,Winter,0.0,0.0
+Puducherry,2016-01-01,2015-17,2016/4.csv,188.5520254,188.5261054,State/UT,Southern Region,2016,1,Jan,2016-01,Winter,0.0259,0.0137
+Tamil Nadu,2016-01-01,2015-17,2016/4.csv,7887.219101,7886.206061,State/UT,Southern Region,2016,1,Jan,2016-01,Winter,1.013,0.0128
+Telangana,2016-01-01,2015-17,2016/4.csv,4030.027766,4029.507206,State/UT,Southern Region,2016,1,Jan,2016-01,Winter,0.5206,0.0129
+Chhattisgarh,2016-01-01,2015-17,2016/4.csv,2044.0,2023.0,State/UT,Western Region,2016,1,Jan,2016-01,Winter,21.0,1.0274
+Dadra & Nagar Haveli and Daman & Diu,2016-01-01,2015-17,2016/4.csv,699.0,699.0,State/UT,Western Region,2016,1,Jan,2016-01,Winter,0.0,0.0
+Goa,2016-01-01,2015-17,2016/4.csv,434.0,434.0,State/UT,Western Region,2016,1,Jan,2016-01,Winter,0.0,0.0
+Gujarat,2016-01-01,2015-17,2016/4.csv,8437.0,8437.0,State/UT,Western Region,2016,1,Jan,2016-01,Winter,0.0,0.0
+Madhya Pradesh,2016-01-01,2015-17,2016/4.csv,6358.0,6358.0,State/UT,Western Region,2016,1,Jan,2016-01,Winter,0.0,0.0
+Maharashtra,2016-01-01,2015-17,2016/4.csv,11297.0,11255.0,State/UT,Western Region,2016,1,Jan,2016-01,Winter,42.0,0.3718
+All India,2016-02-01,2015-17,2016/5.csv,89093.6991,87562.36113,National,All India,2016,2,Feb,2016-02,Winter,1531.338,1.7188
+Eastern Region,2016-02-01,2015-17,2016/5.csv,9543.704526,9442.853292,Region,Eastern Region,2016,2,Feb,2016-02,Winter,100.8512,1.0567
+North-Eastern Region,2016-02-01,2015-17,2016/5.csv,1110.52,1087.04,Region,North-Eastern Region,2016,2,Feb,2016-02,Winter,23.48,2.1143
+Northern Region,2016-02-01,2015-17,2016/5.csv,25121.657,23932.689,Region,Northern Region,2016,2,Feb,2016-02,Winter,1188.968,4.7328
+Southern Region,2016-02-01,2015-17,2016/5.csv,24707.06041,24495.34168,Region,Southern Region,2016,2,Feb,2016-02,Winter,211.7187,0.8569
+Western Region,2016-02-01,2015-17,2016/5.csv,28610.75716,28604.43716,Region,Western Region,2016,2,Feb,2016-02,Winter,6.32,0.0221
+Andaman & Nicobar,2016-02-01,2015-17,2016/5.csv,20.0,15.0,State/UT,Eastern Region,2016,2,Feb,2016-02,Winter,5.0,25.0
+Bihar,2016-02-01,2015-17,2016/5.csv,1848.822693,1817.613858,State/UT,Eastern Region,2016,2,Feb,2016-02,Winter,31.2088,1.688
+DVC,2016-02-01,2015-17,2016/5.csv,1386.547514,1373.595266,State/UT,Eastern Region,2016,2,Feb,2016-02,Winter,12.9522,0.9341
+Jharkhand,2016-02-01,2015-17,2016/5.csv,640.7127297,593.5764881,State/UT,Eastern Region,2016,2,Feb,2016-02,Winter,47.1362,7.3568
+Odisha,2016-02-01,2015-17,2016/5.csv,2108.278633,2108.0,State/UT,Eastern Region,2016,2,Feb,2016-02,Winter,0.2786,0.0132
+Sikkim,2016-02-01,2015-17,2016/5.csv,36.40179188,36.0,State/UT,Eastern Region,2016,2,Feb,2016-02,Winter,0.4018,1.1038
+West Bengal,2016-02-01,2015-17,2016/5.csv,3522.941164,3514.06768,State/UT,Eastern Region,2016,2,Feb,2016-02,Winter,8.8735,0.2519
+Arunachal Pradesh,2016-02-01,2015-17,2016/5.csv,58.65,57.72,State/UT,North-Eastern Region,2016,2,Feb,2016-02,Winter,0.93,1.5857
+Assam,2016-02-01,2015-17,2016/5.csv,636.1,617.9,State/UT,North-Eastern Region,2016,2,Feb,2016-02,Winter,18.2,2.8612
+Manipur,2016-02-01,2015-17,2016/5.csv,69.39,68.36,State/UT,North-Eastern Region,2016,2,Feb,2016-02,Winter,1.03,1.4844
+Meghalaya,2016-02-01,2015-17,2016/5.csv,155.56,155.56,State/UT,North-Eastern Region,2016,2,Feb,2016-02,Winter,0.0,0.0
+Mizoram,2016-02-01,2015-17,2016/5.csv,41.8,41.08,State/UT,North-Eastern Region,2016,2,Feb,2016-02,Winter,0.72,1.7225
+Nagaland,2016-02-01,2015-17,2016/5.csv,60.66,59.67,State/UT,North-Eastern Region,2016,2,Feb,2016-02,Winter,0.99,1.632
+Tripura,2016-02-01,2015-17,2016/5.csv,88.36,86.75,State/UT,North-Eastern Region,2016,2,Feb,2016-02,Winter,1.61,1.8221
+Chandigarh,2016-02-01,2015-17,2016/5.csv,101.365,101.365,State/UT,Northern Region,2016,2,Feb,2016-02,Winter,0.0,0.0
+Delhi,2016-02-01,2015-17,2016/5.csv,1772.951,1771.69,State/UT,Northern Region,2016,2,Feb,2016-02,Winter,1.261,0.0711
+Haryana,2016-02-01,2015-17,2016/5.csv,3447.69,3447.69,State/UT,Northern Region,2016,2,Feb,2016-02,Winter,0.0,0.0
+Himachal Pradesh,2016-02-01,2015-17,2016/5.csv,723.225,721.065,State/UT,Northern Region,2016,2,Feb,2016-02,Winter,2.16,0.2987
+Jammu & Kashmir (incl. Ladakh),2016-02-01,2015-17,2016/5.csv,1432.4,1218.577,State/UT,Northern Region,2016,2,Feb,2016-02,Winter,213.823,14.9276
+Punjab,2016-02-01,2015-17,2016/5.csv,3018.34,3018.34,State/UT,Northern Region,2016,2,Feb,2016-02,Winter,0.0,0.0
+Rajasthan,2016-02-01,2015-17,2016/5.csv,5862.09,5855.19,State/UT,Northern Region,2016,2,Feb,2016-02,Winter,6.9,0.1177
+Uttar Pradesh,2016-02-01,2015-17,2016/5.csv,7755.928,6795.188,State/UT,Northern Region,2016,2,Feb,2016-02,Winter,960.74,12.3872
+Uttarakhand,2016-02-01,2015-17,2016/5.csv,1007.668,1003.584,State/UT,Northern Region,2016,2,Feb,2016-02,Winter,4.084,0.4053
+Andhra Pradesh,2016-02-01,2015-17,2016/5.csv,4326.405825,4326.0,State/UT,Southern Region,2016,2,Feb,2016-02,Winter,0.4058,0.0094
+Karnataka,2016-02-01,2015-17,2016/5.csv,5776.123682,5565.341682,State/UT,Southern Region,2016,2,Feb,2016-02,Winter,210.782,3.6492
+Kerala,2016-02-01,2015-17,2016/5.csv,1964.0,1964.0,State/UT,Southern Region,2016,2,Feb,2016-02,Winter,0.0,0.0
+Lakshadweep,2016-02-01,2015-17,2016/5.csv,4.0,4.0,State/UT,Southern Region,2016,2,Feb,2016-02,Winter,0.0,0.0
+Puducherry,2016-02-01,2015-17,2016/5.csv,194.1724852,194.0,State/UT,Southern Region,2016,2,Feb,2016-02,Winter,0.1725,0.0888
+Tamil Nadu,2016-02-01,2015-17,2016/5.csv,8240.358417,8240.0,State/UT,Southern Region,2016,2,Feb,2016-02,Winter,0.3584,0.0043
+Telangana,2016-02-01,2015-17,2016/5.csv,4206.0,4206.0,State/UT,Southern Region,2016,2,Feb,2016-02,Winter,0.0,0.0
+Chhattisgarh,2016-02-01,2015-17,2016/5.csv,2002.1004,1998.3004,State/UT,Western Region,2016,2,Feb,2016-02,Winter,3.8,0.1898
+Dadra & Nagar Haveli and Daman & Diu,2016-02-01,2015-17,2016/5.csv,688.1929600000001,688.1929600000001,State/UT,Western Region,2016,2,Feb,2016-02,Winter,0.0,0.0
+Goa,2016-02-01,2015-17,2016/5.csv,409.0,409.0,State/UT,Western Region,2016,2,Feb,2016-02,Winter,0.0,0.0
+Gujarat,2016-02-01,2015-17,2016/5.csv,8136.26517,8136.26517,State/UT,Western Region,2016,2,Feb,2016-02,Winter,0.0,0.0
+Madhya Pradesh,2016-02-01,2015-17,2016/5.csv,5771.4561,5771.4561,State/UT,Western Region,2016,2,Feb,2016-02,Winter,0.0,0.0
+Maharashtra,2016-02-01,2015-17,2016/5.csv,11603.74253,11601.22253,State/UT,Western Region,2016,2,Feb,2016-02,Winter,2.52,0.0217
+All India,2016-03-01,2015-17,2016/6.csv,96147.37167,94625.46767,National,All India,2016,3,Mar,2016-03,Summer,1521.904,1.5829
+Eastern Region,2016-03-01,2015-17,2016/6.csv,11137.6041,11079.0901,Region,Eastern Region,2016,3,Mar,2016-03,Summer,58.514,0.5254
+North-Eastern Region,2016-03-01,2015-17,2016/6.csv,1197.0,1163.0,Region,North-Eastern Region,2016,3,Mar,2016-03,Summer,34.0,2.8404
+Northern Region,2016-03-01,2015-17,2016/6.csv,25356.9425,24244.3005,Region,Northern Region,2016,3,Mar,2016-03,Summer,1112.642,4.3879
+Southern Region,2016-03-01,2015-17,2016/6.csv,27819.27088,27520.62288,Region,Southern Region,2016,3,Mar,2016-03,Summer,298.648,1.0735
+Western Region,2016-03-01,2015-17,2016/6.csv,30636.55419,30618.45419,Region,Western Region,2016,3,Mar,2016-03,Summer,18.1,0.0591
+Andaman & Nicobar,2016-03-01,2015-17,2016/6.csv,20.0,15.0,State/UT,Eastern Region,2016,3,Mar,2016-03,Summer,5.0,25.0
+Bihar,2016-03-01,2015-17,2016/6.csv,2074.054595,2057.754595,State/UT,Eastern Region,2016,3,Mar,2016-03,Summer,16.3,0.7859
+DVC,2016-03-01,2015-17,2016/6.csv,1522.268782,1503.258782,State/UT,Eastern Region,2016,3,Mar,2016-03,Summer,19.01,1.2488
+Jharkhand,2016-03-01,2015-17,2016/6.csv,665.3385113,664.9805113,State/UT,Eastern Region,2016,3,Mar,2016-03,Summer,0.358,0.0538
+Odisha,2016-03-01,2015-17,2016/6.csv,2392.287705,2392.287705,State/UT,Eastern Region,2016,3,Mar,2016-03,Summer,0.0,0.0
+Sikkim,2016-03-01,2015-17,2016/6.csv,39.69080582,39.69080582,State/UT,Eastern Region,2016,3,Mar,2016-03,Summer,0.0,0.0
+West Bengal,2016-03-01,2015-17,2016/6.csv,4443.963704,4421.117704,State/UT,Eastern Region,2016,3,Mar,2016-03,Summer,22.846,0.5141
+Arunachal Pradesh,2016-03-01,2015-17,2016/6.csv,62.0,61.0,State/UT,North-Eastern Region,2016,3,Mar,2016-03,Summer,1.0,1.6129
+Assam,2016-03-01,2015-17,2016/6.csv,694.0,668.0,State/UT,North-Eastern Region,2016,3,Mar,2016-03,Summer,26.0,3.7464
+Manipur,2016-03-01,2015-17,2016/6.csv,71.0,69.0,State/UT,North-Eastern Region,2016,3,Mar,2016-03,Summer,2.0,2.8169
+Meghalaya,2016-03-01,2015-17,2016/6.csv,143.0,143.0,State/UT,North-Eastern Region,2016,3,Mar,2016-03,Summer,0.0,0.0
+Mizoram,2016-03-01,2015-17,2016/6.csv,42.0,41.0,State/UT,North-Eastern Region,2016,3,Mar,2016-03,Summer,1.0,2.381
+Nagaland,2016-03-01,2015-17,2016/6.csv,62.0,61.0,State/UT,North-Eastern Region,2016,3,Mar,2016-03,Summer,1.0,1.6129
+Tripura,2016-03-01,2015-17,2016/6.csv,123.0,120.0,State/UT,North-Eastern Region,2016,3,Mar,2016-03,Summer,3.0,2.439
+Chandigarh,2016-03-01,2015-17,2016/6.csv,101.704,101.704,State/UT,Northern Region,2016,3,Mar,2016-03,Summer,0.0,0.0
+Delhi,2016-03-01,2015-17,2016/6.csv,1931.435,1928.412,State/UT,Northern Region,2016,3,Mar,2016-03,Summer,3.023,0.1565
+Haryana,2016-03-01,2015-17,2016/6.csv,3231.8702,3231.8702,State/UT,Northern Region,2016,3,Mar,2016-03,Summer,0.0,0.0
+Himachal Pradesh,2016-03-01,2015-17,2016/6.csv,724.97,724.203,State/UT,Northern Region,2016,3,Mar,2016-03,Summer,0.767,0.1058
+Jammu & Kashmir (incl. Ladakh),2016-03-01,2015-17,2016/6.csv,1481.5,1257.297,State/UT,Northern Region,2016,3,Mar,2016-03,Summer,224.203,15.1335
+Punjab,2016-03-01,2015-17,2016/6.csv,2882.656298,2882.656298,State/UT,Northern Region,2016,3,Mar,2016-03,Summer,0.0,0.0
+Rajasthan,2016-03-01,2015-17,2016/6.csv,5619.992,5618.803,State/UT,Northern Region,2016,3,Mar,2016-03,Summer,1.189,0.0212
+Uttar Pradesh,2016-03-01,2015-17,2016/6.csv,8395.781,7513.871,State/UT,Northern Region,2016,3,Mar,2016-03,Summer,881.91,10.5042
+Uttarakhand,2016-03-01,2015-17,2016/6.csv,987.034,985.484,State/UT,Northern Region,2016,3,Mar,2016-03,Summer,1.55,0.157
+Andhra Pradesh,2016-03-01,2015-17,2016/6.csv,4794.160617,4793.110857,State/UT,Southern Region,2016,3,Mar,2016-03,Summer,1.0498,0.0219
+Karnataka,2016-03-01,2015-17,2016/6.csv,6457.248597,6172.866197,State/UT,Southern Region,2016,3,Mar,2016-03,Summer,284.3824,4.4041
+Kerala,2016-03-01,2015-17,2016/6.csv,2309.223042,2299.126242,State/UT,Southern Region,2016,3,Mar,2016-03,Summer,10.0968,0.4372
+Lakshadweep,2016-03-01,2015-17,2016/6.csv,4.0,4.0,State/UT,Southern Region,2016,3,Mar,2016-03,Summer,0.0,0.0
+Puducherry,2016-03-01,2015-17,2016/6.csv,224.1969461,224.1451061,State/UT,Southern Region,2016,3,Mar,2016-03,Summer,0.0518,0.0231
+Tamil Nadu,2016-03-01,2015-17,2016/6.csv,9519.100229,9517.074149,State/UT,Southern Region,2016,3,Mar,2016-03,Summer,2.0261,0.0213
+Telangana,2016-03-01,2015-17,2016/6.csv,4515.341449,4514.300329,State/UT,Southern Region,2016,3,Mar,2016-03,Summer,1.0411,0.0231
+Chhattisgarh,2016-03-01,2015-17,2016/6.csv,2314.46172,2296.36172,State/UT,Western Region,2016,3,Mar,2016-03,Summer,18.1,0.782
+Dadra & Nagar Haveli and Daman & Diu,2016-03-01,2015-17,2016/6.csv,715.71136,715.71136,State/UT,Western Region,2016,3,Mar,2016-03,Summer,0.0,0.0
+Goa,2016-03-01,2015-17,2016/6.csv,426.6652,426.6652,State/UT,Western Region,2016,3,Mar,2016-03,Summer,0.0,0.0
+Gujarat,2016-03-01,2015-17,2016/6.csv,9089.20341,9089.20341,State/UT,Western Region,2016,3,Mar,2016-03,Summer,0.0,0.0
+Madhya Pradesh,2016-03-01,2015-17,2016/6.csv,5395.3805,5395.3805,State/UT,Western Region,2016,3,Mar,2016-03,Summer,0.0,0.0
+Maharashtra,2016-03-01,2015-17,2016/6.csv,12695.132,12695.132,State/UT,Western Region,2016,3,Mar,2016-03,Summer,0.0,0.0
+All India,2016-05-01,2015-17,2016/7.csv,99442.07479,98836.06323,National,All India,2016,5,May,2016-05,Summer,606.0116,0.6094
+Eastern Region,2016-05-01,2015-17,2016/7.csv,11157.59622,11103.52922,Region,Eastern Region,2016,5,May,2016-05,Summer,54.067,0.4846
+North-Eastern Region,2016-05-01,2015-17,2016/7.csv,1175.25,1118.04,Region,North-Eastern Region,2016,5,May,2016-05,Summer,57.21,4.8679
+Northern Region,2016-05-01,2015-17,2016/7.csv,31091.64,30621.258,Region,Northern Region,2016,5,May,2016-05,Summer,470.382,1.5129
+Southern Region,2016-05-01,2015-17,2016/7.csv,25299.72447,25296.77191,Region,Southern Region,2016,5,May,2016-05,Summer,2.9526,0.0117
+Western Region,2016-05-01,2015-17,2016/7.csv,30717.86411,30696.46411,Region,Western Region,2016,5,May,2016-05,Summer,21.4,0.0697
+Andaman & Nicobar,2016-05-01,2015-17,2016/7.csv,20.0,15.0,State/UT,Eastern Region,2016,5,May,2016-05,Summer,5.0,25.0
+Bihar,2016-05-01,2015-17,2016/7.csv,2474.634948,2458.929948,State/UT,Eastern Region,2016,5,May,2016-05,Summer,15.705,0.6346
+DVC,2016-05-01,2015-17,2016/7.csv,1465.6954,1454.1954,State/UT,Eastern Region,2016,5,May,2016-05,Summer,11.5,0.7846
+Jharkhand,2016-05-01,2015-17,2016/7.csv,708.382266,708.382266,State/UT,Eastern Region,2016,5,May,2016-05,Summer,0.0,0.0
+Odisha,2016-05-01,2015-17,2016/7.csv,2489.340906,2489.340906,State/UT,Eastern Region,2016,5,May,2016-05,Summer,0.0,0.0
+Sikkim,2016-05-01,2015-17,2016/7.csv,42.81699532,42.81699532,State/UT,Eastern Region,2016,5,May,2016-05,Summer,0.0,0.0
+West Bengal,2016-05-01,2015-17,2016/7.csv,3976.725701,3949.863701,State/UT,Eastern Region,2016,5,May,2016-05,Summer,26.862,0.6755
+Arunachal Pradesh,2016-05-01,2015-17,2016/7.csv,54.0,52.0,State/UT,North-Eastern Region,2016,5,May,2016-05,Summer,2.0,3.7037
+Assam,2016-05-01,2015-17,2016/7.csv,733.3,689.9,State/UT,North-Eastern Region,2016,5,May,2016-05,Summer,43.4,5.9185
+Manipur,2016-05-01,2015-17,2016/7.csv,58.3,55.3,State/UT,North-Eastern Region,2016,5,May,2016-05,Summer,3.0,5.1458
+Meghalaya,2016-05-01,2015-17,2016/7.csv,130.1,130.1,State/UT,North-Eastern Region,2016,5,May,2016-05,Summer,0.0,0.0
+Mizoram,2016-05-01,2015-17,2016/7.csv,39.0,37.6,State/UT,North-Eastern Region,2016,5,May,2016-05,Summer,1.4,3.5897
+Nagaland,2016-05-01,2015-17,2016/7.csv,55.9,54.4,State/UT,North-Eastern Region,2016,5,May,2016-05,Summer,1.5,2.6834
+Tripura,2016-05-01,2015-17,2016/7.csv,104.65,98.74,State/UT,North-Eastern Region,2016,5,May,2016-05,Summer,5.91,5.6474
+Chandigarh,2016-05-01,2015-17,2016/7.csv,172.75,172.75,State/UT,Northern Region,2016,5,May,2016-05,Summer,0.0,0.0
+Delhi,2016-05-01,2015-17,2016/7.csv,3286.834,3280.561,State/UT,Northern Region,2016,5,May,2016-05,Summer,6.273,0.1909
+Haryana,2016-05-01,2015-17,2016/7.csv,4195.89,4195.89,State/UT,Northern Region,2016,5,May,2016-05,Summer,0.0,0.0
+Himachal Pradesh,2016-05-01,2015-17,2016/7.csv,750.334,747.674,State/UT,Northern Region,2016,5,May,2016-05,Summer,2.66,0.3545
+Jammu & Kashmir (incl. Ladakh),2016-05-01,2015-17,2016/7.csv,1539.6,1231.46,State/UT,Northern Region,2016,5,May,2016-05,Summer,308.14,20.0143
+Punjab,2016-05-01,2015-17,2016/7.csv,4733.76,4733.76,State/UT,Northern Region,2016,5,May,2016-05,Summer,0.0,0.0
+Rajasthan,2016-05-01,2015-17,2016/7.csv,5940.82,5932.45,State/UT,Northern Region,2016,5,May,2016-05,Summer,8.37,0.1409
+Uttar Pradesh,2016-05-01,2015-17,2016/7.csv,9312.45,9175.706,State/UT,Northern Region,2016,5,May,2016-05,Summer,136.744,1.4684
+Uttarakhand,2016-05-01,2015-17,2016/7.csv,1159.202,1151.007,State/UT,Northern Region,2016,5,May,2016-05,Summer,8.195,0.707
+Andhra Pradesh,2016-05-01,2015-17,2016/7.csv,4444.620388,4444.620388,State/UT,Southern Region,2016,5,May,2016-05,Summer,0.0,0.0
+Karnataka,2016-05-01,2015-17,2016/7.csv,5458.947865,5458.947865,State/UT,Southern Region,2016,5,May,2016-05,Summer,0.0,0.0
+Kerala,2016-05-01,2015-17,2016/7.csv,2181.018329,2178.065769,State/UT,Southern Region,2016,5,May,2016-05,Summer,2.9526,0.1354
+Lakshadweep,2016-05-01,2015-17,2016/7.csv,4.0,4.0,State/UT,Southern Region,2016,5,May,2016-05,Summer,0.0,0.0
+Puducherry,2016-05-01,2015-17,2016/7.csv,229.2890181,229.2890181,State/UT,Southern Region,2016,5,May,2016-05,Summer,0.0,0.0
+Tamil Nadu,2016-05-01,2015-17,2016/7.csv,9132.720889,9132.720889,State/UT,Southern Region,2016,5,May,2016-05,Summer,0.0,0.0
+Telangana,2016-05-01,2015-17,2016/7.csv,3853.127978,3853.127978,State/UT,Southern Region,2016,5,May,2016-05,Summer,0.0,0.0
+Chhattisgarh,2016-05-01,2015-17,2016/7.csv,2042.3858,2040.5358,State/UT,Western Region,2016,5,May,2016-05,Summer,1.85,0.0906
+Dadra & Nagar Haveli and Daman & Diu,2016-05-01,2015-17,2016/7.csv,715.9399999999999,715.9399999999999,State/UT,Western Region,2016,5,May,2016-05,Summer,0.0,0.0
+Goa,2016-05-01,2015-17,2016/7.csv,428.972,426.512,State/UT,Western Region,2016,5,May,2016-05,Summer,2.46,0.5735
+Gujarat,2016-05-01,2015-17,2016/7.csv,9735.75996,9735.75996,State/UT,Western Region,2016,5,May,2016-05,Summer,0.0,0.0
+Madhya Pradesh,2016-05-01,2015-17,2016/7.csv,5238.9598,5238.9598,State/UT,Western Region,2016,5,May,2016-05,Summer,0.0,0.0
+Maharashtra,2016-05-01,2015-17,2016/7.csv,12555.84655,12538.75655,State/UT,Western Region,2016,5,May,2016-05,Summer,17.09,0.1361
+All India,2016-06-01,2015-17,2016/8.csv,96843.10974,96277.45274,National,All India,2016,6,Jun,2016-06,Monsoon,565.657,0.5841
+Eastern Region,2016-06-01,2015-17,2016/8.csv,10702.94396,10659.42896,Region,Eastern Region,2016,6,Jun,2016-06,Monsoon,43.515,0.4066
+North-Eastern Region,2016-06-01,2015-17,2016/8.csv,1330.47,1292.48,Region,North-Eastern Region,2016,6,Jun,2016-06,Monsoon,37.99,2.8554
+Northern Region,2016-06-01,2015-17,2016/8.csv,33477.247,33035.157,Region,Northern Region,2016,6,Jun,2016-06,Monsoon,442.09,1.3206
+Southern Region,2016-06-01,2015-17,2016/8.csv,22699.6568,22692.5148,Region,Southern Region,2016,6,Jun,2016-06,Monsoon,7.142,0.0315
+Western Region,2016-06-01,2015-17,2016/8.csv,28632.79198,28597.87198,Region,Western Region,2016,6,Jun,2016-06,Monsoon,34.92,0.122
+Andaman & Nicobar,2016-06-01,2015-17,2016/8.csv,20.0,15.0,State/UT,Eastern Region,2016,6,Jun,2016-06,Monsoon,5.0,25.0
+Bihar,2016-06-01,2015-17,2016/8.csv,2126.800579,2111.650579,State/UT,Eastern Region,2016,6,Jun,2016-06,Monsoon,15.15,0.7123
+DVC,2016-06-01,2015-17,2016/8.csv,1330.95416,1318.86416,State/UT,Eastern Region,2016,6,Jun,2016-06,Monsoon,12.09,0.9084
+Jharkhand,2016-06-01,2015-17,2016/8.csv,615.9466607,613.4766607,State/UT,Eastern Region,2016,6,Jun,2016-06,Monsoon,2.47,0.401
+Odisha,2016-06-01,2015-17,2016/8.csv,2341.392314,2341.392314,State/UT,Eastern Region,2016,6,Jun,2016-06,Monsoon,0.0,0.0
+Sikkim,2016-06-01,2015-17,2016/8.csv,36.353728,36.353728,State/UT,Eastern Region,2016,6,Jun,2016-06,Monsoon,0.0,0.0
+West Bengal,2016-06-01,2015-17,2016/8.csv,4251.496516,4237.691516,State/UT,Eastern Region,2016,6,Jun,2016-06,Monsoon,13.805,0.3247
+Arunachal Pradesh,2016-06-01,2015-17,2016/8.csv,56.51,54.91,State/UT,North-Eastern Region,2016,6,Jun,2016-06,Monsoon,1.6,2.8314
+Assam,2016-06-01,2015-17,2016/8.csv,853.96,822.74,State/UT,North-Eastern Region,2016,6,Jun,2016-06,Monsoon,31.22,3.6559
+Manipur,2016-06-01,2015-17,2016/8.csv,58.53,57.02,State/UT,North-Eastern Region,2016,6,Jun,2016-06,Monsoon,1.51,2.5799
+Meghalaya,2016-06-01,2015-17,2016/8.csv,141.78,141.78,State/UT,North-Eastern Region,2016,6,Jun,2016-06,Monsoon,0.0,0.0
+Mizoram,2016-06-01,2015-17,2016/8.csv,38.58,37.75,State/UT,North-Eastern Region,2016,6,Jun,2016-06,Monsoon,0.83,2.1514
+Nagaland,2016-06-01,2015-17,2016/8.csv,59.36,58.23,State/UT,North-Eastern Region,2016,6,Jun,2016-06,Monsoon,1.13,1.9036
+Tripura,2016-06-01,2015-17,2016/8.csv,121.75,120.05,State/UT,North-Eastern Region,2016,6,Jun,2016-06,Monsoon,1.7,1.3963
+Chandigarh,2016-06-01,2015-17,2016/8.csv,184.886,184.886,State/UT,Northern Region,2016,6,Jun,2016-06,Monsoon,0.0,0.0
+Delhi,2016-06-01,2015-17,2016/8.csv,3498.395,3491.32,State/UT,Northern Region,2016,6,Jun,2016-06,Monsoon,7.075,0.2022
+Haryana,2016-06-01,2015-17,2016/8.csv,4797.64,4797.64,State/UT,Northern Region,2016,6,Jun,2016-06,Monsoon,0.0,0.0
+Himachal Pradesh,2016-06-01,2015-17,2016/8.csv,746.854,743.384,State/UT,Northern Region,2016,6,Jun,2016-06,Monsoon,3.47,0.4646
+Jammu & Kashmir (incl. Ladakh),2016-06-01,2015-17,2016/8.csv,1431.1,1143.142,State/UT,Northern Region,2016,6,Jun,2016-06,Monsoon,287.958,20.1214
+Punjab,2016-06-01,2015-17,2016/8.csv,5997.08,5997.08,State/UT,Northern Region,2016,6,Jun,2016-06,Monsoon,0.0,0.0
+Rajasthan,2016-06-01,2015-17,2016/8.csv,5915.65,5910.29,State/UT,Northern Region,2016,6,Jun,2016-06,Monsoon,5.36,0.0906
+Uttar Pradesh,2016-06-01,2015-17,2016/8.csv,9722.56,9592.557,State/UT,Northern Region,2016,6,Jun,2016-06,Monsoon,130.003,1.3371
+Uttarakhand,2016-06-01,2015-17,2016/8.csv,1183.082,1174.858,State/UT,Northern Region,2016,6,Jun,2016-06,Monsoon,8.224,0.6951
+Andhra Pradesh,2016-06-01,2015-17,2016/8.csv,3940.411707,3939.204027,State/UT,Southern Region,2016,6,Jun,2016-06,Monsoon,1.2077,0.0306
+Karnataka,2016-06-01,2015-17,2016/8.csv,4408.385827,4406.892547,State/UT,Southern Region,2016,6,Jun,2016-06,Monsoon,1.4933,0.0339
+Kerala,2016-06-01,2015-17,2016/8.csv,1795.614526,1794.701486,State/UT,Southern Region,2016,6,Jun,2016-06,Monsoon,0.913,0.0508
+Lakshadweep,2016-06-01,2015-17,2016/8.csv,4.0,4.0,State/UT,Southern Region,2016,6,Jun,2016-06,Monsoon,0.0,0.0
+Puducherry,2016-06-01,2015-17,2016/8.csv,217.5014153,217.3842953,State/UT,Southern Region,2016,6,Jun,2016-06,Monsoon,0.1171,0.0538
+Tamil Nadu,2016-06-01,2015-17,2016/8.csv,8729.195339,8726.922779,State/UT,Southern Region,2016,6,Jun,2016-06,Monsoon,2.2726,0.026
+Telangana,2016-06-01,2015-17,2016/8.csv,3608.547984,3607.409664,State/UT,Southern Region,2016,6,Jun,2016-06,Monsoon,1.1383,0.0315
+Chhattisgarh,2016-06-01,2015-17,2016/8.csv,1881.73324,1865.34324,State/UT,Western Region,2016,6,Jun,2016-06,Monsoon,16.39,0.871
+Dadra & Nagar Haveli and Daman & Diu,2016-06-01,2015-17,2016/8.csv,719.045,719.045,State/UT,Western Region,2016,6,Jun,2016-06,Monsoon,0.0,0.0
+Goa,2016-06-01,2015-17,2016/8.csv,420.492,420.492,State/UT,Western Region,2016,6,Jun,2016-06,Monsoon,0.0,0.0
+Gujarat,2016-06-01,2015-17,2016/8.csv,9368.83378,9368.83378,State/UT,Western Region,2016,6,Jun,2016-06,Monsoon,0.0,0.0
+Madhya Pradesh,2016-06-01,2015-17,2016/8.csv,4772.967,4772.967,State/UT,Western Region,2016,6,Jun,2016-06,Monsoon,0.0,0.0
+Maharashtra,2016-06-01,2015-17,2016/8.csv,11469.72096,11451.19096,State/UT,Western Region,2016,6,Jun,2016-06,Monsoon,18.53,0.1616
+All India,2016-07-01,2015-17,2016/9.csv,96631.27331,96248.08731,National,All India,2016,7,Jul,2016-07,Monsoon,383.186,0.3965
+Eastern Region,2016-07-01,2015-17,2016/9.csv,11449.20069,11398.09569,Region,Eastern Region,2016,7,Jul,2016-07,Monsoon,51.105,0.4464
+North-Eastern Region,2016-07-01,2015-17,2016/9.csv,1306.12,1260.13,Region,North-Eastern Region,2016,7,Jul,2016-07,Monsoon,45.99,3.5211
+Northern Region,2016-07-01,2015-17,2016/9.csv,33061.432,32787.891,Region,Northern Region,2016,7,Jul,2016-07,Monsoon,273.541,0.8274
+Southern Region,2016-07-01,2015-17,2016/9.csv,23863.13894,23863.13894,Region,Southern Region,2016,7,Jul,2016-07,Monsoon,0.0,0.0
+Western Region,2016-07-01,2015-17,2016/9.csv,26951.38168,26938.83168,Region,Western Region,2016,7,Jul,2016-07,Monsoon,12.55,0.0466
+Andaman & Nicobar,2016-07-01,2015-17,2016/9.csv,20.0,15.0,State/UT,Eastern Region,2016,7,Jul,2016-07,Monsoon,5.0,25.0
+Bihar,2016-07-01,2015-17,2016/9.csv,2198.617214,2165.217214,State/UT,Eastern Region,2016,7,Jul,2016-07,Monsoon,33.4,1.5191
+DVC,2016-07-01,2015-17,2016/9.csv,1647.32527,1639.19527,State/UT,Eastern Region,2016,7,Jul,2016-07,Monsoon,8.13,0.4935
+Jharkhand,2016-07-01,2015-17,2016/9.csv,636.0888168,636.0888168,State/UT,Eastern Region,2016,7,Jul,2016-07,Monsoon,0.0,0.0
+Odisha,2016-07-01,2015-17,2016/9.csv,2365.972802,2365.972802,State/UT,Eastern Region,2016,7,Jul,2016-07,Monsoon,0.0,0.0
+Sikkim,2016-07-01,2015-17,2016/9.csv,34.2826893,34.2826893,State/UT,Eastern Region,2016,7,Jul,2016-07,Monsoon,0.0,0.0
+West Bengal,2016-07-01,2015-17,2016/9.csv,4566.9139,4557.3389,State/UT,Eastern Region,2016,7,Jul,2016-07,Monsoon,9.575,0.2097
+Arunachal Pradesh,2016-07-01,2015-17,2016/9.csv,56.95,55.79,State/UT,North-Eastern Region,2016,7,Jul,2016-07,Monsoon,1.16,2.0369
+Assam,2016-07-01,2015-17,2016/9.csv,814.66,778.51,State/UT,North-Eastern Region,2016,7,Jul,2016-07,Monsoon,36.15,4.4374
+Manipur,2016-07-01,2015-17,2016/9.csv,62.99,57.93,State/UT,North-Eastern Region,2016,7,Jul,2016-07,Monsoon,5.06,8.033
+Meghalaya,2016-07-01,2015-17,2016/9.csv,148.91,148.91,State/UT,North-Eastern Region,2016,7,Jul,2016-07,Monsoon,0.0,0.0
+Mizoram,2016-07-01,2015-17,2016/9.csv,41.3,40.1,State/UT,North-Eastern Region,2016,7,Jul,2016-07,Monsoon,1.2,2.9056
+Nagaland,2016-07-01,2015-17,2016/9.csv,65.36,64.08,State/UT,North-Eastern Region,2016,7,Jul,2016-07,Monsoon,1.28,1.9584
+Tripura,2016-07-01,2015-17,2016/9.csv,115.95,114.81,State/UT,North-Eastern Region,2016,7,Jul,2016-07,Monsoon,1.14,0.9832
+Chandigarh,2016-07-01,2015-17,2016/9.csv,185.131,185.131,State/UT,Northern Region,2016,7,Jul,2016-07,Monsoon,0.0,0.0
+Delhi,2016-07-01,2015-17,2016/9.csv,3311.258,3308.489,State/UT,Northern Region,2016,7,Jul,2016-07,Monsoon,2.769,0.0836
+Haryana,2016-07-01,2015-17,2016/9.csv,5302.54,5302.54,State/UT,Northern Region,2016,7,Jul,2016-07,Monsoon,0.0,0.0
+Himachal Pradesh,2016-07-01,2015-17,2016/9.csv,744.203,737.563,State/UT,Northern Region,2016,7,Jul,2016-07,Monsoon,6.64,0.8922
+Jammu & Kashmir (incl. Ladakh),2016-07-01,2015-17,2016/9.csv,1220.099,1001.494,State/UT,Northern Region,2016,7,Jul,2016-07,Monsoon,218.605,17.917
+Punjab,2016-07-01,2015-17,2016/9.csv,6598.13,6598.13,State/UT,Northern Region,2016,7,Jul,2016-07,Monsoon,0.0,0.0
+Rajasthan,2016-07-01,2015-17,2016/9.csv,5283.51,5275.71,State/UT,Northern Region,2016,7,Jul,2016-07,Monsoon,7.8,0.1476
+Uttar Pradesh,2016-07-01,2015-17,2016/9.csv,9268.0,9240.992,State/UT,Northern Region,2016,7,Jul,2016-07,Monsoon,27.008,0.2914
+Uttarakhand,2016-07-01,2015-17,2016/9.csv,1148.561,1137.842,State/UT,Northern Region,2016,7,Jul,2016-07,Monsoon,10.719,0.9333
+Andhra Pradesh,2016-07-01,2015-17,2016/9.csv,4253.885365,4253.885365,State/UT,Southern Region,2016,7,Jul,2016-07,Monsoon,0.0,0.0
+Karnataka,2016-07-01,2015-17,2016/9.csv,4443.423175,4443.423175,State/UT,Southern Region,2016,7,Jul,2016-07,Monsoon,0.0,0.0
+Kerala,2016-07-01,2015-17,2016/9.csv,1883.033441,1883.033441,State/UT,Southern Region,2016,7,Jul,2016-07,Monsoon,0.0,0.0
+Lakshadweep,2016-07-01,2015-17,2016/9.csv,4.0,4.0,State/UT,Southern Region,2016,7,Jul,2016-07,Monsoon,0.0,0.0
+Puducherry,2016-07-01,2015-17,2016/9.csv,227.2635641,227.2635641,State/UT,Southern Region,2016,7,Jul,2016-07,Monsoon,0.0,0.0
+Tamil Nadu,2016-07-01,2015-17,2016/9.csv,9005.024165,9005.024165,State/UT,Southern Region,2016,7,Jul,2016-07,Monsoon,0.0,0.0
+Telangana,2016-07-01,2015-17,2016/9.csv,4050.509228,4050.509228,State/UT,Southern Region,2016,7,Jul,2016-07,Monsoon,0.0,0.0
+Chhattisgarh,2016-07-01,2015-17,2016/9.csv,1870.62416,1858.21416,State/UT,Western Region,2016,7,Jul,2016-07,Monsoon,12.41,0.6634
+Dadra & Nagar Haveli and Daman & Diu,2016-07-01,2015-17,2016/9.csv,718.0,718.0,State/UT,Western Region,2016,7,Jul,2016-07,Monsoon,0.0,0.0
+Goa,2016-07-01,2015-17,2016/9.csv,411.0,411.0,State/UT,Western Region,2016,7,Jul,2016-07,Monsoon,0.0,0.0
+Gujarat,2016-07-01,2015-17,2016/9.csv,8352.72376,8352.72376,State/UT,Western Region,2016,7,Jul,2016-07,Monsoon,0.0,0.0
+Madhya Pradesh,2016-07-01,2015-17,2016/9.csv,5196.1428,5196.1428,State/UT,Western Region,2016,7,Jul,2016-07,Monsoon,0.0,0.0
+Maharashtra,2016-07-01,2015-17,2016/9.csv,10402.89096,10402.75096,State/UT,Western Region,2016,7,Jul,2016-07,Monsoon,0.14,0.0013
+All India,2016-08-01,2015-17,2016/10.csv,99013.30809,98489.24109,National,All India,2016,8,Aug,2016-08,Monsoon,524.067,0.5293
+Eastern Region,2016-08-01,2015-17,2016/10.csv,11536.01471,11501.00371,Region,Eastern Region,2016,8,Aug,2016-08,Monsoon,35.011,0.3035
+North-Eastern Region,2016-08-01,2015-17,2016/10.csv,1461.06,1420.76,Region,North-Eastern Region,2016,8,Aug,2016-08,Monsoon,40.3,2.7583
+Northern Region,2016-08-01,2015-17,2016/10.csv,32076.786,31648.03,Region,Northern Region,2016,8,Aug,2016-08,Monsoon,428.756,1.3367
+Southern Region,2016-08-01,2015-17,2016/10.csv,26487.95896,26473.30896,Region,Southern Region,2016,8,Aug,2016-08,Monsoon,14.65,0.0553
+Western Region,2016-08-01,2015-17,2016/10.csv,27451.48842,27446.13842,Region,Western Region,2016,8,Aug,2016-08,Monsoon,5.35,0.0195
+Andaman & Nicobar,2016-08-01,2015-17,2016/10.csv,20.0,15.0,State/UT,Eastern Region,2016,8,Aug,2016-08,Monsoon,5.0,25.0
+Bihar,2016-08-01,2015-17,2016/10.csv,2308.325528,2299.875528,State/UT,Eastern Region,2016,8,Aug,2016-08,Monsoon,8.45,0.3661
+DVC,2016-08-01,2015-17,2016/10.csv,1603.099467,1595.979467,State/UT,Eastern Region,2016,8,Aug,2016-08,Monsoon,7.12,0.4441
+Jharkhand,2016-08-01,2015-17,2016/10.csv,645.0831349,645.0131349,State/UT,Eastern Region,2016,8,Aug,2016-08,Monsoon,0.07,0.0109
+Odisha,2016-08-01,2015-17,2016/10.csv,2306.267154,2305.667154,State/UT,Eastern Region,2016,8,Aug,2016-08,Monsoon,0.6,0.026
+Sikkim,2016-08-01,2015-17,2016/10.csv,41.1973811,41.1973811,State/UT,Eastern Region,2016,8,Aug,2016-08,Monsoon,0.0,0.0
+West Bengal,2016-08-01,2015-17,2016/10.csv,4632.042043,4613.271043,State/UT,Eastern Region,2016,8,Aug,2016-08,Monsoon,18.771,0.4052
+Arunachal Pradesh,2016-08-01,2015-17,2016/10.csv,62.07,60.69,State/UT,North-Eastern Region,2016,8,Aug,2016-08,Monsoon,1.38,2.2233
+Assam,2016-08-01,2015-17,2016/10.csv,970.62,938.61,State/UT,North-Eastern Region,2016,8,Aug,2016-08,Monsoon,32.01,3.2979
+Manipur,2016-08-01,2015-17,2016/10.csv,59.84,57.73,State/UT,North-Eastern Region,2016,8,Aug,2016-08,Monsoon,2.11,3.5261
+Meghalaya,2016-08-01,2015-17,2016/10.csv,138.11,138.11,State/UT,North-Eastern Region,2016,8,Aug,2016-08,Monsoon,0.0,0.0
+Mizoram,2016-08-01,2015-17,2016/10.csv,40.73,39.7,State/UT,North-Eastern Region,2016,8,Aug,2016-08,Monsoon,1.03,2.5288
+Nagaland,2016-08-01,2015-17,2016/10.csv,68.59,67.28,State/UT,North-Eastern Region,2016,8,Aug,2016-08,Monsoon,1.31,1.9099
+Tripura,2016-08-01,2015-17,2016/10.csv,121.1,118.64,State/UT,North-Eastern Region,2016,8,Aug,2016-08,Monsoon,2.46,2.0314
+Chandigarh,2016-08-01,2015-17,2016/10.csv,172.069,172.069,State/UT,Northern Region,2016,8,Aug,2016-08,Monsoon,0.0,0.0
+Delhi,2016-08-01,2015-17,2016/10.csv,3211.042,3207.814,State/UT,Northern Region,2016,8,Aug,2016-08,Monsoon,3.228,0.1005
+Haryana,2016-08-01,2015-17,2016/10.csv,5003.01,5003.01,State/UT,Northern Region,2016,8,Aug,2016-08,Monsoon,0.0,0.0
+Himachal Pradesh,2016-08-01,2015-17,2016/10.csv,742.239,735.958,State/UT,Northern Region,2016,8,Aug,2016-08,Monsoon,6.281,0.8462
+Jammu & Kashmir (incl. Ladakh),2016-08-01,2015-17,2016/10.csv,1320.5,1057.07,State/UT,Northern Region,2016,8,Aug,2016-08,Monsoon,263.43,19.9493
+Punjab,2016-08-01,2015-17,2016/10.csv,6388.83,6388.83,State/UT,Northern Region,2016,8,Aug,2016-08,Monsoon,0.0,0.0
+Rajasthan,2016-08-01,2015-17,2016/10.csv,4735.36,4713.4,State/UT,Northern Region,2016,8,Aug,2016-08,Monsoon,21.96,0.4637
+Uttar Pradesh,2016-08-01,2015-17,2016/10.csv,9350.53,9223.782,State/UT,Northern Region,2016,8,Aug,2016-08,Monsoon,126.748,1.3555
+Uttarakhand,2016-08-01,2015-17,2016/10.csv,1153.206,1146.097,State/UT,Northern Region,2016,8,Aug,2016-08,Monsoon,7.109,0.6165
+Andhra Pradesh,2016-08-01,2015-17,2016/10.csv,4834.880862,4834.880862,State/UT,Southern Region,2016,8,Aug,2016-08,Monsoon,0.0,0.0
+Karnataka,2016-08-01,2015-17,2016/10.csv,5263.488159,5250.428159,State/UT,Southern Region,2016,8,Aug,2016-08,Monsoon,13.06,0.2481
+Kerala,2016-08-01,2015-17,2016/10.csv,1991.101887,1989.511887,State/UT,Southern Region,2016,8,Aug,2016-08,Monsoon,1.59,0.0799
+Lakshadweep,2016-08-01,2015-17,2016/10.csv,4.0,4.0,State/UT,Southern Region,2016,8,Aug,2016-08,Monsoon,0.0,0.0
+Puducherry,2016-08-01,2015-17,2016/10.csv,223.2645349,223.2645349,State/UT,Southern Region,2016,8,Aug,2016-08,Monsoon,0.0,0.0
+Tamil Nadu,2016-08-01,2015-17,2016/10.csv,9263.685663,9263.685663,State/UT,Southern Region,2016,8,Aug,2016-08,Monsoon,0.0,0.0
+Telangana,2016-08-01,2015-17,2016/10.csv,4911.537855,4911.537855,State/UT,Southern Region,2016,8,Aug,2016-08,Monsoon,0.0,0.0
+Chhattisgarh,2016-08-01,2015-17,2016/10.csv,2106.720224,2101.450224,State/UT,Western Region,2016,8,Aug,2016-08,Monsoon,5.27,0.2502
+Dadra & Nagar Haveli and Daman & Diu,2016-08-01,2015-17,2016/10.csv,712.9300000000001,712.9300000000001,State/UT,Western Region,2016,8,Aug,2016-08,Monsoon,0.0,0.0
+Goa,2016-08-01,2015-17,2016/10.csv,412.4652,412.4652,State/UT,Western Region,2016,8,Aug,2016-08,Monsoon,0.0,0.0
+Gujarat,2016-08-01,2015-17,2016/10.csv,7758.6791,7758.6791,State/UT,Western Region,2016,8,Aug,2016-08,Monsoon,0.0,0.0
+Madhya Pradesh,2016-08-01,2015-17,2016/10.csv,5347.7599,5347.7599,State/UT,Western Region,2016,8,Aug,2016-08,Monsoon,0.0,0.0
+Maharashtra,2016-08-01,2015-17,2016/10.csv,11112.934,11112.854,State/UT,Western Region,2016,8,Aug,2016-08,Monsoon,0.08,0.0007
+All India,2016-09-01,2015-17,2016/11.csv,98278.11065,97479.31865,National,All India,2016,9,Sep,2016-09,Monsoon,798.792,0.8128
+Eastern Region,2016-09-01,2015-17,2016/11.csv,11136.04399,11052.29799,Region,Eastern Region,2016,9,Sep,2016-09,Monsoon,83.746,0.752
+North-Eastern Region,2016-09-01,2015-17,2016/11.csv,1373.26,1335.95,Region,North-Eastern Region,2016,9,Sep,2016-09,Monsoon,37.31,2.7169
+Northern Region,2016-09-01,2015-17,2016/11.csv,33341.524,32671.3,Region,Northern Region,2016,9,Sep,2016-09,Monsoon,670.224,2.0102
+Southern Region,2016-09-01,2015-17,2016/11.csv,24658.75265,24655.43065,Region,Southern Region,2016,9,Sep,2016-09,Monsoon,3.322,0.0135
+Western Region,2016-09-01,2015-17,2016/11.csv,27768.53,27764.34,Region,Western Region,2016,9,Sep,2016-09,Monsoon,4.19,0.0151
+Andaman & Nicobar,2016-09-01,2015-17,2016/11.csv,20.0,15.0,State/UT,Eastern Region,2016,9,Sep,2016-09,Monsoon,5.0,25.0
+Bihar,2016-09-01,2015-17,2016/11.csv,2261.276947,2195.276947,State/UT,Eastern Region,2016,9,Sep,2016-09,Monsoon,66.0,2.9187
+DVC,2016-09-01,2015-17,2016/11.csv,1555.5912,1553.6412,State/UT,Eastern Region,2016,9,Sep,2016-09,Monsoon,1.95,0.1254
+Jharkhand,2016-09-01,2015-17,2016/11.csv,651.1283701,649.8763701,State/UT,Eastern Region,2016,9,Sep,2016-09,Monsoon,1.252,0.1923
+Odisha,2016-09-01,2015-17,2016/11.csv,2080.957584,2080.957584,State/UT,Eastern Region,2016,9,Sep,2016-09,Monsoon,0.0,0.0
+Sikkim,2016-09-01,2015-17,2016/11.csv,36.7269966,36.7269966,State/UT,Eastern Region,2016,9,Sep,2016-09,Monsoon,0.0,0.0
+West Bengal,2016-09-01,2015-17,2016/11.csv,4550.362896,4535.818896,State/UT,Eastern Region,2016,9,Sep,2016-09,Monsoon,14.544,0.3196
+Arunachal Pradesh,2016-09-01,2015-17,2016/11.csv,59.56,58.07,State/UT,North-Eastern Region,2016,9,Sep,2016-09,Monsoon,1.49,2.5017
+Assam,2016-09-01,2015-17,2016/11.csv,888.09,858.16,State/UT,North-Eastern Region,2016,9,Sep,2016-09,Monsoon,29.93,3.3702
+Manipur,2016-09-01,2015-17,2016/11.csv,60.18,57.79,State/UT,North-Eastern Region,2016,9,Sep,2016-09,Monsoon,2.39,3.9714
+Meghalaya,2016-09-01,2015-17,2016/11.csv,140.95,140.95,State/UT,North-Eastern Region,2016,9,Sep,2016-09,Monsoon,0.0,0.0
+Mizoram,2016-09-01,2015-17,2016/11.csv,36.67,35.43,State/UT,North-Eastern Region,2016,9,Sep,2016-09,Monsoon,1.24,3.3815
+Nagaland,2016-09-01,2015-17,2016/11.csv,68.09,66.89,State/UT,North-Eastern Region,2016,9,Sep,2016-09,Monsoon,1.2,1.7624
+Tripura,2016-09-01,2015-17,2016/11.csv,119.72,118.67,State/UT,North-Eastern Region,2016,9,Sep,2016-09,Monsoon,1.05,0.877
+Chandigarh,2016-09-01,2015-17,2016/11.csv,163.783,163.783,State/UT,Northern Region,2016,9,Sep,2016-09,Monsoon,0.0,0.0
+Delhi,2016-09-01,2015-17,2016/11.csv,3109.045,3106.463,State/UT,Northern Region,2016,9,Sep,2016-09,Monsoon,2.582,0.083
+Haryana,2016-09-01,2015-17,2016/11.csv,5062.48,5062.48,State/UT,Northern Region,2016,9,Sep,2016-09,Monsoon,0.0,0.0
+Himachal Pradesh,2016-09-01,2015-17,2016/11.csv,751.434,748.872,State/UT,Northern Region,2016,9,Sep,2016-09,Monsoon,2.562,0.3409
+Jammu & Kashmir (incl. Ladakh),2016-09-01,2015-17,2016/11.csv,1352.5,1083.159,State/UT,Northern Region,2016,9,Sep,2016-09,Monsoon,269.341,19.9143
+Punjab,2016-09-01,2015-17,2016/11.csv,6225.52,6225.52,State/UT,Northern Region,2016,9,Sep,2016-09,Monsoon,0.0,0.0
+Rajasthan,2016-09-01,2015-17,2016/11.csv,5801.42,5704.68,State/UT,Northern Region,2016,9,Sep,2016-09,Monsoon,96.74,1.6675
+Uttar Pradesh,2016-09-01,2015-17,2016/11.csv,9736.153,9438.692,State/UT,Northern Region,2016,9,Sep,2016-09,Monsoon,297.461,3.0552
+Uttarakhand,2016-09-01,2015-17,2016/11.csv,1139.189,1137.651,State/UT,Northern Region,2016,9,Sep,2016-09,Monsoon,1.538,0.135
+Andhra Pradesh,2016-09-01,2015-17,2016/11.csv,4448.213052,4447.715772,State/UT,Southern Region,2016,9,Sep,2016-09,Monsoon,0.4973,0.0112
+Karnataka,2016-09-01,2015-17,2016/11.csv,5182.998824,5182.383944,State/UT,Southern Region,2016,9,Sep,2016-09,Monsoon,0.6149,0.0119
+Kerala,2016-09-01,2015-17,2016/11.csv,1915.860594,1915.078754,State/UT,Southern Region,2016,9,Sep,2016-09,Monsoon,0.7818,0.0408
+Lakshadweep,2016-09-01,2015-17,2016/11.csv,4.0,4.0,State/UT,Southern Region,2016,9,Sep,2016-09,Monsoon,0.0,0.0
+Puducherry,2016-09-01,2015-17,2016/11.csv,208.5864138,208.5628938,State/UT,Southern Region,2016,9,Sep,2016-09,Monsoon,0.0235,0.0113
+Tamil Nadu,2016-09-01,2015-17,2016/11.csv,8842.743783,8841.808023,State/UT,Southern Region,2016,9,Sep,2016-09,Monsoon,0.9358,0.0106
+Telangana,2016-09-01,2015-17,2016/11.csv,4060.349988,4059.881268,State/UT,Southern Region,2016,9,Sep,2016-09,Monsoon,0.4687,0.0115
+Chhattisgarh,2016-09-01,2015-17,2016/11.csv,2060.79,2056.63,State/UT,Western Region,2016,9,Sep,2016-09,Monsoon,4.16,0.2019
+Dadra & Nagar Haveli and Daman & Diu,2016-09-01,2015-17,2016/11.csv,721.95,721.95,State/UT,Western Region,2016,9,Sep,2016-09,Monsoon,0.0,0.0
+Goa,2016-09-01,2015-17,2016/11.csv,309.78,309.78,State/UT,Western Region,2016,9,Sep,2016-09,Monsoon,0.0,0.0
+Gujarat,2016-09-01,2015-17,2016/11.csv,9104.65,9104.65,State/UT,Western Region,2016,9,Sep,2016-09,Monsoon,0.0,0.0
+Madhya Pradesh,2016-09-01,2015-17,2016/11.csv,4624.39,4624.39,State/UT,Western Region,2016,9,Sep,2016-09,Monsoon,0.0,0.0
+Maharashtra,2016-09-01,2015-17,2016/11.csv,10946.97,10946.94,State/UT,Western Region,2016,9,Sep,2016-09,Monsoon,0.03,0.0003
+All India,2016-10-01,2015-17,2016/12.csv,95907.72696,95356.39996,National,All India,2016,10,Oct,2016-10,Post-Monsoon,551.327,0.5749
+Eastern Region,2016-10-01,2015-17,2016/12.csv,11121.4555,11053.8495,Region,Eastern Region,2016,10,Oct,2016-10,Post-Monsoon,67.606,0.6079
+North-Eastern Region,2016-10-01,2015-17,2016/12.csv,1352.25,1322.23,Region,North-Eastern Region,2016,10,Oct,2016-10,Post-Monsoon,30.02,2.22
+Northern Region,2016-10-01,2015-17,2016/12.csv,29158.3085,28754.7085,Region,Northern Region,2016,10,Oct,2016-10,Post-Monsoon,403.6,1.3842
+Southern Region,2016-10-01,2015-17,2016/12.csv,26487.57616,26437.47516,Region,Southern Region,2016,10,Oct,2016-10,Post-Monsoon,50.101,0.1891
+Western Region,2016-10-01,2015-17,2016/12.csv,27788.1368,27788.1368,Region,Western Region,2016,10,Oct,2016-10,Post-Monsoon,0.0,0.0
+Andaman & Nicobar,2016-10-01,2015-17,2016/12.csv,20.0,15.0,State/UT,Eastern Region,2016,10,Oct,2016-10,Post-Monsoon,5.0,25.0
+Bihar,2016-10-01,2015-17,2016/12.csv,2214.963557,2172.833557,State/UT,Eastern Region,2016,10,Oct,2016-10,Post-Monsoon,42.13,1.9021
+DVC,2016-10-01,2015-17,2016/12.csv,1647.684348,1631.274348,State/UT,Eastern Region,2016,10,Oct,2016-10,Post-Monsoon,16.41,0.9959
+Jharkhand,2016-10-01,2015-17,2016/12.csv,651.7012032,650.5312032,State/UT,Eastern Region,2016,10,Oct,2016-10,Post-Monsoon,1.17,0.1795
+Odisha,2016-10-01,2015-17,2016/12.csv,2184.38828,2184.38828,State/UT,Eastern Region,2016,10,Oct,2016-10,Post-Monsoon,0.0,0.0
+Sikkim,2016-10-01,2015-17,2016/12.csv,33.60145204,33.60145204,State/UT,Eastern Region,2016,10,Oct,2016-10,Post-Monsoon,0.0,0.0
+West Bengal,2016-10-01,2015-17,2016/12.csv,4389.116659,4381.220659,State/UT,Eastern Region,2016,10,Oct,2016-10,Post-Monsoon,7.896,0.1799
+Arunachal Pradesh,2016-10-01,2015-17,2016/12.csv,63.04,61.67,State/UT,North-Eastern Region,2016,10,Oct,2016-10,Post-Monsoon,1.37,2.1732
+Assam,2016-10-01,2015-17,2016/12.csv,834.99,812.85,State/UT,North-Eastern Region,2016,10,Oct,2016-10,Post-Monsoon,22.14,2.6515
+Manipur,2016-10-01,2015-17,2016/12.csv,64.22,61.72,State/UT,North-Eastern Region,2016,10,Oct,2016-10,Post-Monsoon,2.5,3.8929
+Meghalaya,2016-10-01,2015-17,2016/12.csv,149.79,149.79,State/UT,North-Eastern Region,2016,10,Oct,2016-10,Post-Monsoon,0.0,0.0
+Mizoram,2016-10-01,2015-17,2016/12.csv,40.17,38.9,State/UT,North-Eastern Region,2016,10,Oct,2016-10,Post-Monsoon,1.27,3.1616
+Nagaland,2016-10-01,2015-17,2016/12.csv,68.16,66.71,State/UT,North-Eastern Region,2016,10,Oct,2016-10,Post-Monsoon,1.45,2.1273
+Tripura,2016-10-01,2015-17,2016/12.csv,131.88,130.59,State/UT,North-Eastern Region,2016,10,Oct,2016-10,Post-Monsoon,1.29,0.9782
+Chandigarh,2016-10-01,2015-17,2016/12.csv,125.199,125.199,State/UT,Northern Region,2016,10,Oct,2016-10,Post-Monsoon,0.0,0.0
+Delhi,2016-10-01,2015-17,2016/12.csv,2622.2555,2620.1905,State/UT,Northern Region,2016,10,Oct,2016-10,Post-Monsoon,2.065,0.0787
+Haryana,2016-10-01,2015-17,2016/12.csv,4199.75,4199.75,State/UT,Northern Region,2016,10,Oct,2016-10,Post-Monsoon,0.0,0.0
+Himachal Pradesh,2016-10-01,2015-17,2016/12.csv,736.052,734.262,State/UT,Northern Region,2016,10,Oct,2016-10,Post-Monsoon,1.79,0.2432
+Jammu & Kashmir (incl. Ladakh),2016-10-01,2015-17,2016/12.csv,1440.4,1188.473,State/UT,Northern Region,2016,10,Oct,2016-10,Post-Monsoon,251.927,17.4901
+Punjab,2016-10-01,2015-17,2016/12.csv,4340.96,4340.96,State/UT,Northern Region,2016,10,Oct,2016-10,Post-Monsoon,0.0,0.0
+Rajasthan,2016-10-01,2015-17,2016/12.csv,5545.05,5507.3,State/UT,Northern Region,2016,10,Oct,2016-10,Post-Monsoon,37.75,0.6808
+Uttar Pradesh,2016-10-01,2015-17,2016/12.csv,9069.182,8959.114,State/UT,Northern Region,2016,10,Oct,2016-10,Post-Monsoon,110.068,1.2136
+Uttarakhand,2016-10-01,2015-17,2016/12.csv,1079.46,1079.46,State/UT,Northern Region,2016,10,Oct,2016-10,Post-Monsoon,0.0,0.0
+Andhra Pradesh,2016-10-01,2015-17,2016/12.csv,4820.928353,4820.004833,State/UT,Southern Region,2016,10,Oct,2016-10,Post-Monsoon,0.9235,0.0192
+Karnataka,2016-10-01,2015-17,2016/12.csv,5989.102402,5944.950482,State/UT,Southern Region,2016,10,Oct,2016-10,Post-Monsoon,44.1519,0.7372
+Kerala,2016-10-01,2015-17,2016/12.csv,2033.424008,2031.415448,State/UT,Southern Region,2016,10,Oct,2016-10,Post-Monsoon,2.0086,0.0988
+Lakshadweep,2016-10-01,2015-17,2016/12.csv,4.0,4.0,State/UT,Southern Region,2016,10,Oct,2016-10,Post-Monsoon,0.0,0.0
+Puducherry,2016-10-01,2015-17,2016/12.csv,216.650282,216.241602,State/UT,Southern Region,2016,10,Oct,2016-10,Post-Monsoon,0.4087,0.1886
+Tamil Nadu,2016-10-01,2015-17,2016/12.csv,8945.19936,8943.46152,State/UT,Southern Region,2016,10,Oct,2016-10,Post-Monsoon,1.7378,0.0194
+Telangana,2016-10-01,2015-17,2016/12.csv,4482.271752,4481.401272,State/UT,Southern Region,2016,10,Oct,2016-10,Post-Monsoon,0.8705,0.0194
+Chhattisgarh,2016-10-01,2015-17,2016/12.csv,1932.0,1932.0,State/UT,Western Region,2016,10,Oct,2016-10,Post-Monsoon,0.0,0.0
+Dadra & Nagar Haveli and Daman & Diu,2016-10-01,2015-17,2016/12.csv,729.51,729.51,State/UT,Western Region,2016,10,Oct,2016-10,Post-Monsoon,0.0,0.0
+Goa,2016-10-01,2015-17,2016/12.csv,320.232,320.232,State/UT,Western Region,2016,10,Oct,2016-10,Post-Monsoon,0.0,0.0
+Gujarat,2016-10-01,2015-17,2016/12.csv,8178.1137,8178.1137,State/UT,Western Region,2016,10,Oct,2016-10,Post-Monsoon,0.0,0.0
+Madhya Pradesh,2016-10-01,2015-17,2016/12.csv,5076.9601,5076.9601,State/UT,Western Region,2016,10,Oct,2016-10,Post-Monsoon,0.0,0.0
+Maharashtra,2016-10-01,2015-17,2016/12.csv,11551.321,11551.321,State/UT,Western Region,2016,10,Oct,2016-10,Post-Monsoon,0.0,0.0
+All India,2016-11-01,2015-17,2016/13.csv,88302.41529,87652.44289,National,All India,2016,11,Nov,2016-11,Post-Monsoon,649.9724,0.7361
+Eastern Region,2016-11-01,2015-17,2016/13.csv,9312.574004,9262.630607,Region,Eastern Region,2016,11,Nov,2016-11,Post-Monsoon,49.9434,0.5363
+North-Eastern Region,2016-11-01,2015-17,2016/13.csv,1188.072,1169.783,Region,North-Eastern Region,2016,11,Nov,2016-11,Post-Monsoon,18.289,1.5394
+Northern Region,2016-11-01,2015-17,2016/13.csv,24451.53,23947.544,Region,Northern Region,2016,11,Nov,2016-11,Post-Monsoon,503.986,2.0612
+Southern Region,2016-11-01,2015-17,2016/13.csv,25005.11256,24927.84856,Region,Southern Region,2016,11,Nov,2016-11,Post-Monsoon,77.264,0.309
+Western Region,2016-11-01,2015-17,2016/13.csv,28345.12673,28344.63673,Region,Western Region,2016,11,Nov,2016-11,Post-Monsoon,0.49,0.0017
+Andaman & Nicobar,2016-11-01,2015-17,2016/13.csv,20.0,15.0,State/UT,Eastern Region,2016,11,Nov,2016-11,Post-Monsoon,5.0,25.0
+Bihar,2016-11-01,2015-17,2016/13.csv,1954.412075,1918.440621,State/UT,Eastern Region,2016,11,Nov,2016-11,Post-Monsoon,35.9715,1.8405
+DVC,2016-11-01,2015-17,2016/13.csv,1435.466168,1433.24761,State/UT,Eastern Region,2016,11,Nov,2016-11,Post-Monsoon,2.2186,0.1546
+Jharkhand,2016-11-01,2015-17,2016/13.csv,631.3892074,624.4525708,State/UT,Eastern Region,2016,11,Nov,2016-11,Post-Monsoon,6.9366,1.0986
+Odisha,2016-11-01,2015-17,2016/13.csv,2013.235778,2012.531392,State/UT,Eastern Region,2016,11,Nov,2016-11,Post-Monsoon,0.7044,0.035
+Sikkim,2016-11-01,2015-17,2016/13.csv,37.73454685,37.72134438,State/UT,Eastern Region,2016,11,Nov,2016-11,Post-Monsoon,0.0132,0.035
+West Bengal,2016-11-01,2015-17,2016/13.csv,3240.336229,3236.237069,State/UT,Eastern Region,2016,11,Nov,2016-11,Post-Monsoon,4.0992,0.1265
+Arunachal Pradesh,2016-11-01,2015-17,2016/13.csv,60.933,59.774,State/UT,North-Eastern Region,2016,11,Nov,2016-11,Post-Monsoon,1.159,1.9021
+Assam,2016-11-01,2015-17,2016/13.csv,677.481,665.526,State/UT,North-Eastern Region,2016,11,Nov,2016-11,Post-Monsoon,11.955,1.7646
+Manipur,2016-11-01,2015-17,2016/13.csv,66.197,64.655,State/UT,North-Eastern Region,2016,11,Nov,2016-11,Post-Monsoon,1.542,2.3294
+Meghalaya,2016-11-01,2015-17,2016/13.csv,137.329,137.287,State/UT,North-Eastern Region,2016,11,Nov,2016-11,Post-Monsoon,0.042,0.0306
+Mizoram,2016-11-01,2015-17,2016/13.csv,44.819,43.585,State/UT,North-Eastern Region,2016,11,Nov,2016-11,Post-Monsoon,1.234,2.7533
+Nagaland,2016-11-01,2015-17,2016/13.csv,64.033,62.759,State/UT,North-Eastern Region,2016,11,Nov,2016-11,Post-Monsoon,1.274,1.9896
+Tripura,2016-11-01,2015-17,2016/13.csv,137.28,136.197,State/UT,North-Eastern Region,2016,11,Nov,2016-11,Post-Monsoon,1.083,0.7889
+Chandigarh,2016-11-01,2015-17,2016/13.csv,95.569,95.569,State/UT,Northern Region,2016,11,Nov,2016-11,Post-Monsoon,0.0,0.0
+Delhi,2016-11-01,2015-17,2016/13.csv,1751.266,1750.21,State/UT,Northern Region,2016,11,Nov,2016-11,Post-Monsoon,1.056,0.0603
+Haryana,2016-11-01,2015-17,2016/13.csv,2875.6,2875.6,State/UT,Northern Region,2016,11,Nov,2016-11,Post-Monsoon,0.0,0.0
+Himachal Pradesh,2016-11-01,2015-17,2016/13.csv,710.11,709.23,State/UT,Northern Region,2016,11,Nov,2016-11,Post-Monsoon,0.88,0.1239
+Jammu & Kashmir (incl. Ladakh),2016-11-01,2015-17,2016/13.csv,1506.2,1187.06,State/UT,Northern Region,2016,11,Nov,2016-11,Post-Monsoon,319.14,21.1884
+Punjab,2016-11-01,2015-17,2016/13.csv,2842.28,2842.28,State/UT,Northern Region,2016,11,Nov,2016-11,Post-Monsoon,0.0,0.0
+Rajasthan,2016-11-01,2015-17,2016/13.csv,5747.34,5666.36,State/UT,Northern Region,2016,11,Nov,2016-11,Post-Monsoon,80.98,1.409
+Uttar Pradesh,2016-11-01,2015-17,2016/13.csv,7963.121,7862.76,State/UT,Northern Region,2016,11,Nov,2016-11,Post-Monsoon,100.361,1.2603
+Uttarakhand,2016-11-01,2015-17,2016/13.csv,960.044,958.475,State/UT,Northern Region,2016,11,Nov,2016-11,Post-Monsoon,1.569,0.1634
+Andhra Pradesh,2016-11-01,2015-17,2016/13.csv,4654.486293,4652.426133,State/UT,Southern Region,2016,11,Nov,2016-11,Post-Monsoon,2.0602,0.0443
+Karnataka,2016-11-01,2015-17,2016/13.csv,5998.201923,5931.817563,State/UT,Southern Region,2016,11,Nov,2016-11,Post-Monsoon,66.3844,1.1067
+Kerala,2016-11-01,2015-17,2016/13.csv,1987.997702,1985.459222,State/UT,Southern Region,2016,11,Nov,2016-11,Post-Monsoon,2.5385,0.1277
+Lakshadweep,2016-11-01,2015-17,2016/13.csv,4.0,4.0,State/UT,Southern Region,2016,11,Nov,2016-11,Post-Monsoon,0.0,0.0
+Puducherry,2016-11-01,2015-17,2016/13.csv,203.7551413,203.2927013,State/UT,Southern Region,2016,11,Nov,2016-11,Post-Monsoon,0.4624,0.2269
+Tamil Nadu,2016-11-01,2015-17,2016/13.csv,7999.89643,7996.01971,State/UT,Southern Region,2016,11,Nov,2016-11,Post-Monsoon,3.8767,0.0485
+Telangana,2016-11-01,2015-17,2016/13.csv,4160.775071,4158.833231,State/UT,Southern Region,2016,11,Nov,2016-11,Post-Monsoon,1.9418,0.0467
+Chhattisgarh,2016-11-01,2015-17,2016/13.csv,1657.036526,1657.036526,State/UT,Western Region,2016,11,Nov,2016-11,Post-Monsoon,0.0,0.0
+Dadra & Nagar Haveli and Daman & Diu,2016-11-01,2015-17,2016/13.csv,665.7,665.7,State/UT,Western Region,2016,11,Nov,2016-11,Post-Monsoon,0.0,0.0
+Goa,2016-11-01,2015-17,2016/13.csv,306.6,306.6,State/UT,Western Region,2016,11,Nov,2016-11,Post-Monsoon,0.0,0.0
+Gujarat,2016-11-01,2015-17,2016/13.csv,7679.6227,7679.6227,State/UT,Western Region,2016,11,Nov,2016-11,Post-Monsoon,0.0,0.0
+Madhya Pradesh,2016-11-01,2015-17,2016/13.csv,6272.6415,6272.6415,State/UT,Western Region,2016,11,Nov,2016-11,Post-Monsoon,0.0,0.0
+Maharashtra,2016-11-01,2015-17,2016/13.csv,11763.526,11763.036,State/UT,Western Region,2016,11,Nov,2016-11,Post-Monsoon,0.49,0.0042
+All India,2016-12-01,2015-17,2016/14.csv,91827.44053,91160.03912,National,All India,2016,12,Dec,2016-12,Winter,667.4014,0.7268
+Eastern Region,2016-12-01,2015-17,2016/14.csv,9646.447632,9537.709632,Region,Eastern Region,2016,12,Dec,2016-12,Winter,108.738,1.1272
+North-Eastern Region,2016-12-01,2015-17,2016/14.csv,1213.533288,1192.079874,Region,North-Eastern Region,2016,12,Dec,2016-12,Winter,21.4534,1.7678
+Northern Region,2016-12-01,2015-17,2016/14.csv,26744.412,26233.376,Region,Northern Region,2016,12,Dec,2016-12,Winter,511.036,1.9108
+Southern Region,2016-12-01,2015-17,2016/14.csv,24333.91387,24314.49987,Region,Southern Region,2016,12,Dec,2016-12,Winter,19.414,0.0798
+Western Region,2016-12-01,2015-17,2016/14.csv,29889.13374,29882.37374,Region,Western Region,2016,12,Dec,2016-12,Winter,6.76,0.0226
+Andaman & Nicobar,2016-12-01,2015-17,2016/14.csv,20.0,15.0,State/UT,Eastern Region,2016,12,Dec,2016-12,Winter,5.0,25.0
+Bihar,2016-12-01,2015-17,2016/14.csv,2055.3053,1980.1253,State/UT,Eastern Region,2016,12,Dec,2016-12,Winter,75.18,3.6579
+DVC,2016-12-01,2015-17,2016/14.csv,1518.86209,1506.94209,State/UT,Eastern Region,2016,12,Dec,2016-12,Winter,11.92,0.7848
+Jharkhand,2016-12-01,2015-17,2016/14.csv,713.6810678,695.1870678,State/UT,Eastern Region,2016,12,Dec,2016-12,Winter,18.494,2.5914
+Odisha,2016-12-01,2015-17,2016/14.csv,2046.195979,2046.195979,State/UT,Eastern Region,2016,12,Dec,2016-12,Winter,0.0,0.0
+Sikkim,2016-12-01,2015-17,2016/14.csv,44.8494003,44.8494003,State/UT,Eastern Region,2016,12,Dec,2016-12,Winter,0.0,0.0
+West Bengal,2016-12-01,2015-17,2016/14.csv,3267.553795,3264.409795,State/UT,Eastern Region,2016,12,Dec,2016-12,Winter,3.144,0.0962
+Arunachal Pradesh,2016-12-01,2015-17,2016/14.csv,65.80592017,64.683915,State/UT,North-Eastern Region,2016,12,Dec,2016-12,Winter,1.122,1.705
+Assam,2016-12-01,2015-17,2016/14.csv,662.1932888,646.3817201,State/UT,North-Eastern Region,2016,12,Dec,2016-12,Winter,15.8116,2.3878
+Manipur,2016-12-01,2015-17,2016/14.csv,72.83320257,71.53974064,State/UT,North-Eastern Region,2016,12,Dec,2016-12,Winter,1.2935,1.776
+Meghalaya,2016-12-01,2015-17,2016/14.csv,147.5607839,147.516529,State/UT,North-Eastern Region,2016,12,Dec,2016-12,Winter,0.0443,0.03
+Mizoram,2016-12-01,2015-17,2016/14.csv,50.80260454,49.56928375,State/UT,North-Eastern Region,2016,12,Dec,2016-12,Winter,1.2333,2.4276
+Nagaland,2016-12-01,2015-17,2016/14.csv,69.78121255,68.54844802,State/UT,North-Eastern Region,2016,12,Dec,2016-12,Winter,1.2328,1.7667
+Tripura,2016-12-01,2015-17,2016/14.csv,144.5562751,143.840238,State/UT,North-Eastern Region,2016,12,Dec,2016-12,Winter,0.716,0.4953
+Chandigarh,2016-12-01,2015-17,2016/14.csv,104.129,104.129,State/UT,Northern Region,2016,12,Dec,2016-12,Winter,0.0,0.0
+Delhi,2016-12-01,2015-17,2016/14.csv,1796.721,1795.772,State/UT,Northern Region,2016,12,Dec,2016-12,Winter,0.949,0.0528
+Haryana,2016-12-01,2015-17,2016/14.csv,3567.14,3567.14,State/UT,Northern Region,2016,12,Dec,2016-12,Winter,0.0,0.0
+Himachal Pradesh,2016-12-01,2015-17,2016/14.csv,755.294,751.704,State/UT,Northern Region,2016,12,Dec,2016-12,Winter,3.59,0.4753
+Jammu & Kashmir (incl. Ladakh),2016-12-01,2015-17,2016/14.csv,1617.9,1299.381,State/UT,Northern Region,2016,12,Dec,2016-12,Winter,318.519,19.6872
+Punjab,2016-12-01,2015-17,2016/14.csv,3223.46,3223.46,State/UT,Northern Region,2016,12,Dec,2016-12,Winter,0.0,0.0
+Rajasthan,2016-12-01,2015-17,2016/14.csv,6186.51,6108.82,State/UT,Northern Region,2016,12,Dec,2016-12,Winter,77.69,1.2558
+Uttar Pradesh,2016-12-01,2015-17,2016/14.csv,8465.777,8358.531,State/UT,Northern Region,2016,12,Dec,2016-12,Winter,107.246,1.2668
+Uttarakhand,2016-12-01,2015-17,2016/14.csv,1027.481,1024.439,State/UT,Northern Region,2016,12,Dec,2016-12,Winter,3.042,0.2961
+Andhra Pradesh,2016-12-01,2015-17,2016/14.csv,4259.628271,4257.212911,State/UT,Southern Region,2016,12,Dec,2016-12,Winter,2.4154,0.0567
+Karnataka,2016-12-01,2015-17,2016/14.csv,5571.826722,5568.840162,State/UT,Southern Region,2016,12,Dec,2016-12,Winter,2.9866,0.0536
+Kerala,2016-12-01,2015-17,2016/14.csv,2003.983974,1996.907894,State/UT,Southern Region,2016,12,Dec,2016-12,Winter,7.0761,0.3531
+Lakshadweep,2016-12-01,2015-17,2016/14.csv,4.0,4.0,State/UT,Southern Region,2016,12,Dec,2016-12,Winter,0.0,0.0
+Puducherry,2016-12-01,2015-17,2016/14.csv,192.3092398,192.1949998,State/UT,Southern Region,2016,12,Dec,2016-12,Winter,0.1142,0.0594
+Tamil Nadu,2016-12-01,2015-17,2016/14.csv,7863.192,7858.64688,State/UT,Southern Region,2016,12,Dec,2016-12,Winter,4.5451,0.0578
+Telangana,2016-12-01,2015-17,2016/14.csv,4442.973669,4440.697029,State/UT,Southern Region,2016,12,Dec,2016-12,Winter,2.2766,0.0512
+Chhattisgarh,2016-12-01,2015-17,2016/14.csv,1772.45,1772.45,State/UT,Western Region,2016,12,Dec,2016-12,Winter,0.0,0.0
+Dadra & Nagar Haveli and Daman & Diu,2016-12-01,2015-17,2016/14.csv,667.92,667.92,State/UT,Western Region,2016,12,Dec,2016-12,Winter,0.0,0.0
+Goa,2016-12-01,2015-17,2016/14.csv,313.466,313.466,State/UT,Western Region,2016,12,Dec,2016-12,Winter,0.0,0.0
+Gujarat,2016-12-01,2015-17,2016/14.csv,8448.19574,8448.19574,State/UT,Western Region,2016,12,Dec,2016-12,Winter,0.0,0.0
+Madhya Pradesh,2016-12-01,2015-17,2016/14.csv,6529.38,6529.38,State/UT,Western Region,2016,12,Dec,2016-12,Winter,0.0,0.0
+Maharashtra,2016-12-01,2015-17,2016/14.csv,12157.722,12150.962,State/UT,Western Region,2016,12,Dec,2016-12,Winter,6.76,0.0556
+All India,2017-03-01,2015-17,2016/15.csv,98759.0,98370.0,National,All India,2017,3,Mar,2017-03,Summer,389.0,0.3939
+Eastern Region,2017-03-01,2015-17,2016/15.csv,11188.0,11097.0,Region,Eastern Region,2017,3,Mar,2017-03,Summer,91.0,0.8134
+North-Eastern Region,2017-03-01,2015-17,2016/15.csv,1213.0,1179.0,Region,North-Eastern Region,2017,3,Mar,2017-03,Summer,34.0,2.803
+Northern Region,2017-03-01,2015-17,2016/15.csv,26719.0,26480.0,Region,Northern Region,2017,3,Mar,2017-03,Summer,239.0,0.8945
+Southern Region,2017-03-01,2015-17,2016/15.csv,28780.0,28762.0,Region,Southern Region,2017,3,Mar,2017-03,Summer,18.0,0.0625
+Western Region,2017-03-01,2015-17,2016/15.csv,30860.0,30852.0,Region,Western Region,2017,3,Mar,2017-03,Summer,8.0,0.0259
+Andaman & Nicobar,2017-03-01,2015-17,2016/15.csv,20.0,15.0,State/UT,Eastern Region,2017,3,Mar,2017-03,Summer,5.0,25.0
+Bihar,2017-03-01,2015-17,2016/15.csv,2059.0,1983.0,State/UT,Eastern Region,2017,3,Mar,2017-03,Summer,76.0,3.6911
+DVC,2017-03-01,2015-17,2016/15.csv,1827.0,1823.0,State/UT,Eastern Region,2017,3,Mar,2017-03,Summer,4.0,0.2189
+Jharkhand,2017-03-01,2015-17,2016/15.csv,685.0,681.0,State/UT,Eastern Region,2017,3,Mar,2017-03,Summer,4.0,0.5839
+Odisha,2017-03-01,2015-17,2016/15.csv,2349.0,2349.0,State/UT,Eastern Region,2017,3,Mar,2017-03,Summer,0.0,0.0
+Sikkim,2017-03-01,2015-17,2016/15.csv,45.0,45.0,State/UT,Eastern Region,2017,3,Mar,2017-03,Summer,0.0,0.0
+West Bengal,2017-03-01,2015-17,2016/15.csv,4223.0,4216.0,State/UT,Eastern Region,2017,3,Mar,2017-03,Summer,7.0,0.1658
+Arunachal Pradesh,2017-03-01,2015-17,2016/15.csv,65.0,64.0,State/UT,North-Eastern Region,2017,3,Mar,2017-03,Summer,1.0,1.5385
+Assam,2017-03-01,2015-17,2016/15.csv,658.0,631.0,State/UT,North-Eastern Region,2017,3,Mar,2017-03,Summer,27.0,4.1033
+Manipur,2017-03-01,2015-17,2016/15.csv,67.0,66.0,State/UT,North-Eastern Region,2017,3,Mar,2017-03,Summer,1.0,1.4925
+Meghalaya,2017-03-01,2015-17,2016/15.csv,167.0,167.0,State/UT,North-Eastern Region,2017,3,Mar,2017-03,Summer,0.0,0.0
+Mizoram,2017-03-01,2015-17,2016/15.csv,46.0,45.0,State/UT,North-Eastern Region,2017,3,Mar,2017-03,Summer,1.0,2.1739
+Nagaland,2017-03-01,2015-17,2016/15.csv,61.0,61.0,State/UT,North-Eastern Region,2017,3,Mar,2017-03,Summer,0.0,0.0
+Tripura,2017-03-01,2015-17,2016/15.csv,148.0,145.0,State/UT,North-Eastern Region,2017,3,Mar,2017-03,Summer,3.0,2.027
+Chandigarh,2017-03-01,2015-17,2016/15.csv,104.0,104.0,State/UT,Northern Region,2017,3,Mar,2017-03,Summer,0.0,0.0
+Delhi,2017-03-01,2015-17,2016/15.csv,1966.0,1965.0,State/UT,Northern Region,2017,3,Mar,2017-03,Summer,1.0,0.0509
+Haryana,2017-03-01,2015-17,2016/15.csv,3571.0,3571.0,State/UT,Northern Region,2017,3,Mar,2017-03,Summer,0.0,0.0
+Himachal Pradesh,2017-03-01,2015-17,2016/15.csv,750.0,748.0,State/UT,Northern Region,2017,3,Mar,2017-03,Summer,2.0,0.2667
+Jammu & Kashmir (incl. Ladakh),2017-03-01,2015-17,2016/15.csv,1469.0,1307.0,State/UT,Northern Region,2017,3,Mar,2017-03,Summer,162.0,11.0279
+Punjab,2017-03-01,2015-17,2016/15.csv,3369.0,3369.0,State/UT,Northern Region,2017,3,Mar,2017-03,Summer,0.0,0.0
+Rajasthan,2017-03-01,2015-17,2016/15.csv,5549.0,5547.0,State/UT,Northern Region,2017,3,Mar,2017-03,Summer,2.0,0.036
+Uttar Pradesh,2017-03-01,2015-17,2016/15.csv,8886.0,8821.0,State/UT,Northern Region,2017,3,Mar,2017-03,Summer,65.0,0.7315
+Uttarakhand,2017-03-01,2015-17,2016/15.csv,1056.0,1049.0,State/UT,Northern Region,2017,3,Mar,2017-03,Summer,7.0,0.6629
+Andhra Pradesh,2017-03-01,2015-17,2016/15.csv,5058.0,5056.0,State/UT,Southern Region,2017,3,Mar,2017-03,Summer,2.0,0.0395
+Karnataka,2017-03-01,2015-17,2016/15.csv,6580.0,6573.0,State/UT,Southern Region,2017,3,Mar,2017-03,Summer,7.0,0.1064
+Kerala,2017-03-01,2015-17,2016/15.csv,2227.0,2226.0,State/UT,Southern Region,2017,3,Mar,2017-03,Summer,1.0,0.0449
+Lakshadweep,2017-03-01,2015-17,2016/15.csv,4.0,4.0,State/UT,Southern Region,2017,3,Mar,2017-03,Summer,0.0,0.0
+Puducherry,2017-03-01,2015-17,2016/15.csv,225.0,225.0,State/UT,Southern Region,2017,3,Mar,2017-03,Summer,0.0,0.0
+Tamil Nadu,2017-03-01,2015-17,2016/15.csv,9236.0,9231.0,State/UT,Southern Region,2017,3,Mar,2017-03,Summer,5.0,0.0541
+Telangana,2017-03-01,2015-17,2016/15.csv,5453.0,5451.0,State/UT,Southern Region,2017,3,Mar,2017-03,Summer,2.0,0.0367
+Chhattisgarh,2017-03-01,2015-17,2016/15.csv,2314.0,2314.0,State/UT,Western Region,2017,3,Mar,2017-03,Summer,0.0,0.0
+Dadra & Nagar Haveli and Daman & Diu,2017-03-01,2015-17,2016/15.csv,721.0,721.0,State/UT,Western Region,2017,3,Mar,2017-03,Summer,0.0,0.0
+Goa,2017-03-01,2015-17,2016/15.csv,347.0,347.0,State/UT,Western Region,2017,3,Mar,2017-03,Summer,0.0,0.0
+Gujarat,2017-03-01,2015-17,2016/15.csv,9340.0,9340.0,State/UT,Western Region,2017,3,Mar,2017-03,Summer,0.0,0.0
+Madhya Pradesh,2017-03-01,2015-17,2016/15.csv,5364.0,5364.0,State/UT,Western Region,2017,3,Mar,2017-03,Summer,0.0,0.0
+Maharashtra,2017-03-01,2015-17,2016/15.csv,12774.0,12766.0,State/UT,Western Region,2017,3,Mar,2017-03,Summer,8.0,0.0626
+All India,2023-03-01,2023-24,2023/3.csv,127039.3254,126825.0477,National,All India,2023,3,Mar,2023-03,Summer,214.2777,0.1687
+Eastern Region,2023-03-01,2023-24,2023/3.csv,14709.64234,14614.87284,Region,Eastern Region,2023,3,Mar,2023-03,Summer,94.7695,0.6443
+North-Eastern Region,2023-03-01,2023-24,2023/3.csv,1453.409961,1444.696025,Region,North-Eastern Region,2023,3,Mar,2023-03,Summer,8.7139,0.5995
+Northern Region,2023-03-01,2023-24,2023/3.csv,31616.301,31536.779,Region,Northern Region,2023,3,Mar,2023-03,Summer,79.522,0.2515
+Southern Region,2023-03-01,2023-24,2023/3.csv,38005.00362,38005.00362,Region,Southern Region,2023,3,Mar,2023-03,Summer,0.0,0.0
+Western Region,2023-03-01,2023-24,2023/3.csv,41254.96845,41223.69623,Region,Western Region,2023,3,Mar,2023-03,Summer,31.2722,0.0758
+Andaman & Nicobar,2023-03-01,2023-24,2023/3.csv,31.82,31.37,State/UT,Eastern Region,2023,3,Mar,2023-03,Summer,0.45,1.4142
+Bihar,2023-03-01,2023-24,2023/3.csv,2882.105319,2863.953819,State/UT,Eastern Region,2023,3,Mar,2023-03,Summer,18.1515,0.6298
+DVC,2023-03-01,2023-24,2023/3.csv,2239.638907,2239.638907,State/UT,Eastern Region,2023,3,Mar,2023-03,Summer,0.0,0.0
+Jharkhand,2023-03-01,2023-24,2023/3.csv,1106.484301,1034.630301,State/UT,Eastern Region,2023,3,Mar,2023-03,Summer,71.854,6.4939
+Odisha,2023-03-01,2023-24,2023/3.csv,3441.362624,3441.362624,State/UT,Eastern Region,2023,3,Mar,2023-03,Summer,0.0,0.0
+Sikkim,2023-03-01,2023-24,2023/3.csv,50.49075133,50.49075133,State/UT,Eastern Region,2023,3,Mar,2023-03,Summer,0.0,0.0
+West Bengal,2023-03-01,2023-24,2023/3.csv,4982.247482,4977.483482,State/UT,Eastern Region,2023,3,Mar,2023-03,Summer,4.764,0.0956
+Arunachal Pradesh,2023-03-01,2023-24,2023/3.csv,86.89744396,83.19240168,State/UT,North-Eastern Region,2023,3,Mar,2023-03,Summer,3.705,4.2636
+Assam,2023-03-01,2023-24,2023/3.csv,843.6235207,843.6235207,State/UT,North-Eastern Region,2023,3,Mar,2023-03,Summer,0.0,0.0
+Manipur,2023-03-01,2023-24,2023/3.csv,83.4281472,83.4281472,State/UT,North-Eastern Region,2023,3,Mar,2023-03,Summer,0.0,0.0
+Meghalaya,2023-03-01,2023-24,2023/3.csv,190.6429139,190.6429139,State/UT,North-Eastern Region,2023,3,Mar,2023-03,Summer,0.0,0.0
+Mizoram,2023-03-01,2023-24,2023/3.csv,51.8784832,51.8784832,State/UT,North-Eastern Region,2023,3,Mar,2023-03,Summer,0.0,0.0
+Nagaland,2023-03-01,2023-24,2023/3.csv,75.36476404,70.3558708,State/UT,North-Eastern Region,2023,3,Mar,2023-03,Summer,5.0089,6.6462
+Tripura,2023-03-01,2023-24,2023/3.csv,121.0487895,121.0487895,State/UT,North-Eastern Region,2023,3,Mar,2023-03,Summer,0.0,0.0
+Chandigarh,2023-03-01,2023-24,2023/3.csv,101.6,101.6,State/UT,Northern Region,2023,3,Mar,2023-03,Summer,0.0,0.0
+Delhi,2023-03-01,2023-24,2023/3.csv,2130.478,2130.279,State/UT,Northern Region,2023,3,Mar,2023-03,Summer,0.199,0.0093
+Haryana,2023-03-01,2023-24,2023/3.csv,3911.822,3909.16,State/UT,Northern Region,2023,3,Mar,2023-03,Summer,2.662,0.0681
+Himachal Pradesh,2023-03-01,2023-24,2023/3.csv,1025.63,1023.16,State/UT,Northern Region,2023,3,Mar,2023-03,Summer,2.47,0.2408
+Jammu & Kashmir (incl. Ladakh),2023-03-01,2023-24,2023/3.csv,1725.61,1717.93,State/UT,Northern Region,2023,3,Mar,2023-03,Summer,7.68,0.4451
+Punjab,2023-03-01,2023-24,2023/3.csv,4275.01,4259.19,State/UT,Northern Region,2023,3,Mar,2023-03,Summer,15.82,0.3701
+Rajasthan,2023-03-01,2023-24,2023/3.csv,7541.57,7509.03,State/UT,Northern Region,2023,3,Mar,2023-03,Summer,32.54,0.4315
+Uttar Pradesh,2023-03-01,2023-24,2023/3.csv,9619.29,9613.89,State/UT,Northern Region,2023,3,Mar,2023-03,Summer,5.4,0.0561
+Uttarakhand,2023-03-01,2023-24,2023/3.csv,1161.761,1149.01,State/UT,Northern Region,2023,3,Mar,2023-03,Summer,12.751,1.0976
+Andhra Pradesh,2023-03-01,2023-24,2023/3.csv,6711.89014,6711.89014,State/UT,Southern Region,2023,3,Mar,2023-03,Summer,0.0,0.0
+Karnataka,2023-03-01,2023-24,2023/3.csv,8602.621995,8602.621995,State/UT,Southern Region,2023,3,Mar,2023-03,Summer,0.0,0.0
+Kerala,2023-03-01,2023-24,2023/3.csv,2713.099073,2713.099073,State/UT,Southern Region,2023,3,Mar,2023-03,Summer,0.0,0.0
+Lakshadweep,2023-03-01,2023-24,2023/3.csv,6.01565,6.01565,State/UT,Southern Region,2023,3,Mar,2023-03,Summer,0.0,0.0
+Puducherry,2023-03-01,2023-24,2023/3.csv,263.8251642,263.8251642,State/UT,Southern Region,2023,3,Mar,2023-03,Summer,0.0,0.0
+Tamil Nadu,2023-03-01,2023-24,2023/3.csv,10799.8363,10799.8363,State/UT,Southern Region,2023,3,Mar,2023-03,Summer,0.0,0.0
+Telangana,2023-03-01,2023-24,2023/3.csv,8909.39502,8909.39502,State/UT,Southern Region,2023,3,Mar,2023-03,Summer,0.0,0.0
+Chhattisgarh,2023-03-01,2023-24,2023/3.csv,3522.615219,3519.613719,State/UT,Western Region,2023,3,Mar,2023-03,Summer,3.0015,0.0852
+Dadra & Nagar Haveli and Daman & Diu,2023-03-01,2023-24,2023/3.csv,791.7707,791.7707,State/UT,Western Region,2023,3,Mar,2023-03,Summer,0.0,0.0
+Goa,2023-03-01,2023-24,2023/3.csv,405.46282,405.46282,State/UT,Western Region,2023,3,Mar,2023-03,Summer,0.0,0.0
+Gujarat,2023-03-01,2023-24,2023/3.csv,11336.89609,11336.89609,State/UT,Western Region,2023,3,Mar,2023-03,Summer,0.0,0.0
+Madhya Pradesh,2023-03-01,2023-24,2023/3.csv,7524.602891,7496.421383,State/UT,Western Region,2023,3,Mar,2023-03,Summer,28.1815,0.3745
+Maharashtra,2023-03-01,2023-24,2023/3.csv,17010.05555,17009.96633,State/UT,Western Region,2023,3,Mar,2023-03,Summer,0.0892,0.0005
+All India,2023-04-01,2023-24,2023/4.csv,132461.0,132151.0,National,All India,2023,4,Apr,2023-04,Summer,310.0,0.234
+Eastern Region,2023-04-01,2023-24,2023/4.csv,16307.0,16192.0,Region,Eastern Region,2023,4,Apr,2023-04,Summer,115.0,0.7052
+North-Eastern Region,2023-04-01,2023-24,2023/4.csv,1516.0,1474.0,Region,North-Eastern Region,2023,4,Apr,2023-04,Summer,42.0,2.7704
+Northern Region,2023-04-01,2023-24,2023/4.csv,33583.0,33448.0,Region,Northern Region,2023,4,Apr,2023-04,Summer,135.0,0.402
+Southern Region,2023-04-01,2023-24,2023/4.csv,37152.0,37143.0,Region,Southern Region,2023,4,Apr,2023-04,Summer,9.0,0.0242
+Western Region,2023-04-01,2023-24,2023/4.csv,43903.0,43894.0,Region,Western Region,2023,4,Apr,2023-04,Summer,9.0,0.0205
+Andaman & Nicobar,2023-04-01,2023-24,2023/4.csv,33.0,33.0,State/UT,Eastern Region,2023,4,Apr,2023-04,Summer,0.0,0.0
+Bihar,2023-04-01,2023-24,2023/4.csv,3416.0,3380.0,State/UT,Eastern Region,2023,4,Apr,2023-04,Summer,36.0,1.0539
+DVC,2023-04-01,2023-24,2023/4.csv,2255.0,2255.0,State/UT,Eastern Region,2023,4,Apr,2023-04,Summer,0.0,0.0
+Jharkhand,2023-04-01,2023-24,2023/4.csv,1208.0,1139.0,State/UT,Eastern Region,2023,4,Apr,2023-04,Summer,69.0,5.7119
+Odisha,2023-04-01,2023-24,2023/4.csv,3468.0,3466.0,State/UT,Eastern Region,2023,4,Apr,2023-04,Summer,2.0,0.0577
+Sikkim,2023-04-01,2023-24,2023/4.csv,44.0,44.0,State/UT,Eastern Region,2023,4,Apr,2023-04,Summer,0.0,0.0
+West Bengal,2023-04-01,2023-24,2023/4.csv,5910.0,5901.0,State/UT,Eastern Region,2023,4,Apr,2023-04,Summer,9.0,0.1523
+Arunachal Pradesh,2023-04-01,2023-24,2023/4.csv,72.0,72.0,State/UT,North-Eastern Region,2023,4,Apr,2023-04,Summer,0.0,0.0
+Assam,2023-04-01,2023-24,2023/4.csv,911.0,909.0,State/UT,North-Eastern Region,2023,4,Apr,2023-04,Summer,2.0,0.2195
+Manipur,2023-04-01,2023-24,2023/4.csv,78.0,78.0,State/UT,North-Eastern Region,2023,4,Apr,2023-04,Summer,0.0,0.0
+Meghalaya,2023-04-01,2023-24,2023/4.csv,187.0,147.0,State/UT,North-Eastern Region,2023,4,Apr,2023-04,Summer,40.0,21.3904
+Mizoram,2023-04-01,2023-24,2023/4.csv,56.0,56.0,State/UT,North-Eastern Region,2023,4,Apr,2023-04,Summer,0.0,0.0
+Nagaland,2023-04-01,2023-24,2023/4.csv,68.0,68.0,State/UT,North-Eastern Region,2023,4,Apr,2023-04,Summer,0.0,0.0
+Tripura,2023-04-01,2023-24,2023/4.csv,144.0,144.0,State/UT,North-Eastern Region,2023,4,Apr,2023-04,Summer,0.0,0.0
+Chandigarh,2023-04-01,2023-24,2023/4.csv,121.0,121.0,State/UT,Northern Region,2023,4,Apr,2023-04,Summer,0.0,0.0
+Delhi,2023-04-01,2023-24,2023/4.csv,2569.0,2569.0,State/UT,Northern Region,2023,4,Apr,2023-04,Summer,0.0,0.0
+Haryana,2023-04-01,2023-24,2023/4.csv,4197.0,4166.0,State/UT,Northern Region,2023,4,Apr,2023-04,Summer,31.0,0.7386
+Himachal Pradesh,2023-04-01,2023-24,2023/4.csv,967.0,963.0,State/UT,Northern Region,2023,4,Apr,2023-04,Summer,4.0,0.4137
+Jammu & Kashmir (incl. Ladakh),2023-04-01,2023-24,2023/4.csv,1695.0,1675.0,State/UT,Northern Region,2023,4,Apr,2023-04,Summer,20.0,1.1799
+Punjab,2023-04-01,2023-24,2023/4.csv,4197.0,4192.0,State/UT,Northern Region,2023,4,Apr,2023-04,Summer,5.0,0.1191
+Rajasthan,2023-04-01,2023-24,2023/4.csv,7396.0,7354.0,State/UT,Northern Region,2023,4,Apr,2023-04,Summer,42.0,0.5679
+Uttar Pradesh,2023-04-01,2023-24,2023/4.csv,11130.0,11113.0,State/UT,Northern Region,2023,4,Apr,2023-04,Summer,17.0,0.1527
+Uttarakhand,2023-04-01,2023-24,2023/4.csv,1208.0,1193.0,State/UT,Northern Region,2023,4,Apr,2023-04,Summer,15.0,1.2417
+Andhra Pradesh,2023-04-01,2023-24,2023/4.csv,6940.0,6938.0,State/UT,Southern Region,2023,4,Apr,2023-04,Summer,2.0,0.0288
+Karnataka,2023-04-01,2023-24,2023/4.csv,8604.0,8602.0,State/UT,Southern Region,2023,4,Apr,2023-04,Summer,2.0,0.0232
+Kerala,2023-04-01,2023-24,2023/4.csv,2765.0,2764.0,State/UT,Southern Region,2023,4,Apr,2023-04,Summer,1.0,0.0362
+Lakshadweep,2023-04-01,2023-24,2023/4.csv,6.0,6.0,State/UT,Southern Region,2023,4,Apr,2023-04,Summer,0.0,0.0
+Puducherry,2023-04-01,2023-24,2023/4.csv,279.0,279.0,State/UT,Southern Region,2023,4,Apr,2023-04,Summer,0.0,0.0
+Tamil Nadu,2023-04-01,2023-24,2023/4.csv,11228.0,11226.0,State/UT,Southern Region,2023,4,Apr,2023-04,Summer,2.0,0.0178
+Telangana,2023-04-01,2023-24,2023/4.csv,7331.0,7329.0,State/UT,Southern Region,2023,4,Apr,2023-04,Summer,2.0,0.0273
+Chhattisgarh,2023-04-01,2023-24,2023/4.csv,3480.0,3473.0,State/UT,Western Region,2023,4,Apr,2023-04,Summer,7.0,0.2011
+Dadra & Nagar Haveli and Daman & Diu,2023-04-01,2023-24,2023/4.csv,792.0,792.0,State/UT,Western Region,2023,4,Apr,2023-04,Summer,0.0,0.0
+Goa,2023-04-01,2023-24,2023/4.csv,424.0,424.0,State/UT,Western Region,2023,4,Apr,2023-04,Summer,0.0,0.0
+Gujarat,2023-04-01,2023-24,2023/4.csv,13594.0,13594.0,State/UT,Western Region,2023,4,Apr,2023-04,Summer,0.0,0.0
+Madhya Pradesh,2023-04-01,2023-24,2023/4.csv,7577.0,7577.0,State/UT,Western Region,2023,4,Apr,2023-04,Summer,0.0,0.0
+Maharashtra,2023-04-01,2023-24,2023/4.csv,17458.0,17455.0,State/UT,Western Region,2023,4,Apr,2023-04,Summer,3.0,0.0172
+All India,2023-05-01,2023-24,2023/5.xls,136721.54771683342,136378.86356431694,National,All India,2023,5,May,2023-05,Summer,342.6842,0.2506
+Eastern Region,2023-05-01,2023-24,2023/5.xls,17262.514801232843,17127.07380123284,Region,Eastern Region,2023,5,May,2023-05,Summer,135.441,0.7846
+North-Eastern Region,2023-05-01,2023-24,2023/5.xls,1666.759624421714,1625.0053735909999,Region,North-Eastern Region,2023,5,May,2023-05,Summer,41.7543,2.5051
+Northern Region,2023-05-01,2023-24,2023/5.xls,39220.55,39086.289000000004,Region,Northern Region,2023,5,May,2023-05,Summer,134.261,0.3423
+Southern Region,2023-05-01,2023-24,2023/5.xls,33947.17867990169,33929.84653337994,Region,Southern Region,2023,5,May,2023-05,Summer,17.3321,0.0511
+Western Region,2023-05-01,2023-24,2023/5.xls,44624.54461127715,44610.64885611315,Region,Western Region,2023,5,May,2023-05,Summer,13.8958,0.0311
+Andaman & Nicobar,2023-05-01,2023-24,2023/5.xls,33.61,33.3,State/UT,Eastern Region,2023,5,May,2023-05,Summer,0.31,0.9223
+Bihar,2023-05-01,2023-24,2023/5.xls,3784.0499051109937,3723.541905110994,State/UT,Eastern Region,2023,5,May,2023-05,Summer,60.508,1.599
+DVC,2023-05-01,2023-24,2023/5.xls,2296.8178222364713,2296.8178222364713,State/UT,Eastern Region,2023,5,May,2023-05,Summer,0.0,0.0
+Jharkhand,2023-05-01,2023-24,2023/5.xls,1304.131247545,1242.152247545,State/UT,Eastern Region,2023,5,May,2023-05,Summer,61.979,4.7525
+Odisha,2023-05-01,2023-24,2023/5.xls,3788.3588066683765,3788.3588066683765,State/UT,Eastern Region,2023,5,May,2023-05,Summer,0.0,0.0
+Sikkim,2023-05-01,2023-24,2023/5.xls,44.460334273,44.460334273,State/UT,Eastern Region,2023,5,May,2023-05,Summer,0.0,0.0
+West Bengal,2023-05-01,2023-24,2023/5.xls,6026.739685398999,6013.785685399,State/UT,Eastern Region,2023,5,May,2023-05,Summer,12.954,0.2149
+Arunachal Pradesh,2023-05-01,2023-24,2023/5.xls,75.65716665100001,75.65716665100001,State/UT,North-Eastern Region,2023,5,May,2023-05,Summer,0.0,0.0
+Assam,2023-05-01,2023-24,2023/5.xls,1032.7034235940162,1029.5322832789998,State/UT,North-Eastern Region,2023,5,May,2023-05,Summer,3.1711,0.3071
+Manipur,2023-05-01,2023-24,2023/5.xls,72.905523453,72.905523453,State/UT,North-Eastern Region,2023,5,May,2023-05,Summer,0.0,0.0
+Meghalaya,2023-05-01,2023-24,2023/5.xls,194.8813915236976,156.298281008,State/UT,North-Eastern Region,2023,5,May,2023-05,Summer,38.5831,19.7982
+Mizoram,2023-05-01,2023-24,2023/5.xls,52.111105200000004,52.111105200000004,State/UT,North-Eastern Region,2023,5,May,2023-05,Summer,0.0,0.0
+Nagaland,2023-05-01,2023-24,2023/5.xls,74.48400840000001,74.48400840000001,State/UT,North-Eastern Region,2023,5,May,2023-05,Summer,0.0,0.0
+Tripura,2023-05-01,2023-24,2023/5.xls,163.43296619999995,163.43296619999995,State/UT,North-Eastern Region,2023,5,May,2023-05,Summer,0.0,0.0
+Chandigarh,2023-05-01,2023-24,2023/5.xls,157.09,157.09,State/UT,Northern Region,2023,5,May,2023-05,Summer,0.0,0.0
+Delhi,2023-05-01,2023-24,2023/5.xls,3119.471,3119.143,State/UT,Northern Region,2023,5,May,2023-05,Summer,0.328,0.0105
+Haryana,2023-05-01,2023-24,2023/5.xls,5079.171,5064.18,State/UT,Northern Region,2023,5,May,2023-05,Summer,14.991,0.2951
+Himachal Pradesh,2023-05-01,2023-24,2023/5.xls,920.91,917.55,State/UT,Northern Region,2023,5,May,2023-05,Summer,3.36,0.3649
+Jammu & Kashmir (incl. Ladakh),2023-05-01,2023-24,2023/5.xls,1725.9279999999999,1714.2179999999998,State/UT,Northern Region,2023,5,May,2023-05,Summer,11.71,0.6785
+Punjab,2023-05-01,2023-24,2023/5.xls,5220.29,5220.29,State/UT,Northern Region,2023,5,May,2023-05,Summer,0.0,0.0
+Rajasthan,2023-05-01,2023-24,2023/5.xls,8270.619999999999,8208.65,State/UT,Northern Region,2023,5,May,2023-05,Summer,61.97,0.7493
+Uttar Pradesh,2023-05-01,2023-24,2023/5.xls,13284.05,13246.25,State/UT,Northern Region,2023,5,May,2023-05,Summer,37.8,0.2846
+Uttarakhand,2023-05-01,2023-24,2023/5.xls,1335.2600000000002,1331.1580000000001,State/UT,Northern Region,2023,5,May,2023-05,Summer,4.102,0.3072
+Andhra Pradesh,2023-05-01,2023-24,2023/5.xls,6872.453662000002,6861.014080000001,State/UT,Southern Region,2023,5,May,2023-05,Summer,11.4396,0.1665
+Karnataka,2023-05-01,2023-24,2023/5.xls,7519.094349339135,7517.533197339134,State/UT,Southern Region,2023,5,May,2023-05,Summer,1.5612,0.0208
+Kerala,2023-05-01,2023-24,2023/5.xls,2851.1981574708066,2850.6916134708063,State/UT,Southern Region,2023,5,May,2023-05,Summer,0.5065,0.0178
+Lakshadweep,2023-05-01,2023-24,2023/5.xls,6.13295,6.13295,State/UT,Southern Region,2023,5,May,2023-05,Summer,0.0,0.0
+Puducherry,2023-05-01,2023-24,2023/5.xls,315.4983424217392,315.27325790000003,State/UT,Southern Region,2023,5,May,2023-05,Summer,0.2251,0.0713
+Tamil Nadu,2023-05-01,2023-24,2023/5.xls,10812.46594732,10810.431467319999,State/UT,Southern Region,2023,5,May,2023-05,Summer,2.0345,0.0188
+Telangana,2023-05-01,2023-24,2023/5.xls,5572.005144000002,5570.43984,State/UT,Southern Region,2023,5,May,2023-05,Summer,1.5653,0.0281
+Chhattisgarh,2023-05-01,2023-24,2023/5.xls,3636.900666032483,3636.889138292483,State/UT,Western Region,2023,5,May,2023-05,Summer,0.0115,0.0003
+Dadra & Nagar Haveli and Daman & Diu,2023-05-01,2023-24,2023/5.xls,791.7707,791.7707,State/UT,Western Region,2023,5,May,2023-05,Summer,0.0,0.0
+Goa,2023-05-01,2023-24,2023/5.xls,415.1721810000004,415.1721810000004,State/UT,Western Region,2023,5,May,2023-05,Summer,0.0,0.0
+Gujarat,2023-05-01,2023-24,2023/5.xls,13824.296175239999,13823.915932999998,State/UT,Western Region,2023,5,May,2023-05,Summer,0.3802,0.0028
+Madhya Pradesh,2023-05-01,2023-24,2023/5.xls,7658.618293960664,7658.618293960664,State/UT,Western Region,2023,5,May,2023-05,Summer,0.0,0.0
+Maharashtra,2023-05-01,2023-24,2023/5.xls,17718.807410184,17705.303425,State/UT,Western Region,2023,5,May,2023-05,Summer,13.504,0.0762
+All India,2023-06-01,2023-24,2023/6.csv,141336.458986894,141092.560883097,National,All India,2023,6,Jun,2023-06,Monsoon,243.8981,0.1726
+Eastern Region,2023-06-01,2023-24,2023/6.csv,17981.8046764047,17863.6827980775,Region,Eastern Region,2023,6,Jun,2023-06,Monsoon,118.1219,0.6569
+North-Eastern Region,2023-06-01,2023-24,2023/6.csv,1734.93029694679,1698.405742682,Region,North-Eastern Region,2023,6,Jun,2023-06,Monsoon,36.5246,2.1052
+Northern Region,2023-06-01,2023-24,2023/6.csv,44468.7812825282,44404.2468613227,Region,Northern Region,2023,6,Jun,2023-06,Monsoon,64.5344,0.1451
+Southern Region,2023-06-01,2023-24,2023/6.csv,34098.0931624504,34098.0931624504,Region,Southern Region,2023,6,Jun,2023-06,Monsoon,0.0,0.0
+Western Region,2023-06-01,2023-24,2023/6.csv,43052.8495685639,43028.1323185639,Region,Western Region,2023,6,Jun,2023-06,Monsoon,24.7173,0.0574
+Andaman & Nicobar,2023-06-01,2023-24,2023/6.csv,30.83,29.59,State/UT,Eastern Region,2023,6,Jun,2023-06,Monsoon,1.24,4.0221
+Bihar,2023-06-01,2023-24,2023/6.csv,4172.53991558866,4087.439436422,State/UT,Eastern Region,2023,6,Jun,2023-06,Monsoon,85.1005,2.0395
+DVC,2023-06-01,2023-24,2023/6.csv,2260.06031674147,2260.06031674147,State/UT,Eastern Region,2023,6,Jun,2023-06,Monsoon,0.0,0.0
+Jharkhand,2023-06-01,2023-24,2023/6.csv,1288.494077526,1269.597952526,State/UT,Eastern Region,2023,6,Jun,2023-06,Monsoon,18.8961,1.4665
+Odisha,2023-06-01,2023-24,2023/6.csv,3833.572182333,3833.572182333,State/UT,Eastern Region,2023,6,Jun,2023-06,Monsoon,0.0,0.0
+Sikkim,2023-06-01,2023-24,2023/6.csv,40.981040223,40.981040223,State/UT,Eastern Region,2023,6,Jun,2023-06,Monsoon,0.0,0.0
+West Bengal,2023-06-01,2023-24,2023/6.csv,6380.88714399255,6366.761869832,State/UT,Eastern Region,2023,6,Jun,2023-06,Monsoon,14.1253,0.2214
+Arunachal Pradesh,2023-06-01,2023-24,2023/6.csv,75.82232726,75.82232726,State/UT,North-Eastern Region,2023,6,Jun,2023-06,Monsoon,0.0,0.0
+Assam,2023-06-01,2023-24,2023/6.csv,1141.37932602969,1139.161074352,State/UT,North-Eastern Region,2023,6,Jun,2023-06,Monsoon,2.2183,0.1944
+Manipur,2023-06-01,2023-24,2023/6.csv,70.819232179,70.819232179,State/UT,North-Eastern Region,2023,6,Jun,2023-06,Monsoon,0.0,0.0
+Meghalaya,2023-06-01,2023-24,2023/6.csv,179.9643455881,145.658043001,State/UT,North-Eastern Region,2023,6,Jun,2023-06,Monsoon,34.3063,19.0628
+Mizoram,2023-06-01,2023-24,2023/6.csv,51.2211284,51.2211284,State/UT,North-Eastern Region,2023,6,Jun,2023-06,Monsoon,0.0,0.0
+Nagaland,2023-06-01,2023-24,2023/6.csv,80.91824379,80.91824379,State/UT,North-Eastern Region,2023,6,Jun,2023-06,Monsoon,0.0,0.0
+Tripura,2023-06-01,2023-24,2023/6.csv,134.1430705,134.1430705,State/UT,North-Eastern Region,2023,6,Jun,2023-06,Monsoon,0.0,0.0
+Chandigarh,2023-06-01,2023-24,2023/6.csv,185.52,185.52,State/UT,Northern Region,2023,6,Jun,2023-06,Monsoon,0.0,0.0
+Delhi,2023-06-01,2023-24,2023/6.csv,3672.3139625,3671.805,State/UT,Northern Region,2023,6,Jun,2023-06,Monsoon,0.509,0.0139
+Haryana,2023-06-01,2023-24,2023/6.csv,6126.142018095,6104.533018095,State/UT,Northern Region,2023,6,Jun,2023-06,Monsoon,21.609,0.3527
+Himachal Pradesh,2023-06-01,2023-24,2023/6.csv,1027.67,1025.3,State/UT,Northern Region,2023,6,Jun,2023-06,Monsoon,2.37,0.2306
+Jammu & Kashmir (incl. Ladakh),2023-06-01,2023-24,2023/6.csv,1556.744,1531.094,State/UT,Northern Region,2023,6,Jun,2023-06,Monsoon,25.65,1.6477
+Punjab,2023-06-01,2023-24,2023/6.csv,7018.66245122773,7018.66245122773,State/UT,Northern Region,2023,6,Jun,2023-06,Monsoon,0.0,0.0
+Rajasthan,2023-06-01,2023-24,2023/6.csv,8141.411,8138.193,State/UT,Northern Region,2023,6,Jun,2023-06,Monsoon,3.218,0.0395
+Uttar Pradesh,2023-06-01,2023-24,2023/6.csv,15146.6200507055,15139.751592,State/UT,Northern Region,2023,6,Jun,2023-06,Monsoon,6.8685,0.0453
+Uttarakhand,2023-06-01,2023-24,2023/6.csv,1483.4478,1479.1378,State/UT,Northern Region,2023,6,Jun,2023-06,Monsoon,4.31,0.2905
+Andhra Pradesh,2023-06-01,2023-24,2023/6.csv,7118.646327,7118.646327,State/UT,Southern Region,2023,6,Jun,2023-06,Monsoon,0.0,0.0
+Karnataka,2023-06-01,2023-24,2023/6.csv,7351.92568509543,7351.92568509543,State/UT,Southern Region,2023,6,Jun,2023-06,Monsoon,0.0,0.0
+Kerala,2023-06-01,2023-24,2023/6.csv,2443.357794335,2443.357794335,State/UT,Southern Region,2023,6,Jun,2023-06,Monsoon,0.0,0.0
+Lakshadweep,2023-06-01,2023-24,2023/6.csv,5.2601,5.2601,State/UT,Southern Region,2023,6,Jun,2023-06,Monsoon,0.0,0.0
+Puducherry,2023-06-01,2023-24,2023/6.csv,310.7218473,310.7218473,State/UT,Southern Region,2023,6,Jun,2023-06,Monsoon,0.0,0.0
+Tamil Nadu,2023-06-01,2023-24,2023/6.csv,10868.27907131,10868.27907131,State/UT,Southern Region,2023,6,Jun,2023-06,Monsoon,0.0,0.0
+Telangana,2023-06-01,2023-24,2023/6.csv,6001.116975,6001.116975,State/UT,Southern Region,2023,6,Jun,2023-06,Monsoon,0.0,0.0
+Chhattisgarh,2023-06-01,2023-24,2023/6.csv,3372.0515344779,3370.8642844779,State/UT,Western Region,2023,6,Jun,2023-06,Monsoon,1.1872,0.0352
+Dadra & Nagar Haveli and Daman & Diu,2023-06-01,2023-24,2023/6.csv,791.7707,791.7707,State/UT,Western Region,2023,6,Jun,2023-06,Monsoon,0.0,0.0
+Goa,2023-06-01,2023-24,2023/6.csv,398.88684,398.88684,State/UT,Western Region,2023,6,Jun,2023-06,Monsoon,0.0,0.0
+Gujarat,2023-06-01,2023-24,2023/6.csv,12392.223539,12392.223539,State/UT,Western Region,2023,6,Jun,2023-06,Monsoon,0.0,0.0
+Madhya Pradesh,2023-06-01,2023-24,2023/6.csv,7442.591970226,7442.591970226,State/UT,Western Region,2023,6,Jun,2023-06,Monsoon,0.0,0.0
+Maharashtra,2023-06-01,2023-24,2023/6.csv,18028.5938,18005.0638,State/UT,Western Region,2023,6,Jun,2023-06,Monsoon,23.53,0.1305
+All India,2023-07-01,2023-24,2023/7.csv,144289.0,144090.0,National,All India,2023,7,Jul,2023-07,Monsoon,199.0,0.1379
+Eastern Region,2023-07-01,2023-24,2023/7.csv,18756.0,18677.0,Region,Eastern Region,2023,7,Jul,2023-07,Monsoon,79.0,0.4212
+North-Eastern Region,2023-07-01,2023-24,2023/7.csv,1971.0,1947.0,Region,North-Eastern Region,2023,7,Jul,2023-07,Monsoon,24.0,1.2177
+Northern Region,2023-07-01,2023-24,2023/7.csv,46869.0,46782.0,Region,Northern Region,2023,7,Jul,2023-07,Monsoon,87.0,0.1856
+Southern Region,2023-07-01,2023-24,2023/7.csv,32218.0,32218.0,Region,Southern Region,2023,7,Jul,2023-07,Monsoon,0.0,0.0
+Western Region,2023-07-01,2023-24,2023/7.csv,44476.0,44466.0,Region,Western Region,2023,7,Jul,2023-07,Monsoon,10.0,0.0225
+Andaman & Nicobar,2023-07-01,2023-24,2023/7.csv,30.0,29.0,State/UT,Eastern Region,2023,7,Jul,2023-07,Monsoon,1.0,3.3333
+Bihar,2023-07-01,2023-24,2023/7.csv,4414.0,4354.0,State/UT,Eastern Region,2023,7,Jul,2023-07,Monsoon,60.0,1.3593
+DVC,2023-07-01,2023-24,2023/7.csv,2348.0,2348.0,State/UT,Eastern Region,2023,7,Jul,2023-07,Monsoon,0.0,0.0
+Jharkhand,2023-07-01,2023-24,2023/7.csv,1282.0,1270.0,State/UT,Eastern Region,2023,7,Jul,2023-07,Monsoon,12.0,0.936
+Odisha,2023-07-01,2023-24,2023/7.csv,3848.0,3848.0,State/UT,Eastern Region,2023,7,Jul,2023-07,Monsoon,0.0,0.0
+Sikkim,2023-07-01,2023-24,2023/7.csv,38.0,38.0,State/UT,Eastern Region,2023,7,Jul,2023-07,Monsoon,0.0,0.0
+West Bengal,2023-07-01,2023-24,2023/7.csv,6820.0,6815.0,State/UT,Eastern Region,2023,7,Jul,2023-07,Monsoon,5.0,0.0733
+Arunachal Pradesh,2023-07-01,2023-24,2023/7.csv,83.0,83.0,State/UT,North-Eastern Region,2023,7,Jul,2023-07,Monsoon,0.0,0.0
+Assam,2023-07-01,2023-24,2023/7.csv,1320.0,1320.0,State/UT,North-Eastern Region,2023,7,Jul,2023-07,Monsoon,0.0,0.0
+Manipur,2023-07-01,2023-24,2023/7.csv,82.0,82.0,State/UT,North-Eastern Region,2023,7,Jul,2023-07,Monsoon,0.0,0.0
+Meghalaya,2023-07-01,2023-24,2023/7.csv,188.0,165.0,State/UT,North-Eastern Region,2023,7,Jul,2023-07,Monsoon,23.0,12.234
+Mizoram,2023-07-01,2023-24,2023/7.csv,56.0,56.0,State/UT,North-Eastern Region,2023,7,Jul,2023-07,Monsoon,0.0,0.0
+Nagaland,2023-07-01,2023-24,2023/7.csv,88.0,88.0,State/UT,North-Eastern Region,2023,7,Jul,2023-07,Monsoon,0.0,0.0
+Tripura,2023-07-01,2023-24,2023/7.csv,152.0,152.0,State/UT,North-Eastern Region,2023,7,Jul,2023-07,Monsoon,0.0,0.0
+Chandigarh,2023-07-01,2023-24,2023/7.csv,189.0,189.0,State/UT,Northern Region,2023,7,Jul,2023-07,Monsoon,0.0,0.0
+Delhi,2023-07-01,2023-24,2023/7.csv,3942.0,3942.0,State/UT,Northern Region,2023,7,Jul,2023-07,Monsoon,0.0,0.0
+Haryana,2023-07-01,2023-24,2023/7.csv,6713.0,6708.0,State/UT,Northern Region,2023,7,Jul,2023-07,Monsoon,5.0,0.0745
+Himachal Pradesh,2023-07-01,2023-24,2023/7.csv,1078.0,1075.0,State/UT,Northern Region,2023,7,Jul,2023-07,Monsoon,3.0,0.2783
+Jammu & Kashmir (incl. Ladakh),2023-07-01,2023-24,2023/7.csv,1539.0,1523.0,State/UT,Northern Region,2023,7,Jul,2023-07,Monsoon,16.0,1.0396
+Punjab,2023-07-01,2023-24,2023/7.csv,8242.0,8242.0,State/UT,Northern Region,2023,7,Jul,2023-07,Monsoon,0.0,0.0
+Rajasthan,2023-07-01,2023-24,2023/7.csv,8367.0,8343.0,State/UT,Northern Region,2023,7,Jul,2023-07,Monsoon,24.0,0.2868
+Uttar Pradesh,2023-07-01,2023-24,2023/7.csv,15330.0,15307.0,State/UT,Northern Region,2023,7,Jul,2023-07,Monsoon,23.0,0.15
+Uttarakhand,2023-07-01,2023-24,2023/7.csv,1357.0,1342.0,State/UT,Northern Region,2023,7,Jul,2023-07,Monsoon,15.0,1.1054
+Andhra Pradesh,2023-07-01,2023-24,2023/7.csv,6345.0,6345.0,State/UT,Southern Region,2023,7,Jul,2023-07,Monsoon,0.0,0.0
+Karnataka,2023-07-01,2023-24,2023/7.csv,6170.0,6170.0,State/UT,Southern Region,2023,7,Jul,2023-07,Monsoon,0.0,0.0
+Kerala,2023-07-01,2023-24,2023/7.csv,2306.0,2306.0,State/UT,Southern Region,2023,7,Jul,2023-07,Monsoon,0.0,0.0
+Lakshadweep,2023-07-01,2023-24,2023/7.csv,5.0,5.0,State/UT,Southern Region,2023,7,Jul,2023-07,Monsoon,0.0,0.0
+Puducherry,2023-07-01,2023-24,2023/7.csv,303.0,303.0,State/UT,Southern Region,2023,7,Jul,2023-07,Monsoon,0.0,0.0
+Tamil Nadu,2023-07-01,2023-24,2023/7.csv,10699.0,10699.0,State/UT,Southern Region,2023,7,Jul,2023-07,Monsoon,0.0,0.0
+Telangana,2023-07-01,2023-24,2023/7.csv,6390.0,6390.0,State/UT,Southern Region,2023,7,Jul,2023-07,Monsoon,0.0,0.0
+Chhattisgarh,2023-07-01,2023-24,2023/7.csv,3360.0,3355.0,State/UT,Western Region,2023,7,Jul,2023-07,Monsoon,5.0,0.1488
+Dadra & Nagar Haveli and Daman & Diu,2023-07-01,2023-24,2023/7.csv,792.0,792.0,State/UT,Western Region,2023,7,Jul,2023-07,Monsoon,0.0,0.0
+Goa,2023-07-01,2023-24,2023/7.csv,392.0,392.0,State/UT,Western Region,2023,7,Jul,2023-07,Monsoon,0.0,0.0
+Gujarat,2023-07-01,2023-24,2023/7.csv,11889.0,11889.0,State/UT,Western Region,2023,7,Jul,2023-07,Monsoon,0.0,0.0
+Madhya Pradesh,2023-07-01,2023-24,2023/7.csv,10980.0,10980.0,State/UT,Western Region,2023,7,Jul,2023-07,Monsoon,0.0,0.0
+Maharashtra,2023-07-01,2023-24,2023/7.csv,16399.0,16395.0,State/UT,Western Region,2023,7,Jul,2023-07,Monsoon,4.0,0.0244
+All India,2023-08-01,2023-24,2023/8.csv,152176.0,151324.0,National,All India,2023,8,Aug,2023-08,Monsoon,852.0,0.5599
+Eastern Region,2023-08-01,2023-24,2023/8.csv,18267.0,18143.0,Region,Eastern Region,2023,8,Aug,2023-08,Monsoon,124.0,0.6788
+North-Eastern Region,2023-08-01,2023-24,2023/8.csv,2002.0,1955.0,Region,North-Eastern Region,2023,8,Aug,2023-08,Monsoon,47.0,2.3477
+Northern Region,2023-08-01,2023-24,2023/8.csv,51939.0,51499.0,Region,Northern Region,2023,8,Aug,2023-08,Monsoon,440.0,0.8471
+Southern Region,2023-08-01,2023-24,2023/8.csv,36807.0,36694.0,Region,Southern Region,2023,8,Aug,2023-08,Monsoon,113.0,0.307
+Western Region,2023-08-01,2023-24,2023/8.csv,43161.0,43033.0,Region,Western Region,2023,8,Aug,2023-08,Monsoon,128.0,0.2966
+Andaman & Nicobar,2023-08-01,2023-24,2023/8.csv,33.0,31.0,State/UT,Eastern Region,2023,8,Aug,2023-08,Monsoon,2.0,6.0606
+Bihar,2023-08-01,2023-24,2023/8.csv,4298.0,4237.0,State/UT,Eastern Region,2023,8,Aug,2023-08,Monsoon,61.0,1.4193
+DVC,2023-08-01,2023-24,2023/8.csv,2309.0,2308.0,State/UT,Eastern Region,2023,8,Aug,2023-08,Monsoon,1.0,0.0433
+Jharkhand,2023-08-01,2023-24,2023/8.csv,1305.0,1252.0,State/UT,Eastern Region,2023,8,Aug,2023-08,Monsoon,53.0,4.0613
+Odisha,2023-08-01,2023-24,2023/8.csv,3705.0,3703.0,State/UT,Eastern Region,2023,8,Aug,2023-08,Monsoon,2.0,0.054
+Sikkim,2023-08-01,2023-24,2023/8.csv,35.0,35.0,State/UT,Eastern Region,2023,8,Aug,2023-08,Monsoon,0.0,0.0
+West Bengal,2023-08-01,2023-24,2023/8.csv,6612.0,6604.0,State/UT,Eastern Region,2023,8,Aug,2023-08,Monsoon,8.0,0.121
+Arunachal Pradesh,2023-08-01,2023-24,2023/8.csv,83.0,83.0,State/UT,North-Eastern Region,2023,8,Aug,2023-08,Monsoon,0.0,0.0
+Assam,2023-08-01,2023-24,2023/8.csv,1345.0,1313.0,State/UT,North-Eastern Region,2023,8,Aug,2023-08,Monsoon,32.0,2.3792
+Manipur,2023-08-01,2023-24,2023/8.csv,81.0,81.0,State/UT,North-Eastern Region,2023,8,Aug,2023-08,Monsoon,0.0,0.0
+Meghalaya,2023-08-01,2023-24,2023/8.csv,182.0,167.0,State/UT,North-Eastern Region,2023,8,Aug,2023-08,Monsoon,15.0,8.2418
+Mizoram,2023-08-01,2023-24,2023/8.csv,53.0,53.0,State/UT,North-Eastern Region,2023,8,Aug,2023-08,Monsoon,0.0,0.0
+Nagaland,2023-08-01,2023-24,2023/8.csv,89.0,89.0,State/UT,North-Eastern Region,2023,8,Aug,2023-08,Monsoon,0.0,0.0
+Tripura,2023-08-01,2023-24,2023/8.csv,168.0,168.0,State/UT,North-Eastern Region,2023,8,Aug,2023-08,Monsoon,0.0,0.0
+Chandigarh,2023-08-01,2023-24,2023/8.csv,213.0,213.0,State/UT,Northern Region,2023,8,Aug,2023-08,Monsoon,0.0,0.0
+Delhi,2023-08-01,2023-24,2023/8.csv,4104.0,4103.0,State/UT,Northern Region,2023,8,Aug,2023-08,Monsoon,1.0,0.0244
+Haryana,2023-08-01,2023-24,2023/8.csv,7658.0,7569.0,State/UT,Northern Region,2023,8,Aug,2023-08,Monsoon,89.0,1.1622
+Himachal Pradesh,2023-08-01,2023-24,2023/8.csv,1149.0,1146.0,State/UT,Northern Region,2023,8,Aug,2023-08,Monsoon,3.0,0.2611
+Jammu & Kashmir (incl. Ladakh),2023-08-01,2023-24,2023/8.csv,1606.0,1585.0,State/UT,Northern Region,2023,8,Aug,2023-08,Monsoon,21.0,1.3076
+Punjab,2023-08-01,2023-24,2023/8.csv,9560.0,9560.0,State/UT,Northern Region,2023,8,Aug,2023-08,Monsoon,0.0,0.0
+Rajasthan,2023-08-01,2023-24,2023/8.csv,10349.0,10154.0,State/UT,Northern Region,2023,8,Aug,2023-08,Monsoon,195.0,1.8842
+Uttar Pradesh,2023-08-01,2023-24,2023/8.csv,15781.0,15669.0,State/UT,Northern Region,2023,8,Aug,2023-08,Monsoon,112.0,0.7097
+Uttarakhand,2023-08-01,2023-24,2023/8.csv,1404.0,1385.0,State/UT,Northern Region,2023,8,Aug,2023-08,Monsoon,19.0,1.3533
+Andhra Pradesh,2023-08-01,2023-24,2023/8.csv,7200.0,7161.0,State/UT,Southern Region,2023,8,Aug,2023-08,Monsoon,39.0,0.5417
+Karnataka,2023-08-01,2023-24,2023/8.csv,7909.0,7839.0,State/UT,Southern Region,2023,8,Aug,2023-08,Monsoon,70.0,0.8851
+Kerala,2023-08-01,2023-24,2023/8.csv,2591.0,2590.0,State/UT,Southern Region,2023,8,Aug,2023-08,Monsoon,1.0,0.0386
+Lakshadweep,2023-08-01,2023-24,2023/8.csv,5.0,5.0,State/UT,Southern Region,2023,8,Aug,2023-08,Monsoon,0.0,0.0
+Puducherry,2023-08-01,2023-24,2023/8.csv,310.0,310.0,State/UT,Southern Region,2023,8,Aug,2023-08,Monsoon,0.0,0.0
+Tamil Nadu,2023-08-01,2023-24,2023/8.csv,11104.0,11103.0,State/UT,Southern Region,2023,8,Aug,2023-08,Monsoon,1.0,0.009
+Telangana,2023-08-01,2023-24,2023/8.csv,7689.0,7688.0,State/UT,Southern Region,2023,8,Aug,2023-08,Monsoon,1.0,0.013
+Chhattisgarh,2023-08-01,2023-24,2023/8.csv,3535.0,3515.0,State/UT,Western Region,2023,8,Aug,2023-08,Monsoon,20.0,0.5658
+Dadra & Nagar Haveli and Daman & Diu,2023-08-01,2023-24,2023/8.csv,792.0,792.0,State/UT,Western Region,2023,8,Aug,2023-08,Monsoon,0.0,0.0
+Goa,2023-08-01,2023-24,2023/8.csv,418.0,418.0,State/UT,Western Region,2023,8,Aug,2023-08,Monsoon,0.0,0.0
+Gujarat,2023-08-01,2023-24,2023/8.csv,12556.0,12554.0,State/UT,Western Region,2023,8,Aug,2023-08,Monsoon,2.0,0.0159
+Madhya Pradesh,2023-08-01,2023-24,2023/8.csv,8269.0,8269.0,State/UT,Western Region,2023,8,Aug,2023-08,Monsoon,0.0,0.0
+Maharashtra,2023-08-01,2023-24,2023/8.csv,16972.0,16865.0,State/UT,Western Region,2023,8,Aug,2023-08,Monsoon,107.0,0.6305
+All India,2023-09-01,2023-24,2023/9.csv,141827.0,141299.0,National,All India,2023,9,Sep,2023-09,Monsoon,528.0,0.3723
+Eastern Region,2023-09-01,2023-24,2023/9.csv,17914.0,17770.0,Region,Eastern Region,2023,9,Sep,2023-09,Monsoon,144.0,0.8038
+North-Eastern Region,2023-09-01,2023-24,2023/9.csv,2010.0,1968.0,Region,North-Eastern Region,2023,9,Sep,2023-09,Monsoon,42.0,2.0896
+Northern Region,2023-09-01,2023-24,2023/9.csv,47002.0,46759.0,Region,Northern Region,2023,9,Sep,2023-09,Monsoon,243.0,0.517
+Southern Region,2023-09-01,2023-24,2023/9.csv,33197.0,33190.0,Region,Southern Region,2023,9,Sep,2023-09,Monsoon,7.0,0.0211
+Western Region,2023-09-01,2023-24,2023/9.csv,41703.0,41611.0,Region,Western Region,2023,9,Sep,2023-09,Monsoon,92.0,0.2206
+Andaman & Nicobar,2023-09-01,2023-24,2023/9.csv,29.0,28.0,State/UT,Eastern Region,2023,9,Sep,2023-09,Monsoon,1.0,3.4483
+Bihar,2023-09-01,2023-24,2023/9.csv,4262.0,4167.0,State/UT,Eastern Region,2023,9,Sep,2023-09,Monsoon,95.0,2.229
+DVC,2023-09-01,2023-24,2023/9.csv,2294.0,2293.0,State/UT,Eastern Region,2023,9,Sep,2023-09,Monsoon,1.0,0.0436
+Jharkhand,2023-09-01,2023-24,2023/9.csv,1232.0,1190.0,State/UT,Eastern Region,2023,9,Sep,2023-09,Monsoon,42.0,3.4091
+Odisha,2023-09-01,2023-24,2023/9.csv,3635.0,3634.0,State/UT,Eastern Region,2023,9,Sep,2023-09,Monsoon,1.0,0.0275
+Sikkim,2023-09-01,2023-24,2023/9.csv,38.0,38.0,State/UT,Eastern Region,2023,9,Sep,2023-09,Monsoon,0.0,0.0
+West Bengal,2023-09-01,2023-24,2023/9.csv,6453.0,6446.0,State/UT,Eastern Region,2023,9,Sep,2023-09,Monsoon,7.0,0.1085
+Arunachal Pradesh,2023-09-01,2023-24,2023/9.csv,89.0,89.0,State/UT,North-Eastern Region,2023,9,Sep,2023-09,Monsoon,0.0,0.0
+Assam,2023-09-01,2023-24,2023/9.csv,1368.0,1333.0,State/UT,North-Eastern Region,2023,9,Sep,2023-09,Monsoon,35.0,2.5585
+Manipur,2023-09-01,2023-24,2023/9.csv,79.0,79.0,State/UT,North-Eastern Region,2023,9,Sep,2023-09,Monsoon,0.0,0.0
+Meghalaya,2023-09-01,2023-24,2023/9.csv,165.0,157.0,State/UT,North-Eastern Region,2023,9,Sep,2023-09,Monsoon,8.0,4.8485
+Mizoram,2023-09-01,2023-24,2023/9.csv,49.0,49.0,State/UT,North-Eastern Region,2023,9,Sep,2023-09,Monsoon,0.0,0.0
+Nagaland,2023-09-01,2023-24,2023/9.csv,86.0,86.0,State/UT,North-Eastern Region,2023,9,Sep,2023-09,Monsoon,0.0,0.0
+Tripura,2023-09-01,2023-24,2023/9.csv,173.0,173.0,State/UT,North-Eastern Region,2023,9,Sep,2023-09,Monsoon,0.0,0.0
+Chandigarh,2023-09-01,2023-24,2023/9.csv,194.0,194.0,State/UT,Northern Region,2023,9,Sep,2023-09,Monsoon,0.0,0.0
+Delhi,2023-09-01,2023-24,2023/9.csv,3743.0,3743.0,State/UT,Northern Region,2023,9,Sep,2023-09,Monsoon,0.0,0.0
+Haryana,2023-09-01,2023-24,2023/9.csv,6808.0,6752.0,State/UT,Northern Region,2023,9,Sep,2023-09,Monsoon,56.0,0.8226
+Himachal Pradesh,2023-09-01,2023-24,2023/9.csv,1158.0,1156.0,State/UT,Northern Region,2023,9,Sep,2023-09,Monsoon,2.0,0.1727
+Jammu & Kashmir (incl. Ladakh),2023-09-01,2023-24,2023/9.csv,1521.0,1476.0,State/UT,Northern Region,2023,9,Sep,2023-09,Monsoon,45.0,2.9586
+Punjab,2023-09-01,2023-24,2023/9.csv,8006.0,8006.0,State/UT,Northern Region,2023,9,Sep,2023-09,Monsoon,0.0,0.0
+Rajasthan,2023-09-01,2023-24,2023/9.csv,9398.0,9283.0,State/UT,Northern Region,2023,9,Sep,2023-09,Monsoon,115.0,1.2237
+Uttar Pradesh,2023-09-01,2023-24,2023/9.csv,14669.0,14656.0,State/UT,Northern Region,2023,9,Sep,2023-09,Monsoon,13.0,0.0886
+Uttarakhand,2023-09-01,2023-24,2023/9.csv,1392.0,1381.0,State/UT,Northern Region,2023,9,Sep,2023-09,Monsoon,11.0,0.7902
+Andhra Pradesh,2023-09-01,2023-24,2023/9.csv,6559.0,6559.0,State/UT,Southern Region,2023,9,Sep,2023-09,Monsoon,0.0,0.0
+Karnataka,2023-09-01,2023-24,2023/9.csv,7008.0,7002.0,State/UT,Southern Region,2023,9,Sep,2023-09,Monsoon,6.0,0.0856
+Kerala,2023-09-01,2023-24,2023/9.csv,2363.0,2363.0,State/UT,Southern Region,2023,9,Sep,2023-09,Monsoon,0.0,0.0
+Lakshadweep,2023-09-01,2023-24,2023/9.csv,5.0,5.0,State/UT,Southern Region,2023,9,Sep,2023-09,Monsoon,0.0,0.0
+Puducherry,2023-09-01,2023-24,2023/9.csv,291.0,291.0,State/UT,Southern Region,2023,9,Sep,2023-09,Monsoon,0.0,0.0
+Tamil Nadu,2023-09-01,2023-24,2023/9.csv,10245.0,10245.0,State/UT,Southern Region,2023,9,Sep,2023-09,Monsoon,0.0,0.0
+Telangana,2023-09-01,2023-24,2023/9.csv,6725.0,6725.0,State/UT,Southern Region,2023,9,Sep,2023-09,Monsoon,0.0,0.0
+Chhattisgarh,2023-09-01,2023-24,2023/9.csv,3408.0,3397.0,State/UT,Western Region,2023,9,Sep,2023-09,Monsoon,11.0,0.3228
+Dadra & Nagar Haveli and Daman & Diu,2023-09-01,2023-24,2023/9.csv,792.0,792.0,State/UT,Western Region,2023,9,Sep,2023-09,Monsoon,0.0,0.0
+Goa,2023-09-01,2023-24,2023/9.csv,412.0,412.0,State/UT,Western Region,2023,9,Sep,2023-09,Monsoon,0.0,0.0
+Gujarat,2023-09-01,2023-24,2023/9.csv,12931.0,12907.0,State/UT,Western Region,2023,9,Sep,2023-09,Monsoon,24.0,0.1856
+Madhya Pradesh,2023-09-01,2023-24,2023/9.csv,7699.0,7664.0,State/UT,Western Region,2023,9,Sep,2023-09,Monsoon,35.0,0.4546
+Maharashtra,2023-09-01,2023-24,2023/9.csv,15841.0,15819.0,State/UT,Western Region,2023,9,Sep,2023-09,Monsoon,22.0,0.1389
+All India,2023-10-01,2023-24,2023/10.csv,139832.0,139441.0,National,All India,2023,10,Oct,2023-10,Post-Monsoon,391.0,0.2796
+Eastern Region,2023-10-01,2023-24,2023/10.csv,16567.0,16425.0,Region,Eastern Region,2023,10,Oct,2023-10,Post-Monsoon,142.0,0.8571
+North-Eastern Region,2023-10-01,2023-24,2023/10.csv,1748.0,1739.0,Region,North-Eastern Region,2023,10,Oct,2023-10,Post-Monsoon,9.0,0.5149
+Northern Region,2023-10-01,2023-24,2023/10.csv,39056.0,38910.0,Region,Northern Region,2023,10,Oct,2023-10,Post-Monsoon,146.0,0.3738
+Southern Region,2023-10-01,2023-24,2023/10.csv,36722.0,36642.0,Region,Southern Region,2023,10,Oct,2023-10,Post-Monsoon,80.0,0.2179
+Western Region,2023-10-01,2023-24,2023/10.csv,45740.0,45725.0,Region,Western Region,2023,10,Oct,2023-10,Post-Monsoon,15.0,0.0328
+Andaman & Nicobar,2023-10-01,2023-24,2023/10.csv,32.0,31.0,State/UT,Eastern Region,2023,10,Oct,2023-10,Post-Monsoon,1.0,3.125
+Bihar,2023-10-01,2023-24,2023/10.csv,3466.0,3383.0,State/UT,Eastern Region,2023,10,Oct,2023-10,Post-Monsoon,83.0,2.3947
+DVC,2023-10-01,2023-24,2023/10.csv,2198.0,2197.0,State/UT,Eastern Region,2023,10,Oct,2023-10,Post-Monsoon,1.0,0.0455
+Jharkhand,2023-10-01,2023-24,2023/10.csv,1196.0,1156.0,State/UT,Eastern Region,2023,10,Oct,2023-10,Post-Monsoon,40.0,3.3445
+Odisha,2023-10-01,2023-24,2023/10.csv,3693.0,3683.0,State/UT,Eastern Region,2023,10,Oct,2023-10,Post-Monsoon,10.0,0.2708
+Sikkim,2023-10-01,2023-24,2023/10.csv,31.0,31.0,State/UT,Eastern Region,2023,10,Oct,2023-10,Post-Monsoon,0.0,0.0
+West Bengal,2023-10-01,2023-24,2023/10.csv,5980.0,5973.0,State/UT,Eastern Region,2023,10,Oct,2023-10,Post-Monsoon,7.0,0.1171
+Arunachal Pradesh,2023-10-01,2023-24,2023/10.csv,92.0,92.0,State/UT,North-Eastern Region,2023,10,Oct,2023-10,Post-Monsoon,0.0,0.0
+Assam,2023-10-01,2023-24,2023/10.csv,1097.0,1093.0,State/UT,North-Eastern Region,2023,10,Oct,2023-10,Post-Monsoon,4.0,0.3646
+Manipur,2023-10-01,2023-24,2023/10.csv,82.0,82.0,State/UT,North-Eastern Region,2023,10,Oct,2023-10,Post-Monsoon,0.0,0.0
+Meghalaya,2023-10-01,2023-24,2023/10.csv,180.0,176.0,State/UT,North-Eastern Region,2023,10,Oct,2023-10,Post-Monsoon,4.0,2.2222
+Mizoram,2023-10-01,2023-24,2023/10.csv,53.0,53.0,State/UT,North-Eastern Region,2023,10,Oct,2023-10,Post-Monsoon,0.0,0.0
+Nagaland,2023-10-01,2023-24,2023/10.csv,82.0,82.0,State/UT,North-Eastern Region,2023,10,Oct,2023-10,Post-Monsoon,0.0,0.0
+Tripura,2023-10-01,2023-24,2023/10.csv,161.0,161.0,State/UT,North-Eastern Region,2023,10,Oct,2023-10,Post-Monsoon,0.0,0.0
+Chandigarh,2023-10-01,2023-24,2023/10.csv,127.0,127.0,State/UT,Northern Region,2023,10,Oct,2023-10,Post-Monsoon,0.0,0.0
+Delhi,2023-10-01,2023-24,2023/10.csv,2860.0,2859.0,State/UT,Northern Region,2023,10,Oct,2023-10,Post-Monsoon,1.0,0.035
+Haryana,2023-10-01,2023-24,2023/10.csv,5356.0,5324.0,State/UT,Northern Region,2023,10,Oct,2023-10,Post-Monsoon,32.0,0.5975
+Himachal Pradesh,2023-10-01,2023-24,2023/10.csv,1156.0,1152.0,State/UT,Northern Region,2023,10,Oct,2023-10,Post-Monsoon,4.0,0.346
+Jammu & Kashmir (incl. Ladakh),2023-10-01,2023-24,2023/10.csv,1540.0,1504.0,State/UT,Northern Region,2023,10,Oct,2023-10,Post-Monsoon,36.0,2.3377
+Punjab,2023-10-01,2023-24,2023/10.csv,5259.0,5259.0,State/UT,Northern Region,2023,10,Oct,2023-10,Post-Monsoon,0.0,0.0
+Rajasthan,2023-10-01,2023-24,2023/10.csv,9166.0,9110.0,State/UT,Northern Region,2023,10,Oct,2023-10,Post-Monsoon,56.0,0.611
+Uttar Pradesh,2023-10-01,2023-24,2023/10.csv,12240.0,12231.0,State/UT,Northern Region,2023,10,Oct,2023-10,Post-Monsoon,9.0,0.0735
+Uttarakhand,2023-10-01,2023-24,2023/10.csv,1239.0,1230.0,State/UT,Northern Region,2023,10,Oct,2023-10,Post-Monsoon,9.0,0.7264
+Andhra Pradesh,2023-10-01,2023-24,2023/10.csv,7284.0,7281.0,State/UT,Southern Region,2023,10,Oct,2023-10,Post-Monsoon,3.0,0.0412
+Karnataka,2023-10-01,2023-24,2023/10.csv,7777.0,7706.0,State/UT,Southern Region,2023,10,Oct,2023-10,Post-Monsoon,71.0,0.9129
+Kerala,2023-10-01,2023-24,2023/10.csv,2471.0,2470.0,State/UT,Southern Region,2023,10,Oct,2023-10,Post-Monsoon,1.0,0.0405
+Lakshadweep,2023-10-01,2023-24,2023/10.csv,5.0,5.0,State/UT,Southern Region,2023,10,Oct,2023-10,Post-Monsoon,0.0,0.0
+Puducherry,2023-10-01,2023-24,2023/10.csv,305.0,305.0,State/UT,Southern Region,2023,10,Oct,2023-10,Post-Monsoon,0.0,0.0
+Tamil Nadu,2023-10-01,2023-24,2023/10.csv,10712.0,10709.0,State/UT,Southern Region,2023,10,Oct,2023-10,Post-Monsoon,3.0,0.028
+Telangana,2023-10-01,2023-24,2023/10.csv,8168.0,8166.0,State/UT,Southern Region,2023,10,Oct,2023-10,Post-Monsoon,2.0,0.0245
+Chhattisgarh,2023-10-01,2023-24,2023/10.csv,3364.0,3355.0,State/UT,Western Region,2023,10,Oct,2023-10,Post-Monsoon,9.0,0.2675
+Dadra & Nagar Haveli and Daman & Diu,2023-10-01,2023-24,2023/10.csv,897.0,897.0,State/UT,Western Region,2023,10,Oct,2023-10,Post-Monsoon,0.0,0.0
+Goa,2023-10-01,2023-24,2023/10.csv,374.0,374.0,State/UT,Western Region,2023,10,Oct,2023-10,Post-Monsoon,0.0,0.0
+Gujarat,2023-10-01,2023-24,2023/10.csv,13094.0,13094.0,State/UT,Western Region,2023,10,Oct,2023-10,Post-Monsoon,0.0,0.0
+Madhya Pradesh,2023-10-01,2023-24,2023/10.csv,9011.0,9011.0,State/UT,Western Region,2023,10,Oct,2023-10,Post-Monsoon,0.0,0.0
+Maharashtra,2023-10-01,2023-24,2023/10.csv,18056.0,18051.0,State/UT,Western Region,2023,10,Oct,2023-10,Post-Monsoon,5.0,0.0277
+All India,2023-11-01,2023-24,2023/11.csv,119421.0,119308.0,National,All India,2023,11,Nov,2023-11,Post-Monsoon,113.0,0.0946
+Eastern Region,2023-11-01,2023-24,2023/11.csv,13340.0,13289.0,Region,Eastern Region,2023,11,Nov,2023-11,Post-Monsoon,51.0,0.3823
+North-Eastern Region,2023-11-01,2023-24,2023/11.csv,1451.0,1450.0,Region,North-Eastern Region,2023,11,Nov,2023-11,Post-Monsoon,1.0,0.0689
+Northern Region,2023-11-01,2023-24,2023/11.csv,32145.0,32084.0,Region,Northern Region,2023,11,Nov,2023-11,Post-Monsoon,61.0,0.1898
+Southern Region,2023-11-01,2023-24,2023/11.csv,31007.0,31006.0,Region,Southern Region,2023,11,Nov,2023-11,Post-Monsoon,1.0,0.0032
+Western Region,2023-11-01,2023-24,2023/11.csv,41478.0,41478.0,Region,Western Region,2023,11,Nov,2023-11,Post-Monsoon,0.0,0.0
+Andaman & Nicobar,2023-11-01,2023-24,2023/11.csv,33.0,31.0,State/UT,Eastern Region,2023,11,Nov,2023-11,Post-Monsoon,2.0,6.0606
+Bihar,2023-11-01,2023-24,2023/11.csv,2549.0,2538.0,State/UT,Eastern Region,2023,11,Nov,2023-11,Post-Monsoon,11.0,0.4315
+DVC,2023-11-01,2023-24,2023/11.csv,1888.0,1888.0,State/UT,Eastern Region,2023,11,Nov,2023-11,Post-Monsoon,0.0,0.0
+Jharkhand,2023-11-01,2023-24,2023/11.csv,1089.0,1061.0,State/UT,Eastern Region,2023,11,Nov,2023-11,Post-Monsoon,28.0,2.5712
+Odisha,2023-11-01,2023-24,2023/11.csv,3019.0,3014.0,State/UT,Eastern Region,2023,11,Nov,2023-11,Post-Monsoon,5.0,0.1656
+Sikkim,2023-11-01,2023-24,2023/11.csv,41.0,40.0,State/UT,Eastern Region,2023,11,Nov,2023-11,Post-Monsoon,1.0,2.439
+West Bengal,2023-11-01,2023-24,2023/11.csv,4753.0,4747.0,State/UT,Eastern Region,2023,11,Nov,2023-11,Post-Monsoon,6.0,0.1262
+Arunachal Pradesh,2023-11-01,2023-24,2023/11.csv,82.0,82.0,State/UT,North-Eastern Region,2023,11,Nov,2023-11,Post-Monsoon,0.0,0.0
+Assam,2023-11-01,2023-24,2023/11.csv,851.0,851.0,State/UT,North-Eastern Region,2023,11,Nov,2023-11,Post-Monsoon,0.0,0.0
+Manipur,2023-11-01,2023-24,2023/11.csv,80.0,80.0,State/UT,North-Eastern Region,2023,11,Nov,2023-11,Post-Monsoon,0.0,0.0
+Meghalaya,2023-11-01,2023-24,2023/11.csv,186.0,186.0,State/UT,North-Eastern Region,2023,11,Nov,2023-11,Post-Monsoon,0.0,0.0
+Mizoram,2023-11-01,2023-24,2023/11.csv,58.0,58.0,State/UT,North-Eastern Region,2023,11,Nov,2023-11,Post-Monsoon,0.0,0.0
+Nagaland,2023-11-01,2023-24,2023/11.csv,69.0,69.0,State/UT,North-Eastern Region,2023,11,Nov,2023-11,Post-Monsoon,0.0,0.0
+Tripura,2023-11-01,2023-24,2023/11.csv,123.0,123.0,State/UT,North-Eastern Region,2023,11,Nov,2023-11,Post-Monsoon,0.0,0.0
+Chandigarh,2023-11-01,2023-24,2023/11.csv,102.0,102.0,State/UT,Northern Region,2023,11,Nov,2023-11,Post-Monsoon,0.0,0.0
+Delhi,2023-11-01,2023-24,2023/11.csv,2117.0,2117.0,State/UT,Northern Region,2023,11,Nov,2023-11,Post-Monsoon,0.0,0.0
+Haryana,2023-11-01,2023-24,2023/11.csv,3915.0,3915.0,State/UT,Northern Region,2023,11,Nov,2023-11,Post-Monsoon,0.0,0.0
+Himachal Pradesh,2023-11-01,2023-24,2023/11.csv,989.0,986.0,State/UT,Northern Region,2023,11,Nov,2023-11,Post-Monsoon,3.0,0.3033
+Jammu & Kashmir (incl. Ladakh),2023-11-01,2023-24,2023/11.csv,1586.0,1568.0,State/UT,Northern Region,2023,11,Nov,2023-11,Post-Monsoon,18.0,1.1349
+Punjab,2023-11-01,2023-24,2023/11.csv,3842.0,3842.0,State/UT,Northern Region,2023,11,Nov,2023-11,Post-Monsoon,0.0,0.0
+Rajasthan,2023-11-01,2023-24,2023/11.csv,8760.0,8759.0,State/UT,Northern Region,2023,11,Nov,2023-11,Post-Monsoon,1.0,0.0114
+Uttar Pradesh,2023-11-01,2023-24,2023/11.csv,9616.0,9580.0,State/UT,Northern Region,2023,11,Nov,2023-11,Post-Monsoon,36.0,0.3744
+Uttarakhand,2023-11-01,2023-24,2023/11.csv,1102.0,1099.0,State/UT,Northern Region,2023,11,Nov,2023-11,Post-Monsoon,3.0,0.2722
+Andhra Pradesh,2023-11-01,2023-24,2023/11.csv,6314.0,6314.0,State/UT,Southern Region,2023,11,Nov,2023-11,Post-Monsoon,0.0,0.0
+Karnataka,2023-11-01,2023-24,2023/11.csv,7037.0,7037.0,State/UT,Southern Region,2023,11,Nov,2023-11,Post-Monsoon,0.0,0.0
+Kerala,2023-11-01,2023-24,2023/11.csv,2421.0,2420.0,State/UT,Southern Region,2023,11,Nov,2023-11,Post-Monsoon,1.0,0.0413
+Lakshadweep,2023-11-01,2023-24,2023/11.csv,5.0,5.0,State/UT,Southern Region,2023,11,Nov,2023-11,Post-Monsoon,0.0,0.0
+Puducherry,2023-11-01,2023-24,2023/11.csv,255.0,255.0,State/UT,Southern Region,2023,11,Nov,2023-11,Post-Monsoon,0.0,0.0
+Tamil Nadu,2023-11-01,2023-24,2023/11.csv,8829.0,8829.0,State/UT,Southern Region,2023,11,Nov,2023-11,Post-Monsoon,0.0,0.0
+Telangana,2023-11-01,2023-24,2023/11.csv,6147.0,6147.0,State/UT,Southern Region,2023,11,Nov,2023-11,Post-Monsoon,0.0,0.0
+Chhattisgarh,2023-11-01,2023-24,2023/11.csv,2709.0,2709.0,State/UT,Western Region,2023,11,Nov,2023-11,Post-Monsoon,0.0,0.0
+Dadra & Nagar Haveli and Daman & Diu,2023-11-01,2023-24,2023/11.csv,800.0,800.0,State/UT,Western Region,2023,11,Nov,2023-11,Post-Monsoon,0.0,0.0
+Goa,2023-11-01,2023-24,2023/11.csv,421.0,421.0,State/UT,Western Region,2023,11,Nov,2023-11,Post-Monsoon,0.0,0.0
+Gujarat,2023-11-01,2023-24,2023/11.csv,10857.0,10857.0,State/UT,Western Region,2023,11,Nov,2023-11,Post-Monsoon,0.0,0.0
+Madhya Pradesh,2023-11-01,2023-24,2023/11.csv,9007.0,9007.0,State/UT,Western Region,2023,11,Nov,2023-11,Post-Monsoon,0.0,0.0
+Maharashtra,2023-11-01,2023-24,2023/11.csv,16754.0,16754.0,State/UT,Western Region,2023,11,Nov,2023-11,Post-Monsoon,0.0,0.0
+All India,2023-12-01,2023-24,2023/12.csv,123536.0,123403.0,National,All India,2023,12,Dec,2023-12,Winter,133.0,0.1077
+Eastern Region,2023-12-01,2023-24,2023/12.csv,13294.0,13197.0,Region,Eastern Region,2023,12,Dec,2023-12,Winter,97.0,0.7297
+North-Eastern Region,2023-12-01,2023-24,2023/12.csv,1461.0,1457.0,Region,North-Eastern Region,2023,12,Dec,2023-12,Winter,4.0,0.2738
+Northern Region,2023-12-01,2023-24,2023/12.csv,34651.0,34627.0,Region,Northern Region,2023,12,Dec,2023-12,Winter,24.0,0.0693
+Southern Region,2023-12-01,2023-24,2023/12.csv,32128.0,32122.0,Region,Southern Region,2023,12,Dec,2023-12,Winter,6.0,0.0187
+Western Region,2023-12-01,2023-24,2023/12.csv,42001.0,42000.0,Region,Western Region,2023,12,Dec,2023-12,Winter,1.0,0.0024
+Andaman & Nicobar,2023-12-01,2023-24,2023/12.csv,32.0,31.0,State/UT,Eastern Region,2023,12,Dec,2023-12,Winter,1.0,3.125
+Bihar,2023-12-01,2023-24,2023/12.csv,2613.0,2596.0,State/UT,Eastern Region,2023,12,Dec,2023-12,Winter,17.0,0.6506
+DVC,2023-12-01,2023-24,2023/12.csv,2191.0,2190.0,State/UT,Eastern Region,2023,12,Dec,2023-12,Winter,1.0,0.0456
+Jharkhand,2023-12-01,2023-24,2023/12.csv,1379.0,1305.0,State/UT,Eastern Region,2023,12,Dec,2023-12,Winter,74.0,5.3662
+Odisha,2023-12-01,2023-24,2023/12.csv,2574.0,2572.0,State/UT,Eastern Region,2023,12,Dec,2023-12,Winter,2.0,0.0777
+Sikkim,2023-12-01,2023-24,2023/12.csv,54.0,54.0,State/UT,Eastern Region,2023,12,Dec,2023-12,Winter,0.0,0.0
+West Bengal,2023-12-01,2023-24,2023/12.csv,4483.0,4479.0,State/UT,Eastern Region,2023,12,Dec,2023-12,Winter,4.0,0.0892
+Arunachal Pradesh,2023-12-01,2023-24,2023/12.csv,94.0,94.0,State/UT,North-Eastern Region,2023,12,Dec,2023-12,Winter,0.0,0.0
+Assam,2023-12-01,2023-24,2023/12.csv,818.0,818.0,State/UT,North-Eastern Region,2023,12,Dec,2023-12,Winter,0.0,0.0
+Manipur,2023-12-01,2023-24,2023/12.csv,98.0,96.0,State/UT,North-Eastern Region,2023,12,Dec,2023-12,Winter,2.0,2.0408
+Meghalaya,2023-12-01,2023-24,2023/12.csv,199.0,197.0,State/UT,North-Eastern Region,2023,12,Dec,2023-12,Winter,2.0,1.005
+Mizoram,2023-12-01,2023-24,2023/12.csv,62.0,62.0,State/UT,North-Eastern Region,2023,12,Dec,2023-12,Winter,0.0,0.0
+Nagaland,2023-12-01,2023-24,2023/12.csv,74.0,74.0,State/UT,North-Eastern Region,2023,12,Dec,2023-12,Winter,0.0,0.0
+Tripura,2023-12-01,2023-24,2023/12.csv,116.0,116.0,State/UT,North-Eastern Region,2023,12,Dec,2023-12,Winter,0.0,0.0
+Chandigarh,2023-12-01,2023-24,2023/12.csv,117.0,117.0,State/UT,Northern Region,2023,12,Dec,2023-12,Winter,0.0,0.0
+Delhi,2023-12-01,2023-24,2023/12.csv,2229.0,2229.0,State/UT,Northern Region,2023,12,Dec,2023-12,Winter,0.0,0.0
+Haryana,2023-12-01,2023-24,2023/12.csv,4489.0,4489.0,State/UT,Northern Region,2023,12,Dec,2023-12,Winter,0.0,0.0
+Himachal Pradesh,2023-12-01,2023-24,2023/12.csv,1154.0,1152.0,State/UT,Northern Region,2023,12,Dec,2023-12,Winter,2.0,0.1733
+Jammu & Kashmir (incl. Ladakh),2023-12-01,2023-24,2023/12.csv,1822.0,1809.0,State/UT,Northern Region,2023,12,Dec,2023-12,Winter,13.0,0.7135
+Punjab,2023-12-01,2023-24,2023/12.csv,4291.0,4291.0,State/UT,Northern Region,2023,12,Dec,2023-12,Winter,0.0,0.0
+Rajasthan,2023-12-01,2023-24,2023/12.csv,9331.0,9327.0,State/UT,Northern Region,2023,12,Dec,2023-12,Winter,4.0,0.0429
+Uttar Pradesh,2023-12-01,2023-24,2023/12.csv,9839.0,9839.0,State/UT,Northern Region,2023,12,Dec,2023-12,Winter,0.0,0.0
+Uttarakhand,2023-12-01,2023-24,2023/12.csv,1267.0,1263.0,State/UT,Northern Region,2023,12,Dec,2023-12,Winter,4.0,0.3157
+Andhra Pradesh,2023-12-01,2023-24,2023/12.csv,5780.0,5779.0,State/UT,Southern Region,2023,12,Dec,2023-12,Winter,1.0,0.0173
+Karnataka,2023-12-01,2023-24,2023/12.csv,7742.0,7740.0,State/UT,Southern Region,2023,12,Dec,2023-12,Winter,2.0,0.0258
+Kerala,2023-12-01,2023-24,2023/12.csv,2552.0,2551.0,State/UT,Southern Region,2023,12,Dec,2023-12,Winter,1.0,0.0392
+Lakshadweep,2023-12-01,2023-24,2023/12.csv,5.0,5.0,State/UT,Southern Region,2023,12,Dec,2023-12,Winter,0.0,0.0
+Puducherry,2023-12-01,2023-24,2023/12.csv,263.0,263.0,State/UT,Southern Region,2023,12,Dec,2023-12,Winter,0.0,0.0
+Tamil Nadu,2023-12-01,2023-24,2023/12.csv,9353.0,9352.0,State/UT,Southern Region,2023,12,Dec,2023-12,Winter,1.0,0.0107
+Telangana,2023-12-01,2023-24,2023/12.csv,6435.0,6433.0,State/UT,Southern Region,2023,12,Dec,2023-12,Winter,2.0,0.0311
+Chhattisgarh,2023-12-01,2023-24,2023/12.csv,2799.0,2799.0,State/UT,Western Region,2023,12,Dec,2023-12,Winter,0.0,0.0
+Dadra & Nagar Haveli and Daman & Diu,2023-12-01,2023-24,2023/12.csv,881.0,881.0,State/UT,Western Region,2023,12,Dec,2023-12,Winter,0.0,0.0
+Goa,2023-12-01,2023-24,2023/12.csv,424.0,424.0,State/UT,Western Region,2023,12,Dec,2023-12,Winter,0.0,0.0
+Gujarat,2023-12-01,2023-24,2023/12.csv,11718.0,11717.0,State/UT,Western Region,2023,12,Dec,2023-12,Winter,1.0,0.0085
+Madhya Pradesh,2023-12-01,2023-24,2023/12.csv,8968.0,8968.0,State/UT,Western Region,2023,12,Dec,2023-12,Winter,0.0,0.0
+Maharashtra,2023-12-01,2023-24,2023/12.csv,16236.0,16236.0,State/UT,Western Region,2023,12,Dec,2023-12,Winter,0.0,0.0
+All India,2024-01-01,2023-24,2023/13.xls,134994.73552831524,134359.28165683764,National,All India,2024,1,Jan,2024-01,Winter,635.4539,0.4707
+Eastern Region,2024-01-01,2023-24,2023/13.xls,14030.1407628107,13871.927778231397,Region,Eastern Region,2024,1,Jan,2024-01,Winter,158.213,1.1277
+North-Eastern Region,2024-01-01,2023-24,2023/13.xls,1519.2253441862922,1493.1709587999999,Region,North-Eastern Region,2024,1,Jan,2024-01,Winter,26.0544,1.715
+Northern Region,2024-01-01,2023-24,2023/13.xls,39537.148939225,39136.515190625,Region,Northern Region,2024,1,Jan,2024-01,Winter,400.6337,1.0133
+Southern Region,2024-01-01,2023-24,2023/13.xls,35183.79684275845,35181.43044275846,Region,Southern Region,2024,1,Jan,2024-01,Winter,2.3664,0.0067
+Western Region,2024-01-01,2023-24,2023/13.xls,44724.4236393348,44676.23728642279,Region,Western Region,2024,1,Jan,2024-01,Winter,48.1864,0.1077
+Andaman & Nicobar,2024-01-01,2023-24,2023/13.xls,32.01,31.34,State/UT,Eastern Region,2024,1,Jan,2024-01,Winter,0.67,2.0931
+Bihar,2024-01-01,2023-24,2023/13.xls,3074.571719590601,3003.507110781001,State/UT,Eastern Region,2024,1,Jan,2024-01,Winter,71.0646,2.3114
+DVC,2024-01-01,2023-24,2023/13.xls,2225.025187738044,2224.090598860896,State/UT,Eastern Region,2024,1,Jan,2024-01,Winter,0.9346,0.042
+Jharkhand,2024-01-01,2023-24,2023/13.xls,1200.3934048546473,1119.1881089239994,State/UT,Eastern Region,2024,1,Jan,2024-01,Winter,81.2053,6.7649
+Odisha,2024-01-01,2023-24,2023/13.xls,2990.563283967233,2989.307142150499,State/UT,Eastern Region,2024,1,Jan,2024-01,Winter,1.2561,0.042
+Sikkim,2024-01-01,2023-24,2023/13.xls,62.53861856352121,62.51235014300005,State/UT,Eastern Region,2024,1,Jan,2024-01,Winter,0.0263,0.0421
+West Bengal,2024-01-01,2023-24,2023/13.xls,4475.828035438409,4472.102467372,State/UT,Eastern Region,2024,1,Jan,2024-01,Winter,3.7256,0.0832
+Arunachal Pradesh,2024-01-01,2023-24,2023/13.xls,88.65797850000001,88.65,State/UT,North-Eastern Region,2024,1,Jan,2024-01,Winter,0.008,0.009
+Assam,2024-01-01,2023-24,2023/13.xls,849.9153165,836.85,State/UT,North-Eastern Region,2024,1,Jan,2024-01,Winter,13.0653,1.5372
+Manipur,2024-01-01,2023-24,2023/13.xls,112.3693573,103.97,State/UT,North-Eastern Region,2024,1,Jan,2024-01,Winter,8.3994,7.4748
+Meghalaya,2024-01-01,2023-24,2023/13.xls,205.0880477,200.53,State/UT,North-Eastern Region,2024,1,Jan,2024-01,Winter,4.558,2.2225
+Mizoram,2024-01-01,2023-24,2023/13.xls,69.8262838,69.82,State/UT,North-Eastern Region,2024,1,Jan,2024-01,Winter,0.0063,0.009
+Nagaland,2024-01-01,2023-24,2023/13.xls,70.78637020000001,70.78,State/UT,North-Eastern Region,2024,1,Jan,2024-01,Winter,0.0064,0.009
+Tripura,2024-01-01,2023-24,2023/13.xls,122.0409827,122.03,State/UT,North-Eastern Region,2024,1,Jan,2024-01,Winter,0.011,0.009
+Chandigarh,2024-01-01,2023-24,2023/13.xls,158.01000000000002,158.01000000000002,State/UT,Northern Region,2024,1,Jan,2024-01,Winter,0.0,0.0
+Delhi,2024-01-01,2023-24,2023/13.xls,2741.0382403500003,2740.3794917500004,State/UT,Northern Region,2024,1,Jan,2024-01,Winter,0.6587,0.024
+Haryana,2024-01-01,2023-24,2023/13.xls,5034.53,4956.58,State/UT,Northern Region,2024,1,Jan,2024-01,Winter,77.95,1.5483
+Himachal Pradesh,2024-01-01,2023-24,2023/13.xls,1162.86,1157.49,State/UT,Northern Region,2024,1,Jan,2024-01,Winter,5.37,0.4618
+Jammu & Kashmir (incl. Ladakh),2024-01-01,2023-24,2023/13.xls,2032.4000000000005,1996.9300000000005,State/UT,Northern Region,2024,1,Jan,2024-01,Winter,35.47,1.7452
+Punjab,2024-01-01,2023-24,2023/13.xls,4901.239963875,4901.239963875,State/UT,Northern Region,2024,1,Jan,2024-01,Winter,0.0,0.0
+Rajasthan,2024-01-01,2023-24,2023/13.xls,10160.692000000001,10050.95,State/UT,Northern Region,2024,1,Jan,2024-01,Winter,109.742,1.0801
+Uttar Pradesh,2024-01-01,2023-24,2023/13.xls,11806.480735,11655.686735,State/UT,Northern Region,2024,1,Jan,2024-01,Winter,150.794,1.2772
+Uttarakhand,2024-01-01,2023-24,2023/13.xls,1429.898,1409.2490000000003,State/UT,Northern Region,2024,1,Jan,2024-01,Winter,20.649,1.4441
+Andhra Pradesh,2024-01-01,2023-24,2023/13.xls,6442.958376466766,6442.511544466767,State/UT,Southern Region,2024,1,Jan,2024-01,Winter,0.4468,0.0069
+Karnataka,2024-01-01,2023-24,2023/13.xls,8398.09338182248,8397.569989822481,State/UT,Southern Region,2024,1,Jan,2024-01,Winter,0.5234,0.0062
+Kerala,2024-01-01,2023-24,2023/13.xls,2595.7889785308757,2595.619154530876,State/UT,Southern Region,2024,1,Jan,2024-01,Winter,0.1698,0.0065
+Lakshadweep,2024-01-01,2023-24,2023/13.xls,5.3751,5.3751,State/UT,Southern Region,2024,1,Jan,2024-01,Winter,0.0,0.0
+Puducherry,2024-01-01,2023-24,2023/13.xls,261.5384915141012,261.5190035141013,State/UT,Southern Region,2024,1,Jan,2024-01,Winter,0.0195,0.0075
+Tamil Nadu,2024-01-01,2023-24,2023/13.xls,9807.549768506204,9806.867688506205,State/UT,Southern Region,2024,1,Jan,2024-01,Winter,0.6821,0.007
+Telangana,2024-01-01,2023-24,2023/13.xls,7674.365536045501,7673.840752045503,State/UT,Southern Region,2024,1,Jan,2024-01,Winter,0.5248,0.0068
+Chhattisgarh,2024-01-01,2023-24,2023/13.xls,3379.8189120177894,3377.3144931217894,State/UT,Western Region,2024,1,Jan,2024-01,Winter,2.5044,0.0741
+Dadra & Nagar Haveli and Daman & Diu,2024-01-01,2023-24,2023/13.xls,881.5582447979999,881.5582447979999,State/UT,Western Region,2024,1,Jan,2024-01,Winter,0.0,0.0
+Goa,2024-01-01,2023-24,2023/13.xls,417.636696016,417.63476199999997,State/UT,Western Region,2024,1,Jan,2024-01,Winter,0.0019,0.0005
+Gujarat,2024-01-01,2023-24,2023/13.xls,11910.597582033004,11910.597582033004,State/UT,Western Region,2024,1,Jan,2024-01,Winter,0.0,0.0
+Madhya Pradesh,2024-01-01,2023-24,2023/13.xls,9743.484594542,9699.539594542,State/UT,Western Region,2024,1,Jan,2024-01,Winter,43.945,0.451
+Maharashtra,2024-01-01,2023-24,2023/13.xls,17416.106320347,17414.371320347,State/UT,Western Region,2024,1,Jan,2024-01,Winter,1.735,0.01
